@@ -1,0 +1,6 @@
+C:\Users\ejones\Documents\Visual Studio 2012\Projects\ProSolution\Devel\PSWebEnrolment\PSWebEnrolment\bin\Release\PSWebEnrolment.dacpac
+C:\Users\ejones\Documents\Visual Studio 2012\Projects\ProSolution\Devel\PSWebEnrolment\PSWebEnrolment\obj\Release\PSWebEnrolment.dll
+C:\Users\ejones\Documents\Visual Studio 2012\Projects\ProSolution\Devel\PSWebEnrolment\PSWebEnrolment\obj\Release\PSWebEnrolment.pdb
+C:\Users\ejones\Documents\Visual Studio 2012\Projects\ProSolution\Devel\PSWebEnrolment\PSWebEnrolment\bin\Release\PSWebEnrolment.dll
+C:\Users\ejones\Documents\Visual Studio 2012\Projects\ProSolution\Devel\PSWebEnrolment\PSWebEnrolment\bin\Release\PSWebEnrolment.pdb
+C:\Users\ejones\Documents\Visual Studio 2012\Projects\ProSolution\Devel\PSWebEnrolment\PSWebEnrolment\bin\Release\master.dacpac

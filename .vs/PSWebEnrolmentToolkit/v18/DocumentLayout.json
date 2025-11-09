@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "W:\\\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\web.dbconfig||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\checkout_applications2.ascx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\checkout_dataprotection_apponly.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\checkout_dataprotection_apponly.ascx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\checkout_applications3.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\checkout_applications3.ascx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\checkout_applications2.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\address_getaddress_apply.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\address_getaddress_apply.ascx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\checkout_applications.ascx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\app_code\\hcfepswebenrolmentlibrary.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\checkout_applications.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\app_code\\offeringhelper.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\scripts\\hcfe.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "web.dbconfig",
+              "DocumentMoniker": "W:\\web.dbconfig",
+              "RelativeDocumentMoniker": "..\\web.dbconfig",
+              "ToolTip": "W:\\web.dbconfig",
+              "RelativeToolTip": "..\\web.dbconfig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-09T10:50:32.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "checkout_dataprotection_apponly.ascx.vb",
+              "DocumentMoniker": "W:\\webcontrols\\checkout_dataprotection_apponly.ascx.vb",
+              "RelativeDocumentMoniker": "..\\webcontrols\\checkout_dataprotection_apponly.ascx.vb",
+              "ToolTip": "W:\\webcontrols\\checkout_dataprotection_apponly.ascx.vb",
+              "RelativeToolTip": "..\\webcontrols\\checkout_dataprotection_apponly.ascx.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T22:56:07.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "checkout_dataprotection_apponly.ascx",
+              "DocumentMoniker": "W:\\webcontrols\\checkout_dataprotection_apponly.ascx",
+              "RelativeDocumentMoniker": "..\\webcontrols\\checkout_dataprotection_apponly.ascx",
+              "ToolTip": "W:\\webcontrols\\checkout_dataprotection_apponly.ascx",
+              "RelativeToolTip": "..\\webcontrols\\checkout_dataprotection_apponly.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-11-05T22:54:51.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "checkout_applications3.ascx.vb",
+              "DocumentMoniker": "W:\\webcontrols\\checkout_applications3.ascx.vb",
+              "RelativeDocumentMoniker": "..\\webcontrols\\checkout_applications3.ascx.vb",
+              "ToolTip": "W:\\webcontrols\\checkout_applications3.ascx.vb",
+              "RelativeToolTip": "..\\webcontrols\\checkout_applications3.ascx.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T22:50:42.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "checkout_applications2.ascx.vb",
+              "DocumentMoniker": "W:\\webcontrols\\checkout_applications2.ascx.vb",
+              "RelativeDocumentMoniker": "..\\webcontrols\\checkout_applications2.ascx.vb",
+              "ToolTip": "W:\\webcontrols\\checkout_applications2.ascx.vb",
+              "RelativeToolTip": "..\\webcontrols\\checkout_applications2.ascx.vb",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwB4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T22:49:37.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "checkout_applications3.ascx",
+              "DocumentMoniker": "W:\\webcontrols\\checkout_applications3.ascx",
+              "RelativeDocumentMoniker": "..\\webcontrols\\checkout_applications3.ascx",
+              "ToolTip": "W:\\webcontrols\\checkout_applications3.ascx",
+              "RelativeToolTip": "..\\webcontrols\\checkout_applications3.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-11-05T22:48:27.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "checkout_applications2.ascx",
+              "DocumentMoniker": "W:\\webcontrols\\checkout_applications2.ascx",
+              "RelativeDocumentMoniker": "..\\webcontrols\\checkout_applications2.ascx",
+              "ToolTip": "W:\\webcontrols\\checkout_applications2.ascx",
+              "RelativeToolTip": "..\\webcontrols\\checkout_applications2.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-11-05T22:47:55.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "address_getaddress_apply.ascx.vb",
+              "DocumentMoniker": "W:\\webcontrols\\address_getaddress_apply.ascx.vb",
+              "RelativeDocumentMoniker": "..\\webcontrols\\address_getaddress_apply.ascx.vb",
+              "ToolTip": "W:\\webcontrols\\address_getaddress_apply.ascx.vb",
+              "RelativeToolTip": "..\\webcontrols\\address_getaddress_apply.ascx.vb",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T22:43:42.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "address_getaddress_apply.ascx",
+              "DocumentMoniker": "W:\\webcontrols\\address_getaddress_apply.ascx",
+              "RelativeDocumentMoniker": "..\\webcontrols\\address_getaddress_apply.ascx",
+              "ToolTip": "W:\\webcontrols\\address_getaddress_apply.ascx",
+              "RelativeToolTip": "..\\webcontrols\\address_getaddress_apply.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-11-05T22:43:11.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OfferingHelper.vb",
+              "DocumentMoniker": "W:\\App_Code\\OfferingHelper.vb",
+              "RelativeDocumentMoniker": "..\\App_Code\\OfferingHelper.vb",
+              "ToolTip": "W:\\App_Code\\OfferingHelper.vb",
+              "RelativeToolTip": "..\\App_Code\\OfferingHelper.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T22:39:07.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HCFE.js",
+              "DocumentMoniker": "W:\\Scripts\\HCFE.js",
+              "RelativeDocumentMoniker": "..\\Scripts\\HCFE.js",
+              "ToolTip": "W:\\Scripts\\HCFE.js",
+              "RelativeToolTip": "..\\Scripts\\HCFE.js",
+              "ViewState": "AgIAAJoCAAAAAAAAAAAAALUCAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-05T22:19:40.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "web.config",
+              "DocumentMoniker": "W:\\web.config",
+              "RelativeDocumentMoniker": "..\\web.config",
+              "ToolTip": "W:\\web.config",
+              "RelativeToolTip": "..\\web.config",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-04T21:51:10.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "checkout_applications.ascx.vb",
+              "DocumentMoniker": "W:\\webcontrols\\checkout_applications.ascx.vb",
+              "RelativeDocumentMoniker": "..\\webcontrols\\checkout_applications.ascx.vb",
+              "ToolTip": "W:\\webcontrols\\checkout_applications.ascx.vb",
+              "RelativeToolTip": "..\\webcontrols\\checkout_applications.ascx.vb",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwCcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-04T21:16:47.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HCFEPSWebEnrolmentLibrary.vb",
+              "DocumentMoniker": "W:\\App_Code\\HCFEPSWebEnrolmentLibrary.vb",
+              "RelativeDocumentMoniker": "..\\App_Code\\HCFEPSWebEnrolmentLibrary.vb",
+              "ToolTip": "W:\\App_Code\\HCFEPSWebEnrolmentLibrary.vb",
+              "RelativeToolTip": "..\\App_Code\\HCFEPSWebEnrolmentLibrary.vb",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-04T21:20:30.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "checkout_applications.ascx",
+              "DocumentMoniker": "W:\\webcontrols\\checkout_applications.ascx",
+              "RelativeDocumentMoniker": "..\\webcontrols\\checkout_applications.ascx",
+              "ToolTip": "W:\\webcontrols\\checkout_applications.ascx",
+              "RelativeToolTip": "..\\webcontrols\\checkout_applications.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-11-04T21:16:36.891Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

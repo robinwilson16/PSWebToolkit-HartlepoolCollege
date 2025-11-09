@@ -1,0 +1,288 @@
+﻿<%@ Master Language="VB" CodeFile="UserControlMasterPage.master.vb" Inherits="UserControlMasterPage" %>
+<%@ Register Assembly="PSWebEnrolmentKit" Namespace="CompassCC.ProSolution.PSWebEnrolmentKit" TagPrefix="cc1" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server" id="header">
+	<meta name = "viewport" content = "width = device-width" />
+	<meta name = "viewport" content = "width = 320" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<title>Applications, Enquiries & Enrolments | Hartlepool College of Further Education</title>
+	
+	<style type="text/css" media="all">
+		@import url("https://www.hartlepoolfe.ac.uk/modules/system/system.base.css");
+		@import url("https://www.hartlepoolfe.ac.uk/modules/system/system.menus.css");
+		@import url("https://www.hartlepoolfe.ac.uk/modules/system/system.messages.css");
+		@import url("https://www.hartlepoolfe.ac.uk/modules/system/system.theme.css");
+	</style>
+	<style type="text/css" media="all">
+		@import url("https://www.hartlepoolfe.ac.uk/modules/contextual/contextual.css");
+	</style>
+	<style type="text/css" media="all">
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/date/date_api/date.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/date/date_popup/themes/datepicker.1.7.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/date/date_repeat_field/date_repeat_field.css");
+		@import url("https://www.hartlepoolfe.ac.uk/modules/field/theme/field.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/field_hidden/field_hidden.css");
+		@import url("https://www.hartlepoolfe.ac.uk/modules/node/node.css");
+		@import url("https://www.hartlepoolfe.ac.uk/modules/search/search.css");
+		@import url("https://www.hartlepoolfe.ac.uk/modules/user/user.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/views/css/views.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/back_to_top/css/back_to_top.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/ckeditor/css/ckeditor.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/admin_menu/admin_menu.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/admin_menu/admin_menu.uid1.css");
+	</style>
+	<style type="text/css" media="all">
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/colorbox/styles/default/colorbox_style.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/ctools/css/ctools.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/custom_search/custom_search.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/nice_menus/css/nice_menus.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/nice_menus/css/nice_menus_default.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/adminimal_admin_menu/adminimal_admin_menu.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/adminimal_admin_menu/js/slicknav/slicknav.css");
+		/*@import url("https://www.hartlepoolfe.ac.uk/sites/all/modules/mobile_navigation/mobile_navigation.css");*/
+	</style>
+	<link type="text/css" rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.6.1/css/font-awesome.css" media="all" />
+	<style type="text/css" media="all">
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/alpha/css/alpha-reset.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/alpha/css/alpha-mobile.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/alpha/css/alpha-alpha.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/omega/css/formalize.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/omega/css/omega-text.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/omega/css/omega-branding.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/omega/css/omega-menu.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/omega/css/omega-forms.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/omega/css/omega-visuals.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/default/files/fontyourface/font.css");
+	</style>
+	<link type="text/css" rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:700,regular|Oswald:regular&amp;subset=latin,latin-ext" media="all" />
+	<style type="text/css" media="all">
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/css/global.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/css/animate.min.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/css/header/settings.min.css");
+		@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/css/header/fullwidth.css");
+	</style>
+	<!--[if (lt IE 9)&(!IEMobile)]>
+		<style type="text/css" media="all">
+			@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/alpha/css/grid/alpha_default/normal/alpha-default-normal-12.css?o9ukgv");
+		</style>
+	<![endif]-->
+	<!--[if gte IE 9]><!-->
+		<style type="text/css" media="all and (min-width: 740px) and (min-device-width: 740px), (max-device-width: 800px) and (min-width: 740px) and (orientation:landscape)">
+			@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/alpha/css/grid/alpha_default/narrow/alpha-default-narrow-12.css?o9ukgv");
+		</style>
+	<!--<![endif]-->
+	<!--[if gte IE 9]><!-->
+		<style type="text/css" media="all and (min-width: 980px) and (min-device-width: 980px), all and (max-device-width: 1024px) and (min-width: 1024px) and (orientation:landscape)">
+			@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/alpha/css/grid/alpha_default/normal/alpha-default-normal-12.css?o9ukgv");
+		</style>
+	<!--<![endif]-->
+	<!--[if gte IE 9]><!-->
+		<style type="text/css" media="all and (min-width: 1220px)">
+			@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/alpha/css/grid/alpha_default/wide/alpha-default-wide-12.css?o9ukgv");
+		</style>
+	<!--<![endif]-->
+	
+	<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/jquery_update/replace/jquery/1.7/jquery.min.js?v=1.7.2"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/misc/jquery.once.js?v=1.2"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/misc/drupal.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/jquery_update/replace/ui/ui/minified/jquery.ui.effect.min.js?v=1.10.2"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/nice_menus/js/jquery.bgiframe.js?v=2.1"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/nice_menus/js/jquery.hoverIntent.js?v=0.5"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/nice_menus/js/superfish.js?v=1.4.8"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/nice_menus/js/nice_menus.js?v=1.0"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/modules/contextual/contextual.js?v=1.0"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/admin_menu/admin_devel/admin_devel.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/back_to_top/js/back_to_top.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/admin_menu/admin_menu.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/libraries/colorbox/jquery.colorbox-min.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/colorbox/js/colorbox.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/colorbox/styles/default/colorbox_style.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/colorbox/js/colorbox_load.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/colorbox/js/colorbox_inline.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/custom_search/js/custom_search.js?o9ukgv"></script>
+	<!--<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/mobile_navigation/js/mobile_menu.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/mobile_navigation/mobile_navigation.js?o9ukgv"></script>-->
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/adminimal_admin_menu/js/jquery.min.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/adminimal_admin_menu/js/slicknav/jquery-no-conflict.slicknav.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/adminimal_admin_menu/js/adminimal_admin_menu.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/omega/js/jquery.formalize.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/omega/js/omega-mediaqueries.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/js/wow.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/js/main.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/js/jquery.themepunch.revolution.min.js?o9ukgv"></script>
+	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/js/jquery.themepunch.plugins.min.js?o9ukgv"></script>
+	<!--[if lt IE 9]><script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]--> 
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-S9V1KTVE56"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-S9V1KTVE56');
+	</script>
+	<link type="text/css" rel="stylesheet" href="content/HCFE-CSS.css" />
+</head>
+
+<body id="body" runat="server" class="html not-front page-node node-type-page webenrolment">
+    <form id="form1" runat="server" class="webenrolment-form">
+        <!--<div id="regLoggedIn" runat="server" clientidmode="Static">
+            <p runat="server" ID="username" style="color:#999;padding-top:15px" clientidmode="Static"/>                      
+            <asp:HyperLink ID="lnkAccount" runat="server" ClientIDMode="Static" NavigateUrl="webenrolment.aspx?page=~/account/ccc/UserAccount.ascx">My Account</asp:HyperLink>
+            <asp:HyperLink ID="lnkLogout" runat="server" ClientIDMode="Static" NavigateUrl="webenrolment.aspx?page=~/account/ccc/Logout.ascx">Log out</asp:HyperLink>
+        </div>
+        <div id="regLinks" runat="server" clientidmode="Static">
+        	<%--<asp:HyperLink ID="lnkRegister" runat="server" ClientIDMode="Static" NavigateUrl="webenrolment.aspx?page=~/account/ccc/Register.ascx" Style="color: #999; padding: 15px; height: 50px">Register</asp:HyperLink>--%>
+			<%--<asp:HyperLink ID="lnkLogin" runat="server" ClientIDMode="Static" NavigateUrl="webenrolment.aspx?page=~/account/ccc/Login.ascx" Style="color: #999; padding: 15px; height: 50px">Login</asp:HyperLink>--%>  
+        </div>-->
+
+		<div id="skip-link">
+	    	<a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+		</div>
+		<header id="section-header" class="section section-header">
+			<div id="zone-header-wrapper" class="zone-wrapper zone-header-wrapper clearfix">  
+				<div id="zone-header" class="zone zone-header clearfix container-12">
+					<div class="grid-3 region region-header-logo" id="region-header-logo">
+						<div class="region-inner region-header-logo-inner">
+							<div class="block block-block contextual-links-region block-4 block-block-4 odd block-without-title" id="block-block-4">
+								<div class="block-inner clearfix">
+									<div class="content clearfix">	
+										<a href="https://www.hartlepoolfe.ac.uk"><img src="https://www.hartlepoolfe.ac.uk/sites/default/files/hcfe-logo.png" alt="HCFE logo" /></a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="grid-9 region region-menu" id="region-menu">
+						<div class="region-inner region-menu-inner">
+							<div class="block block-block block-5 block-block-5 odd block-without-title" id="block-block-5">
+								<div class="block-inner clearfix">
+									<div class="content clearfix">
+										<div class="phone">call <span>01429 295000</span></div>
+									</div>
+	  							</div>
+							</div>
+							<div class="block block-custom-search-blocks block-1 block-custom-search-blocks-1 even block-without-title" id="block-custom-search-blocks-1">
+								<div class="block-inner clearfix">
+									<div class="content clearfix">
+										<div class="webenrolment-title">Applications, Enquiries & Enrolments</div>
+								    </div>
+	  							</div>
+							</div>
+							<section class="block block-nice-menus block-1 block-nice-menus-1 odd" id="block-nice-menus-1">
+	  							<div class="block-inner clearfix">            
+	    							<div class="content clearfix">
+										<ul class="nice-menu nice-menu-down nice-menu-main-menu" id="nice-menu-1">
+											 <li><a href="https://www.hartlepoolfe.ac.uk/">Home</a></li>
+											 <li><a href="https://www.hartlepoolfe.ac.uk/courses/finder" class="active">Courses</a></li>
+											 <li><a href="https://www.hartlepoolfe.ac.uk/contact">Contact</a></li>
+										 </ul>
+	  								</div>
+								</div>
+							</section>
+						</div>
+					</div>
+	  			</div>
+			</div>	
+		</header>
+	    <section id="section-content" class="section section-content">
+			<div id="zone-banner-wrapper" class="zone-wrapper zone-banner-wrapper clearfix">
+				<div id="zone-banner" class="zone zone-banner clearfix container-12">
+					<div class="grid-12 region region-banner" id="region-banner">
+						<div class="region-inner region-banner-inner">
+							<div class="block block-views contextual-links-region block-general-banner-block block-views-general-banner-block odd block-without-title" id="block-views-general-banner-block">
+								<div class="block-inner clearfix">
+									<div class="content clearfix">
+										<div class="view view-general-banner view-id-general_banner view-display-id-block view-dom-id-55a8d99527bceb054d6e59a0e7f6c44f">
+											<div class="view-content">
+												<div class="views-row views-row-1 views-row-odd views-row-first views-row-last">
+													<div class="views-field views-field-nothing">
+														<span class="field-content">
+															<picture>
+																<img alt="HCFE Banner" height="auto" width="100%" src="https://www.hartlepoolfe.ac.uk/sites/default/files/styles/1920x960/public/default_images/generic-banner16.png" />
+															</picture>
+														</span>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<asp:ContentPlaceHolder ID="MainContentPlaceholder" runat="server"></asp:ContentPlaceHolder>
+		</section>				
+
+	    <footer id="section-footer" class="section section-footer">
+			<div id="zone-footer0-wrapper" class="zone-wrapper zone-footer0-wrapper clearfix">  
+				<div id="zone-footer0" class="zone zone-footer0 clearfix container-12"></div>
+			</div>
+			<div id="zone-footer2-wrapper" class="zone-wrapper zone-footer2-wrapper clearfix">  
+				<div id="zone-footer2" class="zone zone-footer2 clearfix container-12">
+					<div class="grid-12 region region-footer-second" id="region-footer-second">
+						<div class="region-inner region-footer-second-inner">
+							<div class="block block-block wow slideInLeft contextual-links-region block-1 block-block-1 odd block-without-title" id="block-block-1">
+								<div class="block-inner clearfix">
+									<div class="content clearfix">
+										<i class="fa fa-map-marker"></i> <strong>Hartlepool College of Further Education</strong> Stockton Street, Hartlepool TS24 7NT | <strong>01429 295000</strong>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>  
+			<div id="zone-footer3" class="zone zone-footer3 clearfix container-12">
+				<div class="grid-12 region region-footer-third" id="region-footer-third">
+					<div class="region-inner region-footer-third-inner">
+						<div class="block block-block contextual-links-region block-14 block-block-14 odd block-without-title" id="block-block-14">
+							<div class="block-inner clearfix">
+								<div class="content clearfix">
+									<ul id="footer-logos">
+										<li><a href="http://ec.europa.eu/esf/home.jsp" target="_blank"><img src="https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/css/img/fl-eu.png" alt="European Social Fund" /></a></li>
+										<li><a href="http://matrixstandard.com" target="_blank"><img src="https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/css/img/fl-matrix.png" alt="Matrix" /></a></li>
+										<li><a href="http://www.tees.ac.uk" target="_blank"><img src="https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/css/img/fl-teeside-uni.png" alt="Teeside University" /></a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div class="block block-menu contextual-links-region block-menu-footer-menu block-menu-menu-footer-menu even block-without-title" id="block-menu-menu-footer-menu">
+							<div class="block-inner clearfix">  
+								<div class="content clearfix">
+									<ul class="menu">
+										<li class="first leaf active-trail"><a href="https://www.hartlepoolfe.ac.uk/college/job-vacancies" title="" class="active-trail active">Job Vacancies</a></li>
+										<li class="leaf"><a href="https://www.hartlepoolfe.ac.uk/college/freedom-information" title="">Freedom of Information</a></li>
+										<li class="leaf"><a href="https://www.hartlepoolfe.ac.uk/equality-diversity" title="">Equality &amp; Diversity</a></li>
+										<li class="leaf"><a href="https://www.hartlepoolfe.ac.uk/college/governance-%26-finance" title="">Governance</a></li>
+										<li class="last leaf"><a href="https://www.hartlepoolfe.ac.uk/college/privacy-policy" title="">Privacy Policy</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div class="block block-block contextual-links-region block-2 block-block-2 odd block-without-title" id="block-block-2">
+							<div class="block-inner clearfix">
+								<div class="content clearfix">
+									<div class="copyright">
+										&copy; Copyright Hartlepool College FE <%= DateTime.Now.Year.ToString() %>. All rights reserved.<br/>
+										<small>Website designed and developed by <a href="http://www.fatheads.co.uk" target="_blank">Fat Heads Creative Studio</a></small><br/>
+										<small>Web Applications & Enrolment &copy; Advanced & HCFE IT Services/Data Services</small>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+    </form>
+
+</body>
+</html>

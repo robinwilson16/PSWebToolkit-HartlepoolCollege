@@ -1,0 +1,42 @@
+﻿select,
+input[type="date"] {
+    width: 50% !important;
+}
+
+span.form-control {
+    background-color: #662c71;
+    border-color: #662c71;
+}
+
+input[type="date"] {
+    font-size: 1.1em;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    padding-left: 14px;
+    padding-right: 14px;
+}
+
+.alert-primary {
+    background-color: #913FA2;
+    border-color: #DBB6E2;
+    color: #F8F0F9;
+}
+
+.ChecklistGrid,
+.FormSubElement {
+    margin-left: 50px;
+}
+
+.ErrorInput input,
+.ErrorInput td {
+    border: 1px solid red;
+}
+
+span.error {
+    color: #F44336;
+    border: 1px solid #e95050;
+    background-color: #f8d7da;
+    border-radius: 0.375rem;
+    padding: 16px;
+    display: block;
+}

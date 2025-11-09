@@ -1,0 +1,105 @@
+<%@ Master Language="VB" CodeFile="UserControlMasterPage.master.vb" Inherits="UserControlMasterPage" %>
+
+<%@ Register Assembly="PSWebEnrolmentKit" Namespace="CompassCC.ProSolution.PSWebEnrolmentKit"
+    TagPrefix="cc1" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server" id="header">
+    <meta name="description" content="Compass College Online -  In Helsby" />
+    <meta name="keywords" content="For all your training needs" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <meta http-equiv="reply-to" content="compass@compasscc.com" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+    <meta http-equiv="content-language" content="EN" />
+    <meta name="language" content="en" />
+    <meta name="document-type" content="Public" />
+    <meta name="country" content="uk" />
+    <meta name="url" content="http://www.compasscc.com" />
+    <meta name="copyright" content="&copy; Copyright 2014 - Compass" />
+    <meta name="creator" content="Compass" />
+    <title>Compass Online Enrolment &amp; Applications</title> 
+
+
+</head>
+<body id="body" runat="server">
+    <form id="form1" runat="server">
+        <div class="navbar navbar-inverse navbar-fixed-top">
+            <div class="container">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".nav-collapse">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <%--<a class="navbar-brand" href="default.aspx">PSWebEnrolment</a>--%>
+                <%--<div class="nav-collapse collapse">--%>
+                <div id="Div1" class="nav navbar-nav pull-right" runat="server" ClientIDMode="Static">
+                    <ul class="nav navbar-nav">
+                        <%--<li><a href="webenrolment.aspx?page=~/webcontrols/search.ascx" rel="tab">Search</a> </li>--%>
+                        <li style="margin: 15px 0px 0px 0px">
+                            <span class="wglyphicon glyphicon-shopping-cart"/><cc1:ShoppingBasketTotals ID="ShoppingBasket" runat="server" ClientIDMode="Static" HideIcon="false" />
+                        </li>
+                        <%--<li>
+                            <asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/webenrolment.aspx?page=~/webcontrols/help.ascx">Help</asp:HyperLink></li>--%>
+                        <%--<li>
+                            <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="webenrolment.aspx?page=~/webcontrols/contact.ascx">Contact us</asp:HyperLink></li>--%>
+                    </ul>
+                </div>
+
+                <ul class="nav navbar-nav">
+                        <li><a href="webenrolment.aspx?page=~/webcontrols/search.ascx" rel="tab">Search</a> </li>
+                <li>
+                        <asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/webenrolment.aspx?page=~/webcontrols/help.ascx">Help</asp:HyperLink></li>
+
+                 </ul>
+
+
+
+
+
+
+                    <div id="regLoggedIn" class="nav navbar-nav pull-right" runat="server" ClientIDMode="Static">
+                        <ul class="nav navbar-nav">                          
+                            <li><p runat="server" ID="username" style="color:#999;padding-top:15px" ClientIDMode="Static"/></li>                        
+                            <li><asp:HyperLink ID="lnkAccount" runat="server" ClientIDMode="Static" NavigateUrl="webenrolment.aspx?page=~/account/ccc/UserAccount.ascx">My Account</asp:HyperLink></li>
+                            <li><asp:HyperLink ID="lnkLogout" runat="server" ClientIDMode="Static" NavigateUrl="webenrolment.aspx?page=~/account/ccc/Logout.ascx">Log out</asp:HyperLink></li>
+                        </ul>
+                    </div>
+                    <div id="regLinks" class="nav navbar-nav pull-right" runat="server" ClientIDMode="Static">
+                        <ul class="nav navbar-nav">
+                            <li>
+<%--                                <asp:HyperLink ID="lnkRegister" runat="server" ClientIDMode="Static" NavigateUrl="webenrolment.aspx?page=~/account/ccc/Register.ascx" Style="color: #999; padding: 15px; height: 50px">Register</asp:HyperLink></li>--%>
+                            <li>
+<%--                                <asp:HyperLink ID="lnkLogin" runat="server" ClientIDMode="Static" NavigateUrl="webenrolment.aspx?page=~/account/ccc/Login.ascx" Style="color: #999; padding: 15px; height: 50px">Login</asp:HyperLink>--%>
+
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <div style='display: none;'>
+            Style sheets must be enabled to view this page as it was intended.
+        </div>
+
+        <div class="container">
+            <div class="body-content" id="content">                        
+                <asp:ContentPlaceHolder ID="MainContentPlaceholder" runat="server">
+                </asp:ContentPlaceHolder>
+
+                <%--<footer class="text-center">
+                    
+                    <p>&copy CompassCC 2014</p>
+                </footer>--%>
+
+            </div>
+        </div>
+
+    </form>
+
+  
+</body>
+</html>

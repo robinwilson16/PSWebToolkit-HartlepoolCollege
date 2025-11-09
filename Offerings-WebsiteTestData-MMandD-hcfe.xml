@@ -1,0 +1,2598 @@
+<?xml version="1.0"?>
+<Data>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96276</OfferingID>
+    <Code>B0013U-6DY1A/A</Code>
+    <Name>HNC IN CONSTRUCTION (BUILDING STUDIES)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HNC IN CONSTRUCTION (BUILDING STUDIES)</CourseInformation>
+    <CourseInformationCode>HED003P             </CourseInformationCode>
+    <CourseInformationID>3419</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96249</OfferingID>
+    <Code>B0208U-6DY1A/A</Code>
+    <Name>HNC IN BUILDING SERVICES ENGINEERING</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HNC IN BUILDING SERVICES ENGINEERING</CourseInformation>
+    <CourseInformationCode>HED001P             </CourseInformationCode>
+    <CourseInformationID>3367</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96421</OfferingID>
+    <Code>B3246F-6FY2B/A</Code>
+    <Name>L3 EXTENDED DIPOMA CONSTRUCTION &amp; THE BUILT ENVIRONMENT (BUILDING)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96252</OfferingID>
+    <Code>B3307F-6FY1A/A</Code>
+    <Name>PEARSON EDEXCEL L3 SUBSIDIARY DIPLOMA IN CONS &amp; BUILT ENV (FL3)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY DIPLOMA IN CONSTRUCTION &amp; THE BUILT ENVIRONMENT</CourseInformation>
+    <CourseInformationCode>BSET001FP           </CourseInformationCode>
+    <CourseInformationID>3480</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96469</OfferingID>
+    <Code>B4050U-6DY1A/A</Code>
+    <Name>HND IN CONSTRUCTION (BUILDING STUDIES)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HND IN CONSTRUCTION (BUILDING STUDIES)</CourseInformation>
+    <CourseInformationCode>HED004P             </CourseInformationCode>
+    <CourseInformationID>3422</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96255</OfferingID>
+    <Code>B4051F-6DY1A/A</Code>
+    <Name>C&amp;G NVQ L2 DIPLOMA IN PLUMBING &amp; HEATING (FL2)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 C&amp;G NVQ DIPLOMA IN PLUMBING &amp; HEATING</CourseInformation>
+    <CourseInformationCode>BSET005P            </CourseInformationCode>
+    <CourseInformationID>3441</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96258</OfferingID>
+    <Code>B4052F-6DY1A/A</Code>
+    <Name>C&amp;G NVQ L3 DIPLOMA IN PLUMBING &amp; HEATING (FL3)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 C&amp;G NVQ DIPLOMA IN PLUMBING &amp; HEATING</CourseInformation>
+    <CourseInformationCode>BSET006P            </CourseInformationCode>
+    <CourseInformationID>3442</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96460</OfferingID>
+    <Code>B4098F-6DY1A/A</Code>
+    <Name>PEARSON EDEXCEL L3 DIPLOMA IN CONS &amp; BUILT ENV (CIVIL ENGINEERING) (FL3)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-22T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL DIPLOMA IN CONSTRUCTION &amp; THE BUILT ENVIRONMENT (CIVIL ENGINEERING)</CourseInformation>
+    <CourseInformationCode>BSET004P            </CourseInformationCode>
+    <CourseInformationID>3371</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96260</OfferingID>
+    <Code>B4099F-6DY1A/A</Code>
+    <Name>PEARSON EDEXCEL L3 DIPLOMA IN CONS &amp; BUILT ENV (BUILDING SERVICES ENG) (FL3)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-22T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL DIPLOMA IN CONSTRUCTION &amp; THE BUILT ENVIRONMENT (BUILDING SERVICES ENGINEERING)</CourseInformation>
+    <CourseInformationCode>BSET002P            </CourseInformationCode>
+    <CourseInformationID>3369</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96468</OfferingID>
+    <Code>B4122U-6DY1A/A</Code>
+    <Name>HND IN BUILDING SERVICES ENGINEERING </Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HND IN BUILDING SERVICES ENGINEERING</CourseInformation>
+    <CourseInformationCode>HED002P             </CourseInformationCode>
+    <CourseInformationID>3414</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96280</OfferingID>
+    <Code>B4564F-6FY1A/A</Code>
+    <Name>C&amp;G L2 DIPLOMA IN PLUMBING STUDIES (FL2)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96250</OfferingID>
+    <Code>B4565F-6FY1A/A</Code>
+    <Name>C&amp;G L3 DIPLOMA IN PLUMBING STUDIES (FL3)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96278</OfferingID>
+    <Code>B4597F-5FY2B/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN CONSTRUCTION &amp; BUILT ENVIRONMENT (CIVIL ENGINEERING)</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96251</OfferingID>
+    <Code>B6056F-6FY1A/A</Code>
+    <Name>C&amp;G L1 DIPLOMA IN PLUMBING STUDIES</Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 DIPLOMA IN PLUMBING STUDIES</CourseInformation>
+    <CourseInformationCode>BSET001F            </CourseInformationCode>
+    <CourseInformationID>3570</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96262</OfferingID>
+    <Code>C2805F-6DY1A/A</Code>
+    <Name>L1 DIPLOMA IN PAINTING &amp; DECORATING P/T</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 CSKILLS DIPLOMA IN PAINTING &amp; DECORATING</CourseInformation>
+    <CourseInformationCode>CAT001FP            </CourseInformationCode>
+    <CourseInformationID>3459</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96253</OfferingID>
+    <Code>C2805F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN PAINTING &amp; DECORATING</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 CSKILLS DIPLOMA IN PAINTING &amp; DECORATING</CourseInformation>
+    <CourseInformationCode>CAT001FP            </CourseInformationCode>
+    <CourseInformationID>3459</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96504</OfferingID>
+    <Code>C2806F-6DY1A/A</Code>
+    <Name>L1 DIPLOMA IN CARPENTRY &amp; JOINERY </Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 CSKILLS DIPLOMA IN CARPENTRY &amp; JOINERY </CourseInformation>
+    <CourseInformationCode>CAT008FP            </CourseInformationCode>
+    <CourseInformationID>3431</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96282</OfferingID>
+    <Code>C2806F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN CARPENTRY &amp; JOINERY </Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 CSKILLS DIPLOMA IN CARPENTRY &amp; JOINERY </CourseInformation>
+    <CourseInformationCode>CAT008FP            </CourseInformationCode>
+    <CourseInformationID>3431</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96256</OfferingID>
+    <Code>C2807F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN BRICKLAYING</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 CSKILLS DIPLOMA IN BRICKLAYING</CourseInformation>
+    <CourseInformationCode>CAT015F             </CourseInformationCode>
+    <CourseInformationID>3547</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96254</OfferingID>
+    <Code>C2814F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN SITE CARPENTRY </Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 CSKILLS DIPLOMA IN SITE CARPENTRY</CourseInformation>
+    <CourseInformationCode>CAT011F             </CourseInformationCode>
+    <CourseInformationID>3433</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96435</OfferingID>
+    <Code>C2815F-6DY1A/A</Code>
+    <Name>L2 DIPLOMA IN BRICKLAYING P/T</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 CSKILLS DIPLOMA IN BRICKLAYING</CourseInformation>
+    <CourseInformationCode>CAT004FP            </CourseInformationCode>
+    <CourseInformationID>3362</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96257</OfferingID>
+    <Code>C2815F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN BRICKLAYING </Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 CSKILLS DIPLOMA IN BRICKLAYING</CourseInformation>
+    <CourseInformationCode>CAT004FP            </CourseInformationCode>
+    <CourseInformationID>3362</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96283</OfferingID>
+    <Code>C2816F-6DY1A/A</Code>
+    <Name>L2 DIPLOMA IN PAINTING &amp; DECORATING P/T</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 CSKILLS DIPLOMA IN PAINTING &amp; DECORATING</CourseInformation>
+    <CourseInformationCode>CAT002FP            </CourseInformationCode>
+    <CourseInformationID>3461</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96457</OfferingID>
+    <Code>C2816F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN PAINTING &amp; DECORATING </Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 CSKILLS DIPLOMA IN PAINTING &amp; DECORATING</CourseInformation>
+    <CourseInformationCode>CAT002FP            </CourseInformationCode>
+    <CourseInformationID>3461</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96261</OfferingID>
+    <Code>C2916F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN SITE CARPENTRY</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 CSKILLS DIPLOMA IN SITE CARPENTRY</CourseInformation>
+    <CourseInformationCode>CAT012F             </CourseInformationCode>
+    <CourseInformationID>3443</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96263</OfferingID>
+    <Code>C2917F-6DY1A/A</Code>
+    <Name>L3 DIPLOMA IN PAINTING &amp; DECORATING P/T</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-22T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 CSKILLS DIPLOMA IN PAINTING &amp; DECORATING</CourseInformation>
+    <CourseInformationCode>CAT003FP            </CourseInformationCode>
+    <CourseInformationID>3464</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96264</OfferingID>
+    <Code>C2917F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN PAINTING &amp; DECORATING</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 CSKILLS DIPLOMA IN PAINTING &amp; DECORATING</CourseInformation>
+    <CourseInformationCode>CAT003FP            </CourseInformationCode>
+    <CourseInformationID>3464</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96265</OfferingID>
+    <Code>C2918F-6DY1A/A</Code>
+    <Name>L3 DIPLOMA IN BRICKLAYING P/T</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-20T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96375</OfferingID>
+    <Code>C2918F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN BRICKLAYING </Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 CSKILLS DIPLOMA IN BRICKLAYING</CourseInformation>
+    <CourseInformationCode>CAT003F             </CourseInformationCode>
+    <CourseInformationID>3363</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96376</OfferingID>
+    <Code>C3393F-6DY1A/A</Code>
+    <Name>L2 DIPLOMA IN WOOD OCCUPATIONS</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-09-20T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 CSKILLS NVQ DIPLOMA IN WOOD OCCUPATIONS</CourseInformation>
+    <CourseInformationCode>CAT001P             </CourseInformationCode>
+    <CourseInformationID>3435</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96275</OfferingID>
+    <Code>D3231F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN ART &amp; DESIGN</Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96287</OfferingID>
+    <Code>D3232F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN ART &amp; DESIGN</Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 EDEXCEL DIPLOMA IN ART &amp; DESIGN</CourseInformation>
+    <CourseInformationCode>DMIT007F            </CourseInformationCode>
+    <CourseInformationID>3496</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96288</OfferingID>
+    <Code>D3233F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN INFORMATION TECHNOLOGY </Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96383</OfferingID>
+    <Code>D3235F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN INFORMATION TECHNOLOGY</Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 EDEXCEL DIPLOMA IN INFORMATION TECHNOLOGY</CourseInformation>
+    <CourseInformationCode>DMIT004F            </CourseInformationCode>
+    <CourseInformationID>3374</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96289</OfferingID>
+    <Code>D3238F-6FY2B/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN INFORMATION TECHNOLOGY </Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL EXTENDED DIPLOMA IN INFORMATION TECHNOLOGY</CourseInformation>
+    <CourseInformationCode>DMIT006F            </CourseInformationCode>
+    <CourseInformationID>3500</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96290</OfferingID>
+    <Code>D3248F-6FY2B/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN ART &amp; DESIGN </Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL EXTENDED DIPLOMA IN ART &amp; DESIGN</CourseInformation>
+    <CourseInformationCode>DMIT001F            </CourseInformationCode>
+    <CourseInformationID>3358</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96291</OfferingID>
+    <Code>D3290F-6EY1A/A</Code>
+    <Name>C&amp;G L2 AWARD IN CAD PARAMETRIC MODELLING </Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 C&amp;G CERTIFICATE IN COMPUTER AIDED DESIGN (PARAMETRIC MODELLING)</CourseInformation>
+    <CourseInformationCode>DMIT010P            </CourseInformationCode>
+    <CourseInformationID>3540</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96428</OfferingID>
+    <Code>D3440F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN ART &amp; DESIGN</Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96385</OfferingID>
+    <Code>D4164U-6FY1A/A</Code>
+    <Name>FOUNDATION DEGREE IN DESIGN FOR THE CREATIVE INDUSTRIES</Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-12T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>FOUNDATION DEGREE IN DESIGN FOR THE CREATIVE INDUSTRIES</CourseInformation>
+    <CourseInformationCode>HED002FP            </CourseInformationCode>
+    <CourseInformationID>3486</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96481</OfferingID>
+    <Code>D4391F-6EY1A/A</Code>
+    <Name>QAA ACCESS TO HE DIPLOMA (ART &amp; DESIGN PATHWAY) </Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-10-05T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>QAA ACCESS TO HE DIPLOMA (ART &amp; DESIGN PATHWAY)</CourseInformation>
+    <CourseInformationCode>ACCESS08P           </CourseInformationCode>
+    <CourseInformationID>3543</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96429</OfferingID>
+    <Code>D4526F-6ET1A/A</Code>
+    <Name>AWARDS FOR IT USERS (START IT - ITQ) </Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-10-04T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>E3 C&amp;G AWARD FOR IT USERS 4249 (START IT - ITQ)</CourseInformation>
+    <CourseInformationCode>DMIT002P            </CourseInformationCode>
+    <CourseInformationID>3372</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96292</OfferingID>
+    <Code>D6070F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN CREATIVE MEDIA </Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96475</OfferingID>
+    <Code>D6134F-6FY2B/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN ART &amp; DESIGN (INTERACTIVE MEDIA)</Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96476</OfferingID>
+    <Code>D6334F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN VOCATIONAL STUDIES</Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 EDEXCEL DIPLOMA IN VOCATIONAL STUDIES</CourseInformation>
+    <CourseInformationCode>DMIT005F            </CourseInformationCode>
+    <CourseInformationID>3379</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96484</OfferingID>
+    <Code>DP6386F-6EY1A/A</Code>
+    <Name>QAA ACCESS TO HE DIPLOMA (COMPUTING PATHWAY)</Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>QAA ACCESS TO HE DIPLOMA (COMPUTING PATHWAY)</CourseInformation>
+    <CourseInformationCode>ACCESS07P           </CourseInformationCode>
+    <CourseInformationID>3542</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96294</OfferingID>
+    <Code>E0310F-6DY1A/A</Code>
+    <Name>QAA ACCESS TO HE DIPLOMA (HUMANITIES PATHWAY) - DAY</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-28T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>QAA ACCESS TO HE DIPLOMA (HUMANITIES PATHWAY)</CourseInformation>
+    <CourseInformationCode>ACCESS04P           </CourseInformationCode>
+    <CourseInformationID>3417</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96293</OfferingID>
+    <Code>E0310F-6EY1A/A</Code>
+    <Name>QAA ACCESS TO HE DIPLOMA (HUMANITIES PATHWAY) - EVE</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-26T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>QAA ACCESS TO HE DIPLOMA (HUMANITIES PATHWAY)</CourseInformation>
+    <CourseInformationCode>ACCESS04P           </CourseInformationCode>
+    <CourseInformationID>3417</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96386</OfferingID>
+    <Code>E0831U-6EY1A/A</Code>
+    <Name>CERTIFICATE IN EDUCATION (FE)</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>TEESSIDE UNIVERSITY - CERTIFICATE IN EDUCATION: EDUCATION AND TRAINING (CERT ED)</CourseInformation>
+    <CourseInformationCode>HED031P             </CourseInformationCode>
+    <CourseInformationID>3531</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96387</OfferingID>
+    <Code>E0900U-6EY1A/A</Code>
+    <Name>PROFESSIONAL GRADUATE CERTIFICATE IN EDUCATION PGCE (FE) </Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>TEESSIDE UNIVERSITY - PROFESSIONAL GRADUATE CERTIFICATE IN EDUCATION: EDUCATION &amp; TRAINING (PGCE)</CourseInformation>
+    <CourseInformationCode>HED005P             </CourseInformationCode>
+    <CourseInformationID>3384</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96389</OfferingID>
+    <Code>E2752U-6EY1A/A</Code>
+    <Name>BA (HONS) IN EDUCATION STUDIES </Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96297</OfferingID>
+    <Code>E3184F-6DP1A/A</Code>
+    <Name>AAT L3 DIPLOMA IN ACCOUNTING </Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 AAT DIPLOMA IN ACCOUNTING</CourseInformation>
+    <CourseInformationCode>EMAC004P            </CourseInformationCode>
+    <CourseInformationID>3378</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96466</OfferingID>
+    <Code>E3185F-6DY1A/A</Code>
+    <Name>AAT L2 CERTIFICATE IN ACCOUNTING</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-13T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 AAT CERTIFICATE IN ACCOUNTING</CourseInformation>
+    <CourseInformationCode>EMAC002P            </CourseInformationCode>
+    <CourseInformationID>3376</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96442</OfferingID>
+    <Code>E3249F-6FY2B/A</Code>
+    <Name>L3 BTEC EXTENDED DIPLOMA IN APPLIED SCIENCE </Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96411</OfferingID>
+    <Code>E3285F-6DY1A/A</Code>
+    <Name>L2 CERTIFICATE ADMINISTRATION P/T</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96470</OfferingID>
+    <Code>E3389F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN BUSINESS (6 UNITS)</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96299</OfferingID>
+    <Code>E3473F-6DP1A/A</Code>
+    <Name>NVQ L3 CERTIFICATE IN MANAGEMENT</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96301</OfferingID>
+    <Code>E3477F-6DY1A/A</Code>
+    <Name>L5 DIPLOMA IN MANAGEMENT &amp; LEADERSHIP </Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-17T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96308</OfferingID>
+    <Code>E3499F-6DP1A/A</Code>
+    <Name>L4 CERTIFICATE IN LEADING THE INTERNAL QUALITY ASSURANCE PROCESSES &amp; PRACTICE</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96309</OfferingID>
+    <Code>E4036F-6DP1A/A</Code>
+    <Name>L4 DIPLOMA IN ADVICE &amp; GUIDANCE</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96320</OfferingID>
+    <Code>E4094F-6DP1A/A</Code>
+    <Name>L3 CERTIFICATE IN ADVICE &amp; GUIDANCE</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96325</OfferingID>
+    <Code>E4393F-6EY1A/A</Code>
+    <Name>QAA ACCESS TO HE DIPLOMA (SCIENCE PATHWAY) </Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-26T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>QAA ACCESS TO HE DIPLOMA (SCIENCE PATHWAY)</CourseInformation>
+    <CourseInformationCode>ACCESS03P           </CourseInformationCode>
+    <CourseInformationID>3416</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96402</OfferingID>
+    <Code>E4462U-6DY1A/A</Code>
+    <Name>FOUNDATION DEGREE IN SUPPORTING TEACHING IN SCHOOLS</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-17T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96327</OfferingID>
+    <Code>E4475F-6EY1A/A</Code>
+    <Name>QAA ACCESS TO HE DIPLOMA (EDUCATION STUDIES PATHWAY) </Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-28T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>QAA ACCESS TO HE DIPLOMA (EDUCATION STUDIES PATHWAY)</CourseInformation>
+    <CourseInformationCode>ACCESS05P           </CourseInformationCode>
+    <CourseInformationID>3418</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96333</OfferingID>
+    <Code>E4709F-6ET2A/A</Code>
+    <Name>L4 CERTIFICATE IN EDUCATION AND TRAINING</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-01-13T00:00:00+00:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L4 C&amp;G CERTIFICATE IN EDUCATION &amp; TRAINING</CourseInformation>
+    <CourseInformationCode>EMAC007P            </CourseInformationCode>
+    <CourseInformationID>3383</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96321</OfferingID>
+    <Code>E4710F-6ET1A/A</Code>
+    <Name>L3 AWARD IN EDUCATION AND TRAINING</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-16T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 C&amp;G AWARD IN EDUCATION &amp; TRAINING</CourseInformation>
+    <CourseInformationCode>EMAC006P            </CourseInformationCode>
+    <CourseInformationID>3382</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96489</OfferingID>
+    <Code>E6140U-6EY1A/A</Code>
+    <Name>TEESSIDE UNIVERSITY - BA (HONS) IN EDUCATION &amp; TRAINING : EMAC 15 P/T EVE YEAR 1/2</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-29T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+    <CourseInformation>TEESSIDE UNIVERSITY - BA (HONS) IN EDUCATION &amp; TRAINING</CourseInformation>
+    <CourseInformationCode>HED011P             </CourseInformationCode>
+    <CourseInformationID>3471</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96482</OfferingID>
+    <Code>E6169F-6FY1A/A</Code>
+    <Name>AAT L2 DIPLOMA IN ACCOUNTING &amp; BUSINESS</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 AAT DIPLOMA IN ACCOUNTING &amp; BUSINESS</CourseInformation>
+    <CourseInformationCode>EMAC001F            </CourseInformationCode>
+    <CourseInformationID>3380</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96485</OfferingID>
+    <Code>E6352F-6DY1A/A</Code>
+    <Name>QAA ACCESS TO HE DIPLOMA (APPLIED LAW PATHWAY)</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96443</OfferingID>
+    <Code>E6380F-6FY1A/A</Code>
+    <Name>L3 SUBISIDARY DIPLOMA IN APPLIED SCIENCE </Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96500</OfferingID>
+    <Code>E6381F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN BUSINESS (9 UNITS) </Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96424</OfferingID>
+    <Code>EP6339F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN BUSINESS &amp; ADMINISTRATION</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 OCR DIPLOMA IN ADMINISTRATION (BUSINESS PROFESSIONAL)</CourseInformation>
+    <CourseInformationCode>EMAC021P            </CourseInformationCode>
+    <CourseInformationID>3467</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96483</OfferingID>
+    <Code>EP6343F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN ADMINISTRATION </Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96390</OfferingID>
+    <Code>F0210U-6DY1A/A</Code>
+    <Name>HNC IN FABRICATION &amp; WELDING</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HNC IN FABRICATION &amp; WELDING</CourseInformation>
+    <CourseInformationCode>HED012P             </CourseInformationCode>
+    <CourseInformationID>3482</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96492</OfferingID>
+    <Code>F1091F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN VEHICLE FITTING PRINCIPLES</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96391</OfferingID>
+    <Code>F2005U-6DY1A/A</Code>
+    <Name>HND IN MANUFACTURING (FAB &amp; WELD)</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-15T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HND IN MANUFACTURING (FABRICATION &amp; WELDING)</CourseInformation>
+    <CourseInformationCode>HED013P             </CourseInformationCode>
+    <CourseInformationID>3483</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96344</OfferingID>
+    <Code>F3193F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN ENGINEERING - F&amp;W</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96501</OfferingID>
+    <Code>F3324F-6DY1A/A</Code>
+    <Name>PEARSON EDEXCEL L3 DIPLOMA IN MANUFACTURING (FAB &amp; WELD)</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL DIPLOMA IN MANUFACTURING (FABRICATION &amp; WELDING)</CourseInformation>
+    <CourseInformationCode>FWA004P             </CourseInformationCode>
+    <CourseInformationID>3536</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96480</OfferingID>
+    <Code>F3324F-6DY2B/A</Code>
+    <Name>L3 DIPLOMA IN MANUFACTURING (FAB &amp; WELD) </Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL DIPLOMA IN MANUFACTURING (FABRICATION &amp; WELDING)</CourseInformation>
+    <CourseInformationCode>FWA004P             </CourseInformationCode>
+    <CourseInformationID>3536</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96499</OfferingID>
+    <Code>F3324F-6FY2B/A</Code>
+    <Name>PEARSON EDEXCEL L3 DIPLOMA IN MANUFACTURING (FAB &amp; WELD) (FL3) : FWA 15 F/T YEAR 2/2 DIRECT</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL DIPLOMA IN MANUFACTURING (FABRICATION &amp; WELDING)</CourseInformation>
+    <CourseInformationCode>FWA004P             </CourseInformationCode>
+    <CourseInformationID>3536</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96415</OfferingID>
+    <Code>F3406F-6DY1B/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN ENGINEERING (FAB &amp; WELD)</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY DIPLOMA IN ENGINEERING (FABRICATION &amp; WELDING)</CourseInformation>
+    <CourseInformationCode>FWA003P             </CourseInformationCode>
+    <CourseInformationID>3529</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96359</OfferingID>
+    <Code>F3406F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN ENGINEERING (FAB &amp; WELD)</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY DIPLOMA IN ENGINEERING (FABRICATION &amp; WELDING)</CourseInformation>
+    <CourseInformationCode>FWA003P             </CourseInformationCode>
+    <CourseInformationID>3529</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96479</OfferingID>
+    <Code>F4028F-6FY1A/A</Code>
+    <Name>L3 4290-13 DIPLOMA IN LIGHT VEHICLE MAINTENANCE &amp; REPAIR PRINCIPLES</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 C&amp;G 4290-13 DIPLOMA IN LIGHT VEHICLE MAINTENANCE &amp; REPAIR PRINCIPLES</CourseInformation>
+    <CourseInformationCode>FWA009F             </CourseInformationCode>
+    <CourseInformationID>3539</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96413</OfferingID>
+    <Code>F4095F-6DY1A/A</Code>
+    <Name>L2 DIPLOMA IN PERFORMING ENGINEERING OPERATIONS </Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96348</OfferingID>
+    <Code>F4210F-6FY1A/A</Code>
+    <Name>L2 4290-17  CERTIFICATE IN LIGHT VEHICLE MAINTENANCE &amp; REPAIR</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96463</OfferingID>
+    <Code>F4315F-6FY1A/A</Code>
+    <Name>L2 2850 DIPLOMA IN ENGINEERING (FAB &amp; WELD) </Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 C&amp;G 2850 DIPLOMA IN ENGINEERING (FABRICATION &amp; WELDING)</CourseInformation>
+    <CourseInformationCode>FWA002P             </CourseInformationCode>
+    <CourseInformationID>3406</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96356</OfferingID>
+    <Code>F4428F-6FY1A/A</Code>
+    <Name>L3 2850 DIPLOMA IN ENGINEERING (FAB &amp; WELD)</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96426</OfferingID>
+    <Code>F4606F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN VEHICLE TECHNOLOGY</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-28T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96416</OfferingID>
+    <Code>F4675F-6ET1A/A</Code>
+    <Name>INTRODUCTORY WELDING SKILLS </Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-22T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1/2 C&amp;G AWARD IN INTRODUCTORY WELDING</CourseInformation>
+    <CourseInformationCode>FWA001P             </CourseInformationCode>
+    <CourseInformationID>3390</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96417</OfferingID>
+    <Code>F6266F-6FY1A/A</Code>
+    <Name>L1 3902-11 IN VEHICLE SYSTEMS MAINTENANCE </Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>E3/L1 C&amp;G 3902 DIPLOMA IN VEHICLE SYSTEMS MAINTENANCE</CourseInformation>
+    <CourseInformationCode>FWA008F             </CourseInformationCode>
+    <CourseInformationID>3513</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96453</OfferingID>
+    <Code>F6267F-6FY1A/A</Code>
+    <Name>ENTRY LEVEL 3902 DIPLOMA IN VEHICLE SYSTEMS</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>E3/L1 C&amp;G 3902 DIPLOMA IN VEHICLE SYSTEMS MAINTENANCE</CourseInformation>
+    <CourseInformationCode>FWA008F             </CourseInformationCode>
+    <CourseInformationID>3513</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96467</OfferingID>
+    <Code>F6294F-6FY1A/A</Code>
+    <Name>L1 4290-11 DIPLOMA IN VEHICLE MAINTENANCE</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 C&amp;G 4290-11 DIPLOMA IN VEHICLE MAINTENANCE</CourseInformation>
+    <CourseInformationCode>FWA005F             </CourseInformationCode>
+    <CourseInformationID>3412</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96296</OfferingID>
+    <Code>H0488F-6DY1A/A</Code>
+    <Name>QAA ACCESS TO HE DIPLOMA (HEALTH STUDIES PATHWAY) - DAY</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-03T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>QAA ACCESS TO HE DIPLOMA (HEALTH STUDIES PATHWAY)</CourseInformation>
+    <CourseInformationCode>ACCESS02P           </CourseInformationCode>
+    <CourseInformationID>3415</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96295</OfferingID>
+    <Code>H0488F-6EY1A/A</Code>
+    <Name>QAA ACCESS TO HE DIPLOMA (HEALTH STUDIES PATHWAY) - EVE</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-04T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>QAA ACCESS TO HE DIPLOMA (HEALTH STUDIES PATHWAY)</CourseInformation>
+    <CourseInformationCode>ACCESS02P           </CourseInformationCode>
+    <CourseInformationID>3415</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96388</OfferingID>
+    <Code>H1335U-6DY1A/A</Code>
+    <Name>FOUNDATION DEGREE IN EARLY YEARS EDUCATION</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-20T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>TEESSIDE UNIVERSITY - FOUNDATION DEGREE IN EARLY YEARS EDUCATION</CourseInformation>
+    <CourseInformationCode>HED021P             </CourseInformationCode>
+    <CourseInformationID>3504</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96372</OfferingID>
+    <Code>H2378F-6FY1A/A</Code>
+    <Name>L2 FIRST DIPLOMA IN HEALTH &amp; SOCIAL CARE </Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96427</OfferingID>
+    <Code>H2521F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA FOR PROGRESSION</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96371</OfferingID>
+    <Code>H2528F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN CHILDCARE AND EDUCATION</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96364</OfferingID>
+    <Code>H3199F-6FY1A/A</Code>
+    <Name>L2 CERTIFICATE IN CHILDREN &amp; YOUNG PEOPLES WORKFORCE</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 CACHE CERTIFICATE IN CHILDREN &amp; YOUNG PEOPLE'S WORKFORCE</CourseInformation>
+    <CourseInformationCode>HC002F              </CourseInformationCode>
+    <CourseInformationID>3462</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96374</OfferingID>
+    <Code>H3259F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN HEALTH &amp; SOCIAL CARE </Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96423</OfferingID>
+    <Code>H3260F-6FY2B/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN HEALTH &amp; SOCIAL CARE </Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96465</OfferingID>
+    <Code>H3301F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN HEALTH &amp; SOCIAL CARE</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-15T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96407</OfferingID>
+    <Code>H3495F-6EY1A/A</Code>
+    <Name>L2 DIPLOMA IN HEALTH &amp; SOCIAL CARE (ADULTS)</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-28T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 C&amp;G DIPLOMA IN HEALTH &amp; SOCIAL CARE (ADULTS)</CourseInformation>
+    <CourseInformationCode>HC008P              </CourseInformationCode>
+    <CourseInformationID>3538</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96361</OfferingID>
+    <Code>H3509F-6EY1A/A</Code>
+    <Name>L2 CERTIFICATE FOR CHILDREN &amp; YOUNG PEOPLES WORKFORCE P/T</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-05T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 C&amp;G CERTIFICATE FOR CHILDREN &amp; YOUNG PEOPLE'S WORKFORCE DEVELOPMENT</CourseInformation>
+    <CourseInformationCode>HC005P              </CourseInformationCode>
+    <CourseInformationID>3425</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96408</OfferingID>
+    <Code>H3528F-6EY1A/A</Code>
+    <Name>L3 DIPLOMA IN HEALTH &amp; SOCIAL CARE (ADULTS) P/T</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-11T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 C&amp;G DIPLOMA IN HEALTH &amp; SOCIAL CARE (ADULTS)</CourseInformation>
+    <CourseInformationCode>HC009P              </CourseInformationCode>
+    <CourseInformationID>3548</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96448</OfferingID>
+    <Code>H4055F-6FY1A/A</Code>
+    <Name>L2 CERTIFICATE FOR PROGRESSION</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 CERTIFICATE IN PROGRESSION (INTRODUCTION TO ACCESS)</CourseInformation>
+    <CourseInformationCode>ACCESS01F           </CourseInformationCode>
+    <CourseInformationID>3413</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96409</OfferingID>
+    <Code>H4111F-6DY1A/A</Code>
+    <Name>L5 DIPLOMA IN LEADERSHIP FOR HEALTH &amp; SOCIAL CARE &amp; CHILDREN &amp; YOUNG PEOPLES SERVICES</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-08T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96502</OfferingID>
+    <Code>H4132F-6DY1A/A</Code>
+    <Name>C&amp;G L2 CERTIFICATE IN SUPPORTING TEACHING &amp; LEARNING IN SCHOOLS </Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-04T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 C&amp;G CERTIFICATE IN SUPPORTING TEACHING &amp; LEARNING IN SCHOOLS</CourseInformation>
+    <CourseInformationCode>HC001P              </CourseInformationCode>
+    <CourseInformationID>3420</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96373</OfferingID>
+    <Code>H4132F-6EY1A/A</Code>
+    <Name>L2 CERTIFICATE IN SUPPORTING TEACHING &amp; LEARNING IN SCHOOLS</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-04T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 C&amp;G CERTIFICATE IN SUPPORTING TEACHING &amp; LEARNING IN SCHOOLS</CourseInformation>
+    <CourseInformationCode>HC001P              </CourseInformationCode>
+    <CourseInformationID>3420</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96362</OfferingID>
+    <Code>H4133F-6DP1A/A</Code>
+    <Name>L3 CERTIFICATE IN SUPPORTING TEACHING &amp; LEARNING IN SCHOOLS </Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-05T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 C&amp;G CERTIFICATE IN SUPPORTING TEACHING &amp; LEARNING IN SCHOOLS</CourseInformation>
+    <CourseInformationCode>HC002P              </CourseInformationCode>
+    <CourseInformationID>3421</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96410</OfferingID>
+    <Code>H4156F-6EP1A/A</Code>
+    <Name>L3 CHILDREN &amp; YOUNG PEOPLES WORKFORCE DEVELOPMENT P/T</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-12T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96360</OfferingID>
+    <Code>H4417F-6EY1A/A</Code>
+    <Name>L2 CERTIFICATE IN COUNSELLING SKILLS</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-04T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 NCFE CERTIFICATE IN COUNSELLING SKILLS</CourseInformation>
+    <CourseInformationCode>HC003P              </CourseInformationCode>
+    <CourseInformationID>3424</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96490</OfferingID>
+    <Code>H4462U-6DY1A/A</Code>
+    <Name>TEESSIDE UNIVERSITY - FOUNDATION DEGREE IN SUPPORTING TEACHING IN SCHOOLS</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-20T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>TEESSIDE UNIVERSITY - FOUNDATION DEGREE IN SUPPORTING TEACHING IN SCHOOLS</CourseInformation>
+    <CourseInformationCode>HED022P             </CourseInformationCode>
+    <CourseInformationID>3505</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96363</OfferingID>
+    <Code>H4481F-6EY1A/A</Code>
+    <Name>L3 DIPLOMA IN COUNSELLING SKILLS </Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-06T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 NCFE DIPLOMA IN COUNSELLING SKILLS</CourseInformation>
+    <CourseInformationCode>HC004P              </CourseInformationCode>
+    <CourseInformationID>3423</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96365</OfferingID>
+    <Code>H4483F-6DY1A/A</Code>
+    <Name>L2 AWARD IN MENTORING</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-16T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96449</OfferingID>
+    <Code>H4619F-6FY1A/A</Code>
+    <Name>ONE AWARDS IN INDEPENDENT LIVING</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96418</OfferingID>
+    <Code>H4717F-6FY1A/A</Code>
+    <Name>L3 90 CREDIT DIPLOMA IN HEALTH AND SOCIAL CARE</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96437</OfferingID>
+    <Code>H6178F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN EXPLORING THE CARING SECTORS</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-08-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96381</OfferingID>
+    <Code>H6233F-6FY1A/A</Code>
+    <Name>ONE AWARDS L2 DIPLOMA IN SKILLS FOR EMPLOYMENT TRAINING &amp; PERSONAL DEVELOPMENT</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96454</OfferingID>
+    <Code>H6236F-6EY1A/A</Code>
+    <Name>L3 DIPLOMA FOR THE EARLY YEARS PRACTITIONER P/T</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-10-04T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 C&amp;G DIPLOMA FOR THE EARLY YEARS PRACTITIONER (EARLY YEARS EDUCATOR)</CourseInformation>
+    <CourseInformationCode>HC006P              </CourseInformationCode>
+    <CourseInformationID>3426</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96464</OfferingID>
+    <Code>HP4575F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN CARING FOR CHILDREN</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 CACHE DIPLOMA IN CARING FOR CHILDREN</CourseInformation>
+    <CourseInformationCode>HC004F              </CourseInformationCode>
+    <CourseInformationID>3477</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96384</OfferingID>
+    <Code>HP6199F-6FY1A/A</Code>
+    <Name>L3 CERTIFICATE IN CHILDCARE &amp; EDUCATION </Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96471</OfferingID>
+    <Code>HP6199F-6FY2B/A</Code>
+    <Name>L3 CERTIFICATE IN CHILDCARE &amp; EDUCATION YR2</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-09-15T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96473</OfferingID>
+    <Code>I0001F-6FY1A/A</Code>
+    <Name>L4 BEAUTY THERAPY</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-29T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96322</OfferingID>
+    <Code>I1710F-6DT1A/A</Code>
+    <Name>L2 CERTIFICATE IN COSMETIC MAKE-UP</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-29T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96323</OfferingID>
+    <Code>I3015F-6ET1A/A</Code>
+    <Name>L2 CERTIFICATE IN SWEDISH MASSAGE </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-20T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 VTCT CERTIFICATE IN SWEDISH MASSAGE</CourseInformation>
+    <CourseInformationCode>HCHB007P            </CourseInformationCode>
+    <CourseInformationID>3400</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96326</OfferingID>
+    <Code>I3172F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN WOMENS HAIRDRESSING</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 VTCT DIPLOMA IN HAIRDRESSING</CourseInformation>
+    <CourseInformationCode>HCHB006F            </CourseInformationCode>
+    <CourseInformationID>3391</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96328</OfferingID>
+    <Code>I3173F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN WOMENS HAIRDRESSING</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 VTCT DIPLOMA IN HAIRDRESSING</CourseInformation>
+    <CourseInformationCode>HCHB005F            </CourseInformationCode>
+    <CourseInformationID>3388</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96491</OfferingID>
+    <Code>I3182F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN BARBERING</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96382</OfferingID>
+    <Code>I3187F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN HAIRDRESSING </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 VTCT DIPLOMA IN HAIRDRESSING</CourseInformation>
+    <CourseInformationCode>HCHB004F            </CourseInformationCode>
+    <CourseInformationID>3389</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96422</OfferingID>
+    <Code>I3274F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN BEAUTY THERAPY</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-01T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96332</OfferingID>
+    <Code>I3275F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN PROFESSIONAL COOKERY</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 C&amp;G DIPLOMA IN INTRODUCTION TO PROFESSIONAL COOKERY</CourseInformation>
+    <CourseInformationCode>HCHB007F            </CourseInformationCode>
+    <CourseInformationID>3395</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96334</OfferingID>
+    <Code>I3276F-6DY1A/A</Code>
+    <Name>L2 DIPLOMA IN PROFESSIONAL COOKERY P/T</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 C&amp;G NVQ DIPLOMA IN PROFESSIONAL COOKERY</CourseInformation>
+    <CourseInformationCode>HCHB003P            </CourseInformationCode>
+    <CourseInformationID>3393</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96337</OfferingID>
+    <Code>I3276F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN PROFESSIONAL COOKERY </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-17T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 C&amp;G NVQ DIPLOMA IN PROFESSIONAL COOKERY</CourseInformation>
+    <CourseInformationCode>HCHB003P            </CourseInformationCode>
+    <CourseInformationID>3393</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96339</OfferingID>
+    <Code>I3279F-6EY1A/A</Code>
+    <Name>L3 DIPLOMA IN PROFESSIONAL COOKERY P/T</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96343</OfferingID>
+    <Code>I3279F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN PROFESSIONAL COOKERY (PREPARATION &amp; COOKING) </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 C&amp;G NVQ DIPLOMA IN PROFESSIONAL COOKERY (PREPARATION &amp; COOKING)</CourseInformation>
+    <CourseInformationCode>HCHB005P            </CourseInformationCode>
+    <CourseInformationID>3398</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96420</OfferingID>
+    <Code>I3282F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN BEAUTY THERAPY</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 VTCT DIPLOMA IN BEAUTY THERAPY</CourseInformation>
+    <CourseInformationCode>HCHB010F            </CourseInformationCode>
+    <CourseInformationID>3402</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96472</OfferingID>
+    <Code>I4045F-6FY2B/A</Code>
+    <Name>L3 DIPLOMA IN PRODUCTION ARTS (MAKE-UP)</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY / DIPLOMA IN PRODUCTION ARTS (MAKE-UP)</CourseInformation>
+    <CourseInformationCode>HCHB013F            </CourseInformationCode>
+    <CourseInformationID>3434</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96349</OfferingID>
+    <Code>I4079F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN PRODUCTION ARTS (MAKE-UP) </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY / DIPLOMA IN PRODUCTION ARTS (MAKE-UP)</CourseInformation>
+    <CourseInformationCode>HCHB013F            </CourseInformationCode>
+    <CourseInformationID>3434</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96350</OfferingID>
+    <Code>I4080F-6DY1A/A</Code>
+    <Name>NEW DIRECTIONS L2 DIPLOMA IN WOMENS HAIRDRESSING</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-07T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96405</OfferingID>
+    <Code>I4081F-6DY1A/A</Code>
+    <Name>NEW DIRECTIONS L3 DIPLOMA IN BEAUTY THERAPY </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96353</OfferingID>
+    <Code>I4123F-6DY1A/A</Code>
+    <Name>NEW DIRECTIONS L3 DIPLOMA IN WOMENS HAIRDRESSING</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96355</OfferingID>
+    <Code>I4478F-6DY1A/A</Code>
+    <Name>NEW DIRECTIONS  L2 DIPLOMA IN BEAUTY THERAPY </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96354</OfferingID>
+    <Code>I4487F-6DY1A/A</Code>
+    <Name>NEW DIRECTIONS  L2 COMPLEMENTARY THERAPIES</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-28T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 NEW DIRECTIONS VTCT DIPLOMA IN COMPLEMENTARY THERAPIES</CourseInformation>
+    <CourseInformationCode>HCHB006P            </CourseInformationCode>
+    <CourseInformationID>3399</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96378</OfferingID>
+    <Code>I4610F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN BEAUTY THERAPY </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96352</OfferingID>
+    <Code>I4740F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN BEAUTY THERAPY - MASSAGE </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 VTCT NVQ DIPLOMA IN BEAUTY THERAPY - MASSAGE</CourseInformation>
+    <CourseInformationCode>HCHB011P            </CourseInformationCode>
+    <CourseInformationID>3533</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96458</OfferingID>
+    <Code>I6271F-6EY1A/A</Code>
+    <Name>L2 CERTIFICATE IN GENERAL PATISSERIE &amp; CONFECTIONERY P/T</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-16T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 C&amp;G CERTIFICATE IN PROFESSIONAL PATISSERIE &amp; CONFECTIONERY</CourseInformation>
+    <CourseInformationCode>HCHB002P            </CourseInformationCode>
+    <CourseInformationID>3392</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96493</OfferingID>
+    <Code>I6366F-6EY1A/A</Code>
+    <Name>L3 DIPLOMA IN PROFESSIONAL COOKERY (PATISSERIE &amp; CONFECTIONERY)</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 C&amp;G NVQ DIPLOMA IN PROFESSIONAL COOKERY (PATISSERIE AND CONFECTIONERY)</CourseInformation>
+    <CourseInformationCode>HCHB010P            </CourseInformationCode>
+    <CourseInformationID>3526</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96406</OfferingID>
+    <Code>IP4589F-6DY1A/A</Code>
+    <Name>NEW DIRECTIONS  L1 DIPLOMA IN HAIRDRESSING </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-08-31T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96346</OfferingID>
+    <Code>IP6179-6ET1A/A</Code>
+    <Name>L2 CERTIFICATE IN NAIL TECHNOLOGY</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-10-04T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 VTCT CERTIFICATE IN NAIL TECHNOLOGY</CourseInformation>
+    <CourseInformationCode>HCHB009P            </CourseInformationCode>
+    <CourseInformationID>3401</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96478</OfferingID>
+    <Code>P2399F-6FY1A/A</Code>
+    <Name>NATIONAL DIPLOMA IN SPORT</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2017-01-23T00:00:00+00:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96392</OfferingID>
+    <Code>P2753U-6FY1A/A</Code>
+    <Name>HND PUBLIC SERVICES</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96393</OfferingID>
+    <Code>P2969U-6DY1A/A</Code>
+    <Name>FOUNDATION DEGREE IN SPORT COACHING &amp; EXERCISE </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-22T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>L4/L5 FOUNDATION DEGREE (FDSC) IN SPORTS COACHING AND EXERCISE</CourseInformation>
+    <CourseInformationCode>HED010P             </CourseInformationCode>
+    <CourseInformationID>3446</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96303</OfferingID>
+    <Code>P3164F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN PUBLIC SERVICES </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 SUBSIDIARY/EXTENDED DIPLOMA IN PUBLIC SERVICES</CourseInformation>
+    <CourseInformationCode>SPS001F             </CourseInformationCode>
+    <CourseInformationID>3436</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96304</OfferingID>
+    <Code>P3165F-6FY2B/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN PUBLIC SERVICES</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>L3 SUBSIDIARY/EXTENDED DIPLOMA IN PUBLIC SERVICES</CourseInformation>
+    <CourseInformationCode>SPS001F             </CourseInformationCode>
+    <CourseInformationID>3436</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96305</OfferingID>
+    <Code>P3166F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN PUBLIC SERVICES </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 DIPLOMA IN PUBLIC SERVICES</CourseInformation>
+    <CourseInformationCode>SPS002F             </CourseInformationCode>
+    <CourseInformationID>3438</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96310</OfferingID>
+    <Code>P3168F-6FY2B/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN SPORT </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>L3 BTEC SUBSIDIARY/EXTENDED DIPLOMA SPORT (DEVELOPMENT COACHING AND FITNESS)</CourseInformation>
+    <CourseInformationCode>SPS004F             </CourseInformationCode>
+    <CourseInformationID>3440</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96311</OfferingID>
+    <Code>P3169F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN SPORT </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 BTEC DIPLOMA IN SPORT</CourseInformation>
+    <CourseInformationCode>SPS005F             </CourseInformationCode>
+    <CourseInformationID>3444</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96503</OfferingID>
+    <Code>P3170F-6FY2B/A</Code>
+    <Name>PEARSON EDEXCEL L3 DIPLOMA IN TRAVEL &amp; TOURISM </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96279</OfferingID>
+    <Code>P3178F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN SPORT </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 BTEC SUBSIDIARY/EXTENDED DIPLOMA SPORT (DEVELOPMENT COACHING AND FITNESS)</CourseInformation>
+    <CourseInformationCode>SPS004F             </CourseInformationCode>
+    <CourseInformationID>3440</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96331</OfferingID>
+    <Code>P3239F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA IN TRAVEL &amp; TOURISM </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96345</OfferingID>
+    <Code>P3472F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN TRAVEL &amp; TOURISM </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96277</OfferingID>
+    <Code>P4049F-6DT1A/A</Code>
+    <Name>L2 CERTIFICATE IN FITNESS INSTRUCTING (GYM BASED EXERCISE)</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-26T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 CERTIFICATE IN FITNESS INSTRUCTING (GYM) (QCF)</CourseInformation>
+    <CourseInformationCode>SPS007P             </CourseInformationCode>
+    <CourseInformationID>3553</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96432</OfferingID>
+    <Code>P4074F-6FY2B/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN TRAVEL &amp; TOURISM YR 2</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-12T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96312</OfferingID>
+    <Code>P4292F-6DY1A/A</Code>
+    <Name>L2 AWARD IN SPECTATOR SAFETY </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 AWARD IN SPECTATOR SAFETY</CourseInformation>
+    <CourseInformationCode>SPS004P             </CourseInformationCode>
+    <CourseInformationID>3447</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96438</OfferingID>
+    <Code>P4714F-6FY1A/A</Code>
+    <Name>L1 DIPLOMA FOR ENTRY TO THE UNIFORMED SERVICES </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1  DIPLOMA FOR ENTRY TO THE UNIFORMED SERVICE </CourseInformation>
+    <CourseInformationCode>SPS003F             </CourseInformationCode>
+    <CourseInformationID>3439</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96313</OfferingID>
+    <Code>P4760F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA FOR ENTRY TO THE UNIFORMED SERVICES</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96477</OfferingID>
+    <Code>P6333F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN FITNESS INSTRUCTING &amp; PERSONAL TRAINING </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96324</OfferingID>
+    <Code>P6350-6FY1A/A</Code>
+    <Name>L2 FIRST CERTIFICATE IN TRAVEL &amp; TOURISM </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96486</OfferingID>
+    <Code>P6354F-6EY1A/A</Code>
+    <Name>L2 CERTIFICATE IN FITNESS INSTRUCTING</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-22T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96494</OfferingID>
+    <Code>P6356F-6EY1A/A</Code>
+    <Name>ACTIVEIQ L2 CERTIFICATE IN DELIVERING PHYSICAL ACTIVITIES TO CHILDREN UNDER 5</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96497</OfferingID>
+    <Code>P6358F-6EY1A/A</Code>
+    <Name>ACTIVEIQ NVQ L2 DIPLOMA IN INSTRUCTING EXERCISE &amp;  FITNESS</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96495</OfferingID>
+    <Code>P6359F-6EY1A/A</Code>
+    <Name>ACTIVEIQ L3 CERTIFICATE IN SUPPORTING THE DELIVERY OF PHYSICAL EDUCATION &amp; SCHOOL SPORT</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-20T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96488</OfferingID>
+    <Code>P6360F-6EY1A/A</Code>
+    <Name>ACTIVEIQ L3 DIPLOMA IN SPORTS MASSAGE THERAPY</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96487</OfferingID>
+    <Code>P6362F-6DY1A/A</Code>
+    <Name>L3 CERTIFICATE IN PERSONAL TRAINING </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96496</OfferingID>
+    <Code>P6363F-6DY1A/A</Code>
+    <Name>ACTIVEIQ L3 DIPLOMA IN EXERCISE REFERRAL</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-09-23T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96439</OfferingID>
+    <Code>S0090F-6DY1A/A</Code>
+    <Name>GCSE MATHEMATICS DAY</Name>
+    <CollegeLevelName>ENGLISH AND MATHEMATICS</CollegeLevelName>
+    <StartDate>2016-09-16T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 GCSE ENGLISH / MATHEMATICS / SCIENCE</CourseInformation>
+    <CourseInformationCode>SFS001P             </CourseInformationCode>
+    <CourseInformationID>3472</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96440</OfferingID>
+    <Code>S0090F-6EY1A/A</Code>
+    <Name>GCSE MATHEMATICS EVENING</Name>
+    <CollegeLevelName>ENGLISH AND MATHEMATICS</CollegeLevelName>
+    <StartDate>2016-09-17T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 GCSE ENGLISH / MATHEMATICS / SCIENCE</CourseInformation>
+    <CourseInformationCode>SFS001P             </CourseInformationCode>
+    <CourseInformationID>3472</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96441</OfferingID>
+    <Code>S0227F-6DY1A/A</Code>
+    <Name>GCSE ENGLISH DAY</Name>
+    <CollegeLevelName>ENGLISH AND MATHEMATICS</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 GCSE ENGLISH / MATHEMATICS / SCIENCE</CourseInformation>
+    <CourseInformationCode>SFS001P             </CourseInformationCode>
+    <CourseInformationID>3472</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96317</OfferingID>
+    <Code>S0227F-6EY1A/A</Code>
+    <Name>GCSE ENGLISH EVENING</Name>
+    <CollegeLevelName>ENGLISH AND MATHEMATICS</CollegeLevelName>
+    <StartDate>2016-09-15T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 GCSE ENGLISH / MATHEMATICS / SCIENCE</CourseInformation>
+    <CourseInformationCode>SFS001P             </CourseInformationCode>
+    <CourseInformationID>3472</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96318</OfferingID>
+    <Code>S2422F-6DY1A/A</Code>
+    <Name>GCSE SCIENCE</Name>
+    <CollegeLevelName>ENGLISH AND MATHEMATICS</CollegeLevelName>
+    <StartDate>2016-09-16T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 GCSE ENGLISH / MATHEMATICS / SCIENCE</CourseInformation>
+    <CourseInformationCode>SFS001P             </CourseInformationCode>
+    <CourseInformationID>3472</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96444</OfferingID>
+    <Code>S5000F-6DP1A/A</Code>
+    <Name>IMPROVING LITERACY SKILLS</Name>
+    <CollegeLevelName>ENGLISH AND MATHEMATICS</CollegeLevelName>
+    <StartDate>2016-09-10T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>IMPROVING LITERACY SKILLS</CourseInformation>
+    <CourseInformationCode>SFS004P             </CourseInformationCode>
+    <CourseInformationID>3537</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96451</OfferingID>
+    <Code>S5010F-6EP1A/A</Code>
+    <Name>IMPROVING NUMERACY SKILLS </Name>
+    <CollegeLevelName>ENGLISH AND MATHEMATICS</CollegeLevelName>
+    <StartDate>2016-09-16T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>IMPROVING NUMERACY SKILLS</CourseInformation>
+    <CourseInformationCode>SFS003P             </CourseInformationCode>
+    <CourseInformationID>3511</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96445</OfferingID>
+    <Code>S5013F-6DP1A/A</Code>
+    <Name>CERTIFICATE IN ESOL SKILLS FOR LIFE</Name>
+    <CollegeLevelName>ENGLISH AND MATHEMATICS</CollegeLevelName>
+    <StartDate>2016-09-15T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>ESOL (ENGLISH FOR SPEAKERS OF OTHER LANGUAGES)</CourseInformation>
+    <CourseInformationCode>SFS002P             </CourseInformationCode>
+    <CourseInformationID>3495</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96446</OfferingID>
+    <Code>SP0721F-6FY1A/A</Code>
+    <Name>ACCESS TO FE LEVE L2 </Name>
+    <CollegeLevelName>ENGLISH AND MATHEMATICS</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96394</OfferingID>
+    <Code>T0083U-6DY1A/A</Code>
+    <Name>HND ELECTRICAL &amp; ELECTRONIC ENGINEERING </Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-18T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HND IN ELECTRICAL &amp; ELECTRONIC ENGINEERING</CourseInformation>
+    <CourseInformationCode>HED026P             </CourseInformationCode>
+    <CourseInformationID>3518</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96399</OfferingID>
+    <Code>T0608U-6DY1A/A</Code>
+    <Name>HNC IN MECHATRONICS</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HNC IN MECHATRONICS</CourseInformation>
+    <CourseInformationCode>HED025P             </CourseInformationCode>
+    <CourseInformationID>3517</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96395</OfferingID>
+    <Code>T0619U-6DY1A/A</Code>
+    <Name>HNC IN ELECTRICAL &amp; ELECTRONIC ENGINEERING </Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HNC IN ELECTRICAL &amp; ELECTRONIC ENGINEERING</CourseInformation>
+    <CourseInformationCode>HED014P             </CourseInformationCode>
+    <CourseInformationID>3484</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96396</OfferingID>
+    <Code>T0662U-6DY1A/A</Code>
+    <Name>HNC IN MANUFACTURING ENGINEERING</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HNC IN MANUFACTURING ENGINEERING</CourseInformation>
+    <CourseInformationCode>HED015P             </CourseInformationCode>
+    <CourseInformationID>3487</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96397</OfferingID>
+    <Code>T1465U-6DY1A/A</Code>
+    <Name>HNC IN INSTRUMENTATION AND CONTROL</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-21T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HNC IN INSTRUMENTATION &amp; CONTROL</CourseInformation>
+    <CourseInformationCode>HED017P             </CourseInformationCode>
+    <CourseInformationID>3489</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96335</OfferingID>
+    <Code>T3074F-6DY1A/A</Code>
+    <Name>L3 DIPLOMA IN ENGINEERING P/T</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-03T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL DIPLOMA IN ENGINEERING</CourseInformation>
+    <CourseInformationCode>ENG004P             </CourseInformationCode>
+    <CourseInformationID>3521</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96336</OfferingID>
+    <Code>T3227F-6DY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN ENGINEERING P/T</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-03T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY DIPLOMA IN ENGINEERING</CourseInformation>
+    <CourseInformationCode>ENG003P             </CourseInformationCode>
+    <CourseInformationID>3520</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96338</OfferingID>
+    <Code>T3227F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN ENGINEERING</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-18T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY / EXTENDED DIPLOMA IN ENGINEERING</CourseInformation>
+    <CourseInformationCode>ENG002F             </CourseInformationCode>
+    <CourseInformationID>3359</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96459</OfferingID>
+    <Code>T3228F-6FY1A/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN ENGINEERING</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-18T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY / EXTENDED DIPLOMA IN ENGINEERING</CourseInformation>
+    <CourseInformationCode>ENG002F             </CourseInformationCode>
+    <CourseInformationID>3359</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96430</OfferingID>
+    <Code>T3228F-6FY2B/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN ENGINEERING YR 2</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY / EXTENDED DIPLOMA IN ENGINEERING</CourseInformation>
+    <CourseInformationCode>ENG002F             </CourseInformationCode>
+    <CourseInformationID>3359</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96341</OfferingID>
+    <Code>T3229F-6FY1A/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN AERONAUTICAL ENGINEERING </Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY / EXTENDED DIPLOMA IN AERONAUTICAL ENGINEERING</CourseInformation>
+    <CourseInformationCode>ENG005F             </CourseInformationCode>
+    <CourseInformationID>3361</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96431</OfferingID>
+    <Code>T3229F-6FY2B/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN AERONAUTICAL ENGINEERING YR 2</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY / EXTENDED DIPLOMA IN AERONAUTICAL ENGINEERING</CourseInformation>
+    <CourseInformationCode>ENG005F             </CourseInformationCode>
+    <CourseInformationID>3361</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96340</OfferingID>
+    <Code>T3298F-6FY1A/A</Code>
+    <Name>L3 SUBSIDIARY DIPLOMA IN ENGINEERING - AEROSPACE </Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL SUBSIDIARY / EXTENDED DIPLOMA IN AERONAUTICAL ENGINEERING</CourseInformation>
+    <CourseInformationCode>ENG005F             </CourseInformationCode>
+    <CourseInformationID>3361</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96447</OfferingID>
+    <Code>T3332F-6FY1A/A</Code>
+    <Name>L2 EXTENDED CERTIFICATE IN ENGINEERING</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 EDEXCEL EXTENDED CERTIFICATE IN ENGINEERING</CourseInformation>
+    <CourseInformationCode>ENG003F             </CourseInformationCode>
+    <CourseInformationID>3360</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96498</OfferingID>
+    <Code>T4146F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN AERONAUTICAL ENGINEERING</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96398</OfferingID>
+    <Code>T4321U-6FY1A/A</Code>
+    <Name>HND IN AERONAUTICAL ENGINEERING</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-07T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>HND IN AERONAUTICAL ENGINEERING</CourseInformation>
+    <CourseInformationCode>HED001F             </CourseInformationCode>
+    <CourseInformationID>3499</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96414</OfferingID>
+    <Code>T4330F-6DY1A/A</Code>
+    <Name>L3 DIPLOMA IN MECHANICAL ENGINEERING P/T</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-03T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96400</OfferingID>
+    <Code>T4511U-6DY1A/A</Code>
+    <Name>B/ENG HONOURS IN AEROSPACE ENGINEERING</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-10-02T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>TEESSIDE UNIVERSITY - B/ENG (HONS) IN AEROSPACE ENGINEERING</CourseInformation>
+    <CourseInformationCode>HED004FP            </CourseInformationCode>
+    <CourseInformationID>3498</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96401</OfferingID>
+    <Code>T4512U-6DY1A/A</Code>
+    <Name>M/ENG HONOURS IN AEROSPACE ENGINEERING </Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-10-02T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+    <CourseInformation>TEESSIDE UNIVERSITY - M/ENG (HONS) IN AEROSPACE ENGINEERING</CourseInformation>
+    <CourseInformationCode>HED003FP            </CourseInformationCode>
+    <CourseInformationID>3497</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96269</OfferingID>
+    <Code>T4539F-6DY1A/A</Code>
+    <Name>L2 DIPLOMA IN ELECTRICAL INSTALLATIONS </Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-18T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96270</OfferingID>
+    <Code>T4734F-6FY1A/A</Code>
+    <Name>L1 IN DIPLOMA IN ELECTRICAL INSTALLATIONS </Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L1 EAL DIPLOMA IN ELECTRICAL INSTALLATION</CourseInformation>
+    <CourseInformationCode>CAT004F             </CourseInformationCode>
+    <CourseInformationID>3364</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96271</OfferingID>
+    <Code>T4735F-6DY1A/A</Code>
+    <Name>L3 DIPLOMA IN ELECTRICAL INSTALLATIONS</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-17T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EAL DIPLOMA IN ELECTRICAL INSTALLATION</CourseInformation>
+    <CourseInformationCode>CAT013FP            </CourseInformationCode>
+    <CourseInformationID>3485</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96419</OfferingID>
+    <Code>T4735F-6FY1A/A</Code>
+    <Name>L3 DIPLOMA IN ELECTRICAL INSTALLATIONS</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EAL DIPLOMA IN ELECTRICAL INSTALLATION</CourseInformation>
+    <CourseInformationCode>CAT013FP            </CourseInformationCode>
+    <CourseInformationID>3485</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96272</OfferingID>
+    <Code>T6073F-6FY1A/A</Code>
+    <Name>L2 DIPLOMA IN ELECTRICAL INSTALLATIONS</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-09-19T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L2 EAL DIPLOMA IN ELECTRICAL INSTALLATION</CourseInformation>
+    <CourseInformationCode>CAT013F             </CourseInformationCode>
+    <CourseInformationID>3475</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96300</OfferingID>
+    <Code>VE3474O-6DP1A/A</Code>
+    <Name>L2 CERTIFICATE IN TEAM LEADING </Name>
+    <CollegeLevelName>EMPLOYER SERVICES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96302</OfferingID>
+    <Code>VE3478O-6DY1A/A</Code>
+    <Name>L7 DIPLOMA IN STRATEGIC MANAGEMENT &amp; LEADERSHIP</Name>
+    <CollegeLevelName>EMPLOYER SERVICES</CollegeLevelName>
+    <StartDate>2016-09-17T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96306</OfferingID>
+    <Code>VE3498O-6DP1A/A</Code>
+    <Name>L4 AWARD IN INTERNAL QUALITY ASSURANCE OF ASSESSMENT PROCESSES &amp; PRACTICE </Name>
+    <CollegeLevelName>EMPLOYER SERVICES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96307</OfferingID>
+    <Code>VE3500O-6DP1A/A</Code>
+    <Name>L3 CERTIFICATE IN ASSESSING VOCATIONAL ACHIEVEMENT</Name>
+    <CollegeLevelName>EMPLOYER SERVICES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+    <CourseInformation>L3 EDEXCEL CERTIFICATE IN ASSESSING VOCATIONAL ACHIEVEMENT</CourseInformation>
+    <CourseInformationCode>EMAC013P            </CourseInformationCode>
+    <CourseInformationID>3453</CourseInformationID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96319</OfferingID>
+    <Code>VE4041O-6ET2A/A</Code>
+    <Name>L2 AWARD IN COMPUTERISED ACCOUNTS </Name>
+    <CollegeLevelName>EMPLOYER SERVICES</CollegeLevelName>
+    <StartDate>2016-01-12T00:00:00+00:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96412</OfferingID>
+    <Code>VE4321O-6EY1A/A</Code>
+    <Name>L6 DIPLOMA IN CAREER GUIDANCE &amp; DEVELOPMENT</Name>
+    <CollegeLevelName>EMPLOYER SERVICES</CollegeLevelName>
+    <StartDate>2016-09-10T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96329</OfferingID>
+    <Code>VE4480O-6DP1A/A</Code>
+    <Name>L3 CERTIFICATE IN PRINCIPLES OF LEADERSHIP &amp; MANAGEMENT</Name>
+    <CollegeLevelName>EMPLOYER SERVICES</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96433</OfferingID>
+    <Code>VE6034O-6DP1A/A</Code>
+    <Name>L2 AWARD IN LEADERSHIP &amp; TEAM SKILLS</Name>
+    <CollegeLevelName>EMPLOYER SERVICES</CollegeLevelName>
+    <StartDate>2016-07-29T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available but read only</WebSiteAvailability>
+    <WebSiteAvailabilityID>1</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96298</OfferingID>
+    <Code>VE6426O-6DT1A/A</Code>
+    <Name>AAT L4 DIPLOMA IN ACCOUNTING (UNITS)</Name>
+    <CollegeLevelName>EMPLOYER SERVICES</CollegeLevelName>
+    <StartDate>2016-09-15T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96434</OfferingID>
+    <Code>VF6061O-6DP1A/A</Code>
+    <Name>FORKLIFT TRUCK COUNTERBALANCE NOVICE </Name>
+    <CollegeLevelName>EMPLOYER SERVICES</CollegeLevelName>
+    <StartDate>2016-07-29T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96281</OfferingID>
+    <Code>WPB2770Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN PLUMBING &amp; HEATING </Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96462</OfferingID>
+    <Code>WPB4203Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L3 DIPLOMA IN BUILT ENVIRONMENT DESIGN </Name>
+    <CollegeLevelName>BUILDING SERVICES AND ENVIRONMENTAL TECHNOLOGIES</CollegeLevelName>
+    <StartDate>2016-07-31T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96380</OfferingID>
+    <Code>WPC2769Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN TROWEL OCCUPATIONS</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96285</OfferingID>
+    <Code>WPC2782Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN WOOD OCCUPATIONS</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96286</OfferingID>
+    <Code>WPC2783Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN PAINTING &amp; DECORATING</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96284</OfferingID>
+    <Code>WPC3398Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN PLASTERING</Name>
+    <CollegeLevelName>CONSTRUCTION AND THE ALLIED TRADES</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96425</OfferingID>
+    <Code>WPD2776Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN ICT  </Name>
+    <CollegeLevelName>DESIGN MULTIMEDIA AND IT</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96330</OfferingID>
+    <Code>WPE2772Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN BUSINESS &amp; ADMINISTRATION</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96450</OfferingID>
+    <Code>WPE2796Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 IN ACCOUNTANCY</Name>
+    <CollegeLevelName>ACADEMIC AND PROFESSIONAL STUDIES</CollegeLevelName>
+    <StartDate>2016-07-31T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96347</OfferingID>
+    <Code>WPF2767Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN LIGHT VEHICLE MAINTENANCE &amp; REPAIR</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96358</OfferingID>
+    <Code>WPF4249Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN FABRICATION &amp; WELDING</Name>
+    <CollegeLevelName>FABRICATION WELDING &amp; AUTOMOTIVE</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96404</OfferingID>
+    <Code>WPH3482Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN HEALTH &amp; SOCIAL CARE</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96403</OfferingID>
+    <Code>WPH6229Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN EARLY YEARS</Name>
+    <CollegeLevelName>HEALTH &amp; CARE</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96474</OfferingID>
+    <Code>WPI4035Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN RETAIL</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-07-31T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96369</OfferingID>
+    <Code>WPI4108Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN HAIRDRESSING </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96351</OfferingID>
+    <Code>WPI4193Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L3 DIPLOMA IN CUSTOMER SERVICES </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96368</OfferingID>
+    <Code>WPI4216Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN BEAUTY THERAPY</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96357</OfferingID>
+    <Code>WPI4534Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 CERTIFICATE IN CUSTOMER SERVICE </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-09-14T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96367</OfferingID>
+    <Code>WPI4617Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN HOSPITALITY SERVICES</Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96366</OfferingID>
+    <Code>WPI4788Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L3 DIPLOMA IN BEAUTY THERAPY - MASSAGE </Name>
+    <CollegeLevelName>HOSPITALITY CATERING HAIR AND BEAUTY</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96370</OfferingID>
+    <Code>WPP4169Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN TRAVEL &amp; TOURISM</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96315</OfferingID>
+    <Code>WPP4227Y-6FY1H/A</Code>
+    <Name>APPRENTICESIP L2 DIPLOMA IN INSTRUCTING EXERCISE &amp; FITNESS</Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96316</OfferingID>
+    <Code>WPP4495Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L3 DIPLOMA IN PERSONAL TRAINING </Name>
+    <CollegeLevelName>SPORT AND PUBLIC SERVICES</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96379</OfferingID>
+    <Code>WPT2787Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN ELECTROTECHNICAL INDUSTRY</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96377</OfferingID>
+    <Code>WPT4546Y-6FY1H/A</Code>
+    <Name>L3 EXTENDED DIPLOMA IN MECHANICAL MANUFACTURING ENGINEERING</Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Not available on web site</WebSiteAvailability>
+    <WebSiteAvailabilityID>0</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+  <Offerings-WebsiteTestDataMMandDhcfe>
+    <OfferingID>96342</OfferingID>
+    <Code>WPT4553Y-6FY1H/A</Code>
+    <Name>APPRENTICESHIP L2 DIPLOMA IN ENGINEERING </Name>
+    <CollegeLevelName>ENGINEERING</CollegeLevelName>
+    <StartDate>2016-07-30T00:00:00+01:00</StartDate>
+    <WebSiteAvailability>Available for applications</WebSiteAvailability>
+    <WebSiteAvailabilityID>2</WebSiteAvailabilityID>
+  </Offerings-WebsiteTestDataMMandDhcfe>
+</Data>

@@ -1,0 +1,266 @@
+/*add overrides to default styling here*/
+
+/* Pull through custom font*/
+@import url(https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,500,700,400italic,700italic);
+
+/* Override fonts with custom*/
+html,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+  font-family: "Source Sans Pro", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  line-height: 1.1;
+
+}
+/* Move down content because we have a fixed navbar that is 50px tall */
+body {
+font-family: "Source Sans Pro", Helvetica, Arial, sans-serif;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.navbar {
+background-color:white; /* Black*/
+/*background-color:rgb(41,57,85); /* Visual Studio Blue*/*/
+    min-height:1px;
+margin-bottom:1px;
+}
+
+.navbar-fixed-bottom {
+    background-color:transparent;-->
+    
+}
+footer {
+    font-weight: 700;
+}
+
+#dpSearchGrid {
+  padding-left: 0;
+  margin: 20px 0;
+  text-align: left;
+  list-style: none;
+}
+
+#dpSearchGrid:before,
+#dpSearchGrid:after {
+  display: table;
+  content: " ";
+}
+
+#dpSearchGrid:after {
+  clear: both;
+}
+
+#dpSearchGrid a {
+  display: inline-block;
+  padding: 5px 14px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 15px;
+}
+
+#dpSearchGrid a,
+#dpSearchGrid  span {
+  display: inline-block;
+  padding: 5px 14px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 15px;
+}
+
+#dpSearchGrid  a:hover,
+#dpSearchGrid  a:focus {
+  text-decoration: none;
+  background-color: #f5f5f5;
+}
+
+#QASCapture_QASTable {
+width:100%;
+}
+/* Start Compass Controls*/
+
+.btnSearch {
+    background-image:url('../_images/btnsearch.png');
+    width:136px;
+    height:37px
+}
+.textfieldlabelrequired {
+font-weight:700;
+}
+
+#FeeGrid {
+width:auto;
+text-align:left;
+}
+
+#FeeGridHeaderRow {
+font-weight: 700;
+}
+
+.courselistgrid {
+    margin:auto;
+    width: 100%;
+    text-align: center;
+
+}
+.MarketingFieldListView li
+{
+	vertical-align :top ;
+	display:inline-block;
+
+}
+
+.usercontrol
+{
+	text-align: left;
+	border-style:none;
+    margin: 20px;
+}
+
+.searchpanel{
+    padding-right: 25px;
+}
+.resultspanel {
+     vertical-align:top; 
+}
+
+.resultspanel div div {
+    /*padding:10px;*/
+ 
+}
+
+#tblrow:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.searchgridcell:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.searchgridheaderAccount {
+    background-color: #cfdde8;  
+}
+    .searchgridheader th {
+        text-align: left;
+        margin: 10px;
+    }
+
+.MarketingField1Image{
+	border-radius:15px;
+	width:120px;
+	background-color:#FFF;
+	margin: 10px 10px 10px 10px;
+    
+	float:left;
+	/*-webkit-box-shadow: 0 1px 3px #c3c3c3;*/
+    /*-moz-box-shadow: 0 1px 3px #c3c3c3;*/
+    box-shadow: 0 1px 3px #c3c3c3;  
+	overflow:hidden;
+	-webkit-transition: box-shadow 0.2s ease-in-out;
+	-moz-transition: box-shadow 0.2s ease-in-out;
+	-o-transition: box-shadow 0.2s ease-in-out;
+	transition: box-shadow 0.2s ease-in-out;
+}
+
+.MarketingField1Image:hover{
+	-webkit-box-shadow: 0 0 8px #83B3D6, 0 0 8px #83B3D6;
+    -moz-box-shadow: 0 0 8px #83B3D6,  0 0 8px #83B3D6;
+    box-shadow: 0 0 8px #83B3D6,  0 0 8px #83B3D6; 
+}
+	
+
+.MarketingField1Image img{
+	display:block;
+	width:120px;
+	-webkit-box-shadow: 0 2px 1px #c3c3c3;
+    -moz-box-shadow: 0 2px 1px #c3c3c3;
+    box-shadow: 0 2px 1px #c3c3c3;
+	-webkit-border-radius:15px 15px 0 0;
+    -moz-border-radius:15px 15px 0 0;
+    border-radius:15px 15px 0 0;
+	opacity:0.8;
+	-webkit-transition: opacity 0.2s ease-in-out;
+	-moz-transition: opacity 0.2s ease-in-out;
+	-o-transition: opacity 0.2s ease-in-out;
+	transition: opacity 0.2s ease-in-out;
+	}
+
+.MarketingField1Image img:hover{
+	opacity:1;
+}
+
+
+.MarketingFieldListView h3{
+	
+	font-size:75%;
+	font-weight:normal;
+	padding:5px 0 0 8px;
+	color:#2d2d2d;
+	text-decoration:none;
+    text-align:left;
+    margin: 10px;
+}
+
+.MarketingFieldListView h3 a{
+	text-decoration:none;
+	color:#2d2d2d;
+}
+
+.MarketingFieldListView span{
+	
+	font-size:80%;
+	font-weight:normal;
+	padding:0 0 0 8px;
+	color:#83B3D6;
+	text-decoration:none;
+    text-align: center;
+}
+
+span input[type="image"] {
+    padding:10px;
+}
+
+#CourseSearchPanel_ListView {
+    text-align:left;
+}
+
+#FeeGridFeeTypeCell {
+    text-align:left;
+    width:200px;
+}
+
+
+#FeeGridAmountCell {
+    text-align:left;
+width:150px;
+}
+/* End Compass Controls*/
+.error {
+    display:none;
+}
+
+
+/**** QAS showloading ****/
+.loading-indicator {
+    height: 80px;
+    width: 80px;
+    background: url( '../_images/loading.gif' );
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.loading-indicator-overlay {
+    background-color: #FFFFFF;
+    opacity: 0.6;
+    filter: alpha(opacity = 60);
+}
