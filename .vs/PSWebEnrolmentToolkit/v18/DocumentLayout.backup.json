@@ -34,6 +34,9 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\webcontrols\\address_getaddress_enrol.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C3968D-6386-421D-B77A-1016BF682E87}|W:|w:\\js\\ondemand\\qas-ic.addresscapture.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     }
   ],
   "DocumentGroupContainers": [
@@ -43,11 +46,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "qas-ic.addresscapture.js",
+              "DocumentMoniker": "W:\\js\\ondemand\\qas-ic.addresscapture.js",
+              "RelativeDocumentMoniker": "..\\js\\ondemand\\qas-ic.addresscapture.js",
+              "ToolTip": "W:\\js\\ondemand\\qas-ic.addresscapture.js",
+              "RelativeToolTip": "..\\js\\ondemand\\qas-ic.addresscapture.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-06T15:39:46.634Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",

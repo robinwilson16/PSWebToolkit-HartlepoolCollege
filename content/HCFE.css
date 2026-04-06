@@ -63,3 +63,18 @@ span.error {
     padding: 16px;
     display: block;
 }
+
+#QASCapture_QASTable a:link,
+#QASCapture_QASTable a:active,
+#QASCapture_QASTable a:visited {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+#QASCapture_QASTable a:hover {
+    color: #006CB8;
+}
+
+#QASCapture_QASTable span:first-child {
+    padding-right: 10px;
+}
