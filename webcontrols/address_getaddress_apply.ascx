@@ -1,6 +1,6 @@
 ﻿<%@ Control Language="VB" AutoEventWireup="false"  CodeFile="address_getaddress_apply.ascx.vb" Inherits="webcontrols_address_getaddress_apply" EnableViewState="true" %>
 <%@ Register Assembly="PSWebEnrolmentKit" Namespace="CompassCC.ProSolution.PSWebEnrolmentKit" TagPrefix="cc1" %>
-
+<%@ Register Assembly="QASProOnDemand" Namespace="Experian" TagPrefix="q"  %>
 
 <div id="zone-pre-content-wrapper" class="zone-wrapper zone-pre-content-wrapper clearfix">  
 	<div id="zone-pre-content" class="zone zone-pre-content clearfix container-12">
@@ -31,6 +31,19 @@
 				</div>
 
 				<div class="form">
+					<!-- QAS Pro On Demand Start -->
+					<script type="text/javascript" src="/Courses/js/ondemand/jquery/jquery.tmpl.min.js"></script>
+					<script type="text/javascript" src="/Courses/js/ondemand/jquery/jquery.cookie.js"></script>
+					<script type="text/javascript" src="/Courses/js/ondemand/jquery/jquery.showLoading.min.js"></script>
+					<script type="text/javascript" src="/Courses/js/ondemand/qas-ic.js"></script>
+					<script type ="text/javascript" src="/Courses/js/ondemand/qas-ic.addresscapture.js"></script>
+					<script type="text/javascript">
+									$(function () {
+										qas.addresscapture.Initialize("div#QAS_Container");
+									});
+					</script>
+					<!-- QAS Pro On Demand End -->
+
 						<div class="alert alert-info" id="alert1" runat="server">
 							<h4 style="color:white">
 								Confirm Your Address (<cc1:currentaddresstypetext id="CurrentAddressTypeText1" runat="server"></cc1:currentaddresstypetext>)
@@ -49,65 +62,16 @@
 							</div>
 						</div>
 
+						<!-- QAS Pro On Demand Start -->
 						<div id="Panel1" class="form" runat="server">
-							<div id="lblEnterPostCode" runat="server" class="we-form-item" style="color:white;border-collapse: collapse; border: none;">
-								Please enter your postcode below and click Search.
-							</div>
-							<div runat="server" id="rowInputCountry" class="we-form-item">
-								<span style="color:white;">Country</span>
-								<asp:DropDownList ID="cboCountry" runat="server" />
-							</div>
-							<div runat="server" id="rowInputHouseNumber" class="we-form-item">
-								<span id="lblHouseNo" style="text-align: left;color:white">House No</span>
-								<asp:TextBox id="txtHouseNo" runat="server" style="width:230px;"/>
-							</div>
-							<div runat="server" id="rowInputPostalCode" class="we-form-item">
-								<span id="lblPostalCode" style="color:white;">Postcode *</span>
-								<asp:TextBox id="txtPostcode" runat="server" style="width:230px;"/>
-							</div>
-							<div runat="server" id="rowInputStreet" class="we-form-item">
-								<span id="lblStreet" style="color:white;">Street *</span>
-								<asp:TextBox id="txtStreet" runat="server" style="width:230px;"/>
-							</div>
-							<div runat="server" id="rowInputTown" class="we-form-item">
-								<span id="lblTown2" style="color:white;">Town *</span>
-								<asp:TextBox id="txtTown" runat="server" style="width:230px;"/>
-							</div>
-							<div runat="server" id="rowOutputAddress1" class="we-form-item">
-								<span id="lblAddress1" style="color:white;">Address Line 1 *</span>
-								<asp:TextBox id="txtAddress1" runat="server" style="width:230px;"/>
-							</div>
-							<div runat="server" id="rowOutputAddress2" class="we-form-item">
-								<span id="lblAddress2" style="color:white;">Address Line 2</span>
-								<asp:TextBox id="txtAddress2" runat="server" style="width:230px;"/>
-							</div>
-							<div runat="server" id="rowOutputAddress3" class="we-form-item">
-								<span id="lblTown" style="color:white;">Town *</span>
-								<asp:TextBox id="txtAddress3" runat="server" style="width:230px;"/>
-							</div>
-							<div runat="server" id="rowOutputAddress4" class="we-form-item">
-								<span id="lblCounty" style="color:white;">County</span>
-								<asp:TextBox id="txtAddress4" runat="server" style="width:230px;"/>
-							</div>
-							<div runat="server" id="rowOutputPostcode" class="we-form-item">
-								<span id="lblPostcode" style="color:white;">Postcode *</span>
-								<asp:TextBox id="txtOutputPostcode" runat="server" style="width:180px;"/>
-							</div>
-							<div runat="server" id="ButtonCol" class="form-actions">
-								<Button class="btn btn-primary" ID="btnSearch" runat="server" type="button">Search</Button>
-								<Button class="btn btn-info" ID="btnClear" runat="server" type="button" >Clear</Button>
-							</div>
-							<div runat="server" id="lblNoResults" class="we-form-item" visible="false">
-								<p>No results found!</p>
-							</div>
-							<div runat="server" id="lblKnowPostcode" visible="false" class="we-form-item">
-								<asp:LinkButton ID="lnkPostCode" runat="server" ForeColor="White" Font-Underline="true">I know the postcode</asp:LinkButton>
-							</div>
-							<div runat="server" id="lblManualAddress" class="we-form-item">
-								<asp:LinkButton ID="lnkManualAddress" runat="server" ForeColor="White" Font-Underline="true">Enter address manually</asp:LinkButton>
-							</div>
+										<div class="panel panel-info" id="Div1" runat="server">
+											<div id="QAS_Container" class="qas-container qas-content">
+												<div style="clear:both;"></div>
+											</div>
+										</div>
 						</div>
 						<br />
+						<!-- QAS Pro On Demand End -->
 						
 						<!--<div style="border-collapse: collapse; border: none;">
 							<asp:Panel ID="pnlTermTimeAddress" runat="server" Width="100%">
@@ -119,7 +83,7 @@
 							</asp:Panel>
 						</div>-->
 
-					<div class="form-actions">
+					<div class="form-actions d-none">
 						<cc1:CCCButton ID="btnBack" ClientIDMode="static" runat="server" Text="Back" LinkResource="checkout_applications_aspx"/>
 						<cc1:CCCButton ID="btnContinue" ClientIDMode="static" runat="server" Text="Continue" LinkResource="checkout_applications2_aspx" EnableEnterKey="true" CausesValidation="true" />
 					</div>

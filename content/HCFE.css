@@ -16,6 +16,29 @@ input[type="date"] {
     padding-right: 14px;
 }
 
+.btn, input[type="button"] {
+    background: none;
+    padding: 15px 30px !important;
+    background-color: #006cb8;
+    background-image: url(../images/shade-sm.png);
+    background-repeat: no-repeat;
+    background-position: 100% -15px;
+    display: inline-block;
+    border-radius: 0 !important;
+    border: none !important;
+    text-shadow: none;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    font-size: 1em;
+    color: #fff !important;
+    font: 700 1em / 1.2 'Lato', sans-serif !important;
+}
+
+#ButtonBack,
+#ButtonSearchAgain {
+    margin-right: 10px;
+}
+
 .alert-primary {
     background-color: #913FA2;
     border-color: #DBB6E2;

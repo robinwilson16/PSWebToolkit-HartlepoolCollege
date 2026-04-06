@@ -1,26 +1,27 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.0.11201.2 d18.0
+VisualStudioVersion = 18.0.11201.2
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "P:", ".", "{C6C3968D-6386-421D-B77A-1016BF682E87}"
 	ProjectSection(WebsiteProperties) = preProject
 		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
 		Debug.AspNetCompiler.VirtualPath = "/localhost_60559"
-		Debug.AspNetCompiler.PhysicalPath = "P:\"
+		Debug.AspNetCompiler.PhysicalPath = "W:\"
 		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_60559\"
 		Debug.AspNetCompiler.Updateable = "true"
 		Debug.AspNetCompiler.ForceOverwrite = "true"
 		Debug.AspNetCompiler.FixedNames = "false"
 		Debug.AspNetCompiler.Debug = "True"
 		Release.AspNetCompiler.VirtualPath = "/localhost_60559"
-		Release.AspNetCompiler.PhysicalPath = "P:\"
+		Release.AspNetCompiler.PhysicalPath = "W:\"
 		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_60559\"
 		Release.AspNetCompiler.Updateable = "true"
 		Release.AspNetCompiler.ForceOverwrite = "true"
 		Release.AspNetCompiler.FixedNames = "false"
 		Release.AspNetCompiler.Debug = "False"
 		VWDPort = "60559"
+		SlnRelativePath = "W:\"
 	EndProjectSection
 EndProject
 Global

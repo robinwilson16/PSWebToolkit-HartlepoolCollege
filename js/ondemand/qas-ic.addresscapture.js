@@ -910,7 +910,7 @@ qas.addresscapture.FormatController = function () {
 	 */
 	var buildDisplayAddressArray = function (addressLines) {
 		var i = 0;
-		for (i = 0; i < addressLines.length; i++) {
+		for (i = 0; i < addressLines.length - 1; i++) { // Remove last line which is country line which will be displayed separately
 			asLabels[i] = addressLines[i].Label;
 			asLines[i] = addressLines[i].Line;
 		}
@@ -1422,11 +1422,22 @@ qas.addresscapture.FinalController = function () {
 		console.log(addressLines);
 		// Update dynamic contents
 		var i = 0;
-		for (i = 0; i < addressLines.length; i++) {
-			var rawHTML = "<p class='formtext' id='addLine" + i + "'>" + addressLines[i] + "</p><br>";
+        for (i = 0; i < addressLines.length - 1; i++) { // Remove last line which is country line which will be displayed separately
+			var line = addressLines[i];
+			if (typeof line === 'undefined' || line === null) {
+				continue;
+			}
+			line = $.trim(line);
+			if (line.length === 0) {
+				continue; // skip empty lines
+			}
+			var rawHTML = "<p class='formtext' id='addLine" + i + "'>" + line + "</p><br>";
 			allHTML += rawHTML;
 		}
-		allHTML += "<p class='formtext' id='country'>" + capture.getCountryName() + "</p><br>";
+		var countryName = capture.getCountryName();
+		if (typeof countryName !== 'undefined' && countryName !== null && $.trim(countryName).length > 0) {
+			allHTML += "<p class='formtext' id='country'>" + countryName + "</p><br>";
+		}
 		allHTML += "</td></h3>";
 		var jqTable = $(jqSelectorTableContent);
 		jqTable.html(allHTML);

@@ -68,12 +68,12 @@
 					</span>
 				</div>
 				<br />
-				<!-- ESFA Privacy Notice -->
-				<h3><b>DfE & ESFA Privacy Notice <%=AcademicYearID %></b></h3>
+				<!-- DfE Privacy Notice -->
+				<h3><b>DfE Privacy Notice <%=AcademicYearID %></b></h3>
 				<p>Hartlepool College of Further Education is required to share your personal data with the Department for Education (DfE) and Education & Skills Funding Agency (ESFA).</p>
-				<p>Please read the DfE's privacy policy: <a id="DFEPrivacyPolicyURL" runat="server" href="https://guidance.submit-learner-data.service.gov.uk/24-25/ilr/ilrprivacynotice" target="_blank" rel="noopener">https://guidance.submit-learner-data.service.gov.uk/24-25/ilr/ilrprivacynotice</a></p>
+				<p>Please read the DfE's privacy policy: <a id="DFEPrivacyPolicyURL" runat="server" href="https://guidance.submit-learner-data.service.gov.uk/25-26/ilr/ilrprivacynotice" target="_blank" rel="noopener">https://guidance.submit-learner-data.service.gov.uk/25-26/ilr/ilrprivacynotice</a></p>
 				<br />
-				<!-- End ESFA Privacy Notice -->
+				<!-- End DfE Privacy Notice -->
 				<!-- Start HCFE Declaration -->
 				<h3><b>Hartlepool College of Further Education Student Declaration</b></h3>
 				<p><strong>I will abide by College regulations.</strong> To the best of my knowledge, everything I have declared on this form is both true and complete. I will inform the College if anything changes. If I am currently in receipt of a qualifying benefit I agree to inform the College immediately if my benefits status changes. I understand that I may be asked to provide evidence of continued eligibility to fee remission. I also confirm that any photographs or video footage taken may be used for marketing purposes. Further information can be found at: <a href="https://www.hartlepoolfe.ac.uk/privacy-policy/student-privacy-policy" target="_blank" rel="noopener">https://www.hartlepoolfe.ac.uk/privacy-policy/student-privacy-policy</a></p>

@@ -23,7 +23,7 @@ Partial Class webcontrols_checkout_enrolments2
         Page.Title = "Address & Nationality | Hartlepool College of Further Education"
 
         If Not IsPostBack Then
-            postcode.Value = WorkingData.EnrolmentRequestRow.PostcodeOut & WorkingData.EnrolmentRequestRow.PostcodeIn
+            postcode.Value = WorkingData.EnrolmentRequestRow.PostcodeOut & " " & WorkingData.EnrolmentRequestRow.PostcodeIn
             'WorkingData.EnrolmentRequestRow.EuroResidentID = False
 
             PopulateEthnicOriginDropDown()

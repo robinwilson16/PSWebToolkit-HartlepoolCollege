@@ -83,7 +83,7 @@
 			@import url("https://www.hartlepoolfe.ac.uk/sites/all/themes/omega/alpha/css/grid/alpha_default/wide/alpha-default-wide-12.css?o9ukgv");
 		</style>
 	<!--<![endif]-->
-	
+
 	<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
 	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/modules/jquery_update/replace/jquery/1.7/jquery.min.js?v=1.7.2"></script>
 	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/misc/jquery.once.js?v=1.2"></script>
@@ -114,6 +114,7 @@
 	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/js/main.js?o9ukgv"></script>
 	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/js/jquery.themepunch.revolution.min.js?o9ukgv"></script>
 	<script type="text/javascript" src="https://www.hartlepoolfe.ac.uk/sites/all/themes/fh_hcfe_theme/js/jquery.themepunch.plugins.min.js?o9ukgv"></script>
+
 	<!--[if lt IE 9]><script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]--> 
 	<!-- Global site tag (gtag.js) - Google Analytics -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-S9V1KTVE56"></script>

@@ -12,8 +12,8 @@
 <p></p>
 <p></p>
 <p></p>
-<input type="button" style="width:120px;" class="translation" value="LANGUAGES.ADDRESS_CAPTURE.ButtonSearchAgain" onclick="parent.location = 'webenrolment.aspx?page=~/webcontrols/address_QASProOnDemand.ascx'"/>
-<input type="button" id="btnPost" value="Continue" />
+<input type="button" id="ButtonSearchAgain" class="btn btn-default translation" value="LANGUAGES.ADDRESS_CAPTURE.ButtonSearchAgain" onclick="parent.location = 'webenrolment.aspx?page=~/webcontrols/address_QASProOnDemand.ascx'" />
+<input type="button" id="btnPost" value="Continue" class="btn btn-default" />
 
 <script type="text/javascript">
     $(function () {
@@ -27,9 +27,9 @@
 
             AddParameter($form, "address1", $("#addLine0").text());
             AddParameter($form, "address2", $("#addLine1").text());
-            AddParameter($form, "address3", $("#addLine2").text());
-            AddParameter($form, "address4", $("#addLine3").text());
-            AddParameter($form, "postcode", $("#addLine4").text());
+            AddParameter($form, "address3", $("#addLine3").text());
+            AddParameter($form, "address4", $("#addLine4").text());
+            AddParameter($form, "postcode", $("#addLine5").text());
             AddParameter($form, "country", $("#country").text());
 
 

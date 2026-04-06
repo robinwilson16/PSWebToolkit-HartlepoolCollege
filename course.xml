@@ -1,24 +1,44 @@
 <?xml version="1.0"?>
 <courselist>
   <course>
-    <id>6135</id>
-    <title>L2 AIRLINE CABIN CREW</title>
-    <level>2</level>
-    <imagethumb>/courseimages/thumbs/SI011Pthumb.jpg</imagethumb>
-    <imagebanner>/courseimages/banners/SI011Pbanner.jpg</imagebanner>
-    <target>&lt;P&gt;Learners aged 19+.&lt;/P&gt;&lt;P&gt;Those wishing to pursue a career in the Travel, Tourism and Aviation industry.&lt;/P&gt;</target>
-    <duration>&lt;UL&gt;  &lt;LI&gt;Part time for one academic year from November&lt;/LI&gt;  &lt;LI&gt;attendance is one evening per week&lt;/LI&gt;  &lt;LI&gt;Wednesday 6-8 pm&lt;/LI&gt;&lt;/UL&gt;</duration>
-    <requirements>&lt;P&gt;There are no specific entry requirements, however a Level 1 qualification would be helpful.&lt;/P&gt;&lt;P&gt;Learners should have basic skills in Maths and English.&lt;/P&gt;</requirements>
-    <content>&lt;P&gt;Working&amp;nbsp;as cabin crew.&lt;/P&gt;&lt;P&gt;Airline health, safety and security.&lt;/P&gt;&lt;P&gt;Airline emergency situations.&lt;/P&gt;&lt;P&gt;Dealing with passengers on board an aircraft.&lt;/P&gt;&lt;P&gt;Cabin service - selling techniques.&lt;/P&gt;&lt;P&gt;Making passenger announcements.&lt;/P&gt;&lt;P&gt;All six mandatory units must be successfully completed to achieve the full qualification.&lt;/P&gt;</content>
-    <assessment>&lt;P&gt;There is an element of communication involved, learners will be assessed by the following:&lt;/P&gt;&lt;P&gt;Assessor observation&lt;/P&gt;&lt;P&gt;Witness observation&lt;/P&gt;&lt;P&gt;Worksheets&lt;/P&gt;&lt;P&gt;Assignments&lt;/P&gt;&lt;P&gt;Professional discussion&lt;/P&gt;&lt;P&gt;Record of oral and written questioning.&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</assessment>
-    <progression>&lt;P&gt;Level 3 Adult Travel and Tourism course&lt;/P&gt;</progression>
-    <other>Students must make every effort to attend all sessions, those with work or family commitments should be aware of the need to attend all classes, for the duration of the course.</other>
+    <id>6146</id>
+    <title>IOSH MANAGING SAFELY</title>
+    <level>&lt;P&gt;N/A&lt;/P&gt;</level>
+    <imagethumb>/courseimages/thumbs/ES037Vthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/ES037Vbanner.jpg</imagebanner>
+    <target>&lt;P&gt;IOSH Managing Safely acts as a full introduction to Health and Safety, targeted at managers and supervisors.&lt;/P&gt;</target>
+    <duration>&lt;P&gt;4 day course&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</duration>
+    <requirements>No pre-requisites but experience of managing the health, safety and 
+welfare of staff would be advantageous.</requirements>
+    <content>&lt;P&gt;The delegate will study the following modules:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Introducing managing safely&lt;/LI&gt;  &lt;LI&gt;Assessing risks&lt;/LI&gt;  &lt;LI&gt;Controlling risks&lt;/LI&gt;  &lt;LI&gt;Understanding responsibilities&lt;/LI&gt;  &lt;LI&gt;Understanding hazards&lt;/LI&gt;  &lt;LI&gt;Investigating incidents&lt;/LI&gt;  &lt;LI&gt;Measuring performance&lt;/LI&gt;&lt;/UL&gt;</content>
+    <assessment>Assessment is by means of a multi-choice examination and the successful 
+completion of a risk assessment based project in the candidate's 
+workplace.</assessment>
+    <progression>NEBOSH National General Certificate.</progression>
+    <other>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"&gt;&lt;HTML&gt;&lt;HEAD&gt;&lt;/HEAD&gt;&lt;BODY contentEditable=true&gt;&lt;P&gt;Successful delegates will receive a "Managing Safely" certificate issued by the Institute of Occupational Safety and Health (IOSH) &lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;commercial bookings only&lt;/LI&gt;  &lt;LI&gt;email - &lt;A   href="mailto:business@hartlepoolfe.ac.uk"&gt;business@hartlepoolfe.ac.uk&lt;/A&gt; or   &lt;A   href="mailto:sam-amy.hall@hartlepoolfe.ac.uk"&gt;sam-amy.hall@hartlepoolfe.ac.uk&lt;/A&gt;&lt;/LI&gt;  &lt;LI&gt;telephone - 01429 292888 or 01429 857199&lt;/LI&gt;  &lt;LI&gt;price on application&lt;/LI&gt;&lt;/UL&gt;&lt;/BODY&gt;&lt;/HTML&gt;</other>
     <accyear>2025/2026</accyear>
-    <targetgroup>19+ adult</targetgroup>
-    <curriculumarea>aviation travel &amp; tourism</curriculumarea>
-    <campaign>summer 2024</campaign>
+    <targetgroup>training; 19+ adult</targetgroup>
+    <curriculumarea>health &amp; safety</curriculumarea>
     <attendance>part time</attendance>
-    <teachingandlearning>A combination of practical activities, role-plays and theory sessions.</teachingandlearning>
+    <teachingandlearning>The course is taught through a variety of theory based 
+sessions.</teachingandlearning>
+  </course>
+  <course>
+    <id>6147</id>
+    <title>IOSH WORKING SAFELY</title>
+    <level>N/A</level>
+    <imagethumb>/courseimages/thumbs/ES001Vthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/ES001Vbanner.jpg</imagebanner>
+    <target>This course is for personnel at all levels of the organisation</target>
+    <duration>1 Day </duration>
+    <requirements>There are no formal entry requirements</requirements>
+    <content>The delegates will study five mandatory modules &lt;ul&gt;&lt;li&gt;Introducing Working Safely&lt;/li&gt;&lt;li&gt;Defining hazard and risk&lt;/li&gt;&lt;li&gt;Identifying common hazards&lt;/li&gt;&lt;li&gt;Improving safety performance&lt;/li&gt;&lt;li&gt;Protecting our environment&lt;/li&gt;&lt;/ul&gt;</content>
+    <progression>IOSH Managing Safely</progression>
+    <other>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"&gt;&lt;HTML&gt;&lt;HEAD&gt;&lt;/HEAD&gt;&lt;BODY contentEditable=true&gt;&lt;P&gt;Successful delegates will receive a 'Working Safely' certificate issued by the Institute of Occupational Safety and Health (IOSH).&amp;nbsp; The course fee includes: Registration fees, comprehensive course notes, refreshments and lunch.&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;email - &lt;A   href="mailto:business@hartlepoolfe.ac.uk"&gt;business@hartlepoolfe.ac.uk&lt;/A&gt;&amp;nbsp;or   &lt;A   href="mailto:sam-amy.hall@hartlepoolfe.ac.uk"&gt;sam-amy.hall@hartlepoolfe.ac.uk&lt;/A&gt;&lt;/LI&gt;  &lt;LI&gt;telephone - 01429 292888 or 01429 857199&lt;/LI&gt;&lt;/UL&gt;&lt;/BODY&gt;&lt;/HTML&gt;</other>
+    <accyear>2025/2026</accyear>
+    <targetgroup>19+ adult; training</targetgroup>
+    <curriculumarea>health &amp; safety</curriculumarea>
+    <attendance>part time</attendance>
   </course>
   <course>
     <id>6150</id>
@@ -38,6 +58,60 @@
     <curriculumarea>management &amp; leadership</curriculumarea>
     <attendance>part time</attendance>
     <teachingandlearning>&lt;P&gt;&lt;FONT face=Calibri&gt;Start any time, study at your own pace and set your own schedule&lt;/FONT&gt;&lt;/P&gt;&lt;P&gt;&lt;FONT face=Calibri&gt;User Support period 15 months with 1:1 tutor support.&lt;/FONT&gt;&lt;/P&gt;</teachingandlearning>
+  </course>
+  <course>
+    <id>6151</id>
+    <title>18TH EDITION OF THE IET WIRING REGULTIONS - CITY &amp; GUILDS 2382-22 LEVEL 3</title>
+    <level>3</level>
+    <imagethumb>/courseimages/thumbs/ES040Vthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/ES040Vbanner.jpg</imagebanner>
+    <target>This course is primarily aimed at practising electricians with relevant experience, domestic electrical installers and
+other allied professionals; for example electrical engineers, contracts managers, designers, consultants, surveyors
+and other related trades needing to update and enhance their understanding of IET Wiring.</target>
+    <duration>4 days
+</duration>
+    <requirements>There are no formal entry requirements for candidates undertaking this qualification</requirements>
+    <content>The course consists of 4 days and culminates in a multiple choice online test covering the underpinning knowledge
+ relating to the content and application of BS7671:2018+A2:2022 18th edition. (Includes 3rd Amendment)
+The exam is 'open book', which means that during the two hour exam you will be able to refer to the 18th edition book.</content>
+    <assessment>Assessed through an 'open book on-line exam</assessment>
+    <other>
+Commercial bookings only.
+
+Email: business@hartlepoolfe.ac.uk or Sam-Amy.Hall@hartlepoolfe.ac.uk
+
+Telephone:  01429 857199 or 01429 292888
+
+Fees include City &amp; Guilds registration, certification, use of Requirements for Electrical Installations manual, refreshments, lunch and free car parking.
+
+Group discounts available
+</other>
+    <accyear>2025/2026</accyear>
+    <targetgroup>training; 19+ adult</targetgroup>
+    <curriculumarea>electrical</curriculumarea>
+    <attendance>part time</attendance>
+    <teachingandlearning>This course is taught through a variety of theory based sessions</teachingandlearning>
+  </course>
+  <course>
+    <id>6198</id>
+    <title>L3 AWARD IN INITIAL AND PERIODIC INSPECTION AND TESTING OF ELECTRICAL INSTALLATIONS 2391-52</title>
+    <level>3</level>
+    <imagethumb>/courseimages/thumbs/ ES051Vthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/ ES051Vbanner.jpg</imagebanner>
+    <target>18+</target>
+    <duration>The course will be held on Thursday evenings 6 pm - 9  pm for 12 weeks.   Dates available on request.</duration>
+    <requirements>This course is intended to be taught to experienced electrical installers who ideally will have previous training and experience of inspection and testing.   You must be over 18 already hold a relevant Level 3 electrotechnical qualification or equivalent.  You should have the IET Wiring Regulations, 18th edition.     Essentially you should be working in the electrical industry and involved with the inspection and testing process before taking this advanced course.  It is also useful for you to have an understanding of 3 phase systems.</requirements>
+    <content>&lt;P&gt;The course will cover the specific methods of inspecting and testing all types of installations, whether single or three-phase, to the current requirements of BS 7671. It covers the inspection and testing techniques as given in IET Guidance Note 3 and how to professionally complete Certification and Reports.&lt;/P&gt;&lt;P&gt;Key areas covered include:-&amp;nbsp;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Safe isolation of electrical circuits and installations&lt;/LI&gt;  &lt;LI&gt;Requirements for initial verification of electrical installations&lt;/LI&gt;  &lt;LI&gt;Requirements for completing the inspection of electrical installations   prior to their being placed into service&lt;/LI&gt;  &lt;LI&gt;Requirements for the safe testing and commissioning of electrical   installations&lt;/LI&gt;  &lt;LI&gt;Requirements for testing before circuits are energised&lt;/LI&gt;  &lt;LI&gt;Requirements for testing energised installations&lt;/LI&gt;  &lt;LI&gt;Requirements for the completion of electrical installation certificates   and associated documentation&lt;/LI&gt;  &lt;LI&gt;Safety of systems and equipment prior to completion of inspection, testing   and commissioning&lt;/LI&gt;  &lt;LI&gt;Inspection of electrical installations prior to them being placed into   service&lt;/LI&gt;  &lt;LI&gt;Commissioning electrotechnical systems and equipment&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;As well as the above, you will also cover:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Health and Safety requirements&lt;/LI&gt;  &lt;LI&gt;Relevant documentation&lt;/LI&gt;  &lt;LI&gt;Factors that affect conductor resistance values&lt;/LI&gt;  &lt;LI&gt;Common earth fault loop paths&lt;/LI&gt;  &lt;LI&gt;Methods for verifying protection&lt;/LI&gt;  &lt;LI&gt;Requirements for determining fault current&lt;/LI&gt;  &lt;LI&gt;Procedures for dealing with clients&lt;/LI&gt;&lt;/UL&gt;</content>
+    <assessment>Assessment will be through a mutiple-choice on-line test and a practical task</assessment>
+    <progression>&lt;P&gt;This qualification allows candidates to progress into employment or to the following City &amp;amp; Guilds qualifications:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;City &amp;amp; Guilds Level 4 Award in the Design and Verification of   Electrical Installations (2396)&lt;/LI&gt;  &lt;LI&gt;ILM management and leadership qualifications&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</progression>
+    <other>Further details, prices and course dates available by contacting 01429 857199 or sam-amy.hall@hartlepoolfe.ac.uk
+
+Group discounts available</other>
+    <accyear>2025/2026</accyear>
+    <targetgroup>training; 19+ adult</targetgroup>
+    <curriculumarea>electrical</curriculumarea>
+    <attendance>part time</attendance>
+    <teachingandlearning>This course is taught through a variety of theory and practical based lessons</teachingandlearning>
   </course>
   <course>
     <id>6202</id>
@@ -342,6 +416,27 @@ in the workshop.</other>
     <curriculumarea>automotive; engineering</curriculumarea>
     <attendance>full time</attendance>
     <teachingandlearning>&lt;P&gt;A variety of teching strategies will be employed in delivering this qualification, dependent upon the unit content.&amp;nbsp; This may include lectures, seminars, practical work, simulated work environments and group activities.&lt;/P&gt;&lt;P&gt;Teaching and learning activities will take place in a range of specialist facilities, workshops and classrooms.&lt;/P&gt;&lt;P&gt;The programme is delivered on a full-time basis; classes will be taught Monday to Friday.&lt;/P&gt;</teachingandlearning>
+  </course>
+  <course>
+    <id>6217</id>
+    <title>L3 FABRICATION &amp; WELDING (CRAFT ROUTE)</title>
+    <level>3</level>
+    <imagethumb>/courseimages/thumbs/FWA006Fthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/FWA006Fbanner.jpg</imagebanner>
+    <target>This programme is aimed at learners who have completed the Level 2 Fabrication &amp; Welding programme and wish to further develop thier craft and practical skills, with a view to progressing to apprenticeships and employment.</target>
+    <duration>1 year full time</duration>
+    <requirements>Prospective learners are required to have a City &amp; Guilds Level 2 Diploma in Engineering (Fabrication &amp; Welding).  Alternative entry qualifications will be considered on an individual basis.</requirements>
+    <content>&lt;P&gt;The Level 3 Fabrication and Welding (craft route) programme consists of a City &amp;amp; Guilds Level 3 Diploma in Engineering (Fabrication &amp;amp; Welding) and a mandatory tutorial session.&amp;nbsp; Learners without a GCSE Grade 4 (or equivalent) in English and/or Maths will be required to complete a suitable qualification in these areas alongside their engineering course.&lt;/P&gt;&lt;P&gt;The City &amp;amp; Guilds Level 3 Diploma has been designed to further develop learners' knowledge, skills and behaviours to enable them to progress into apprenticeships, employment and further study within the Fabrication and Welding sector.&lt;/P&gt;&lt;P&gt;Learners will complete units covering:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;working in health &amp;amp; safety&lt;/LI&gt;  &lt;LI&gt;engineering principles&lt;/LI&gt;  &lt;LI&gt;fabrication and welding principles&lt;/LI&gt;  &lt;LI&gt;platework fabrication&lt;/LI&gt;  &lt;LI&gt;manual metal arc welding &lt;/LI&gt;  &lt;LI&gt;pattern development&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Learners will also have an additional Fabrication &amp;amp; Welding workshop session, to further hone their skills in the field.&lt;/P&gt;&lt;P&gt;The mandatory tutorial session will allow learners to interact with their assigned tutor for progress and development, as well as engage with the Hartlepool College of Further Education tutorial programme.&lt;/P&gt;</content>
+    <assessment>Assessment is at unit-level and is a combination of coursework and examinations. Two units are assessed by online multiple-choice exams.  All other units are assessed with short-answer assignment questions and/or practical activities.  Each assessment component is graded either Pass, Merit or Distinction.
+
+The overall qualification will be graded either Pass/Fail, based on the combination of the individual unit outcomes.</assessment>
+    <progression>&lt;P&gt;Upon successful completion of this programme of study, learners will hold qualifications that are recognised nationally by further and higher education establishments, as well as employers and other stakeholders.&amp;nbsp; This will enable them to progress to employment, apprenticeships and further study.&lt;/P&gt;&lt;P&gt;Suitable progression opportunities within the School of Engineering include:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Level 3 Fabrication &amp;amp; Welding - Academic Route (Pearson BTEC Level 3   Award in Advanced Manufacturing Engineering)&lt;/LI&gt;&lt;/UL&gt;</progression>
+    <other>Personal Protective Equipment (PPE) will be provided to learners for use in the workshop.</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>16-18</targetgroup>
+    <curriculumarea>fabrication &amp; welding; engineering</curriculumarea>
+    <attendance>full time</attendance>
+    <teachingandlearning>&lt;P&gt;A variety of teaching strategies will be employed in delivering this qualification, dependant upon the unit content.&amp;nbsp; This may include lectures, seminars, practical work, simulated work environments and group activities.&lt;/P&gt;&lt;P&gt;Teaching and learning activities will take place in a range of specialist facilities, laboratories and classrooms.&lt;/P&gt;&lt;P&gt;The programme is delivered on a full-time basis; classes will be taught Monday to Friday.&lt;/P&gt;</teachingandlearning>
   </course>
   <course>
     <id>6218</id>
@@ -1220,28 +1315,54 @@ apprenticeship roles, Commis Chef and Hospitality Team Member opportunities with
   </course>
   <course>
     <id>6262</id>
-    <title>L2 NCFE DIPLOMA IN SPORT (OUTDOORS)</title>
+    <title>L2 NCFE CERTIFICATE IN SPORT (OUTDOORS)</title>
     <level>2</level>
     <imagethumb>/courseimages/thumbs/SI013Fthumb.jpg</imagethumb>
     <imagebanner>/courseimages/banners/SI013Fbanner.jpg</imagebanner>
-    <target>This course targets those students who wish to prepare for a career in the sports industry and aim to progress to a L3 Sport qualification but has not received the necessary grades of enrolment. Further options of progression are available to apprenticeship programmes.</target>
+    <target>The NCFE Level 3 certificate in sport is for students who enjoy participating in physical activity and enjoy the outdoor environments such as hiking, climbing and team challenges.  Learners enrolled onto this programme learn through hands on activities and have the desire to develop their leadership skills.</target>
     <duration>Full time.   One academic year from September </duration>
-    <requirements>Four GCSEs at grade 3 or equivalent qualification in a related subject area.</requirements>
-    <content>The content on this course covers a wide range of topics including Sports Injuries, The Body &amp; Sport and Practical Sports Skills.
+    <requirements>2-4  GCSEs at grade 3 (D) or above (or equivalent qualifications) 
+Level 1 qualification in sport</requirements>
+    <content>The NCFE Level 2 Certificate is Sport (Outdoors) is designed to provide learners with a broad and engaging introduction to both practical sport and outdoor activities.   Throughout the course, students take part in a variety of team and individual sports, where they develop their skills, improve their fitness, and gain an understanding of the rules and techniques involved.  This practical participation helps build confidence and encourages learners to improved their overall performance.
 
-Students will develop their literacy and numeracy skills either through the completion of GCSE/Functional Skills qualification or through attending development sessions suitable to the public services. Opportunities to develop wider skills are encouraged through volunteering and enrichment opportunities.</content>
-    <assessment>A variety of assessment methods are used including assignments, exams (GCSE/Functional Skills) and practical exercises. The use of video analysis, written feedback and peer observations are utilised to provide a more interactive assessment method.
+In addition to this, the course introduces learners to outdoor and adventurous activities such as orienteering, hiking, and team building exercises.  Students learn how to work safely in outdoor environments by understanding risk assessments, following health and safety procedures, and using equipment correctly.  This element of the course helps learners develop problem-solving skills, resilience, and an appreciation for outdoor activity settings.
 
-There are two external exams that must be completed to assess progress in Training and Fitness and Anatomy and Physiology.</assessment>
-    <progression>On successful completion of this programme, students can progress to the L3 Sport programme or a similar and suitable alternative.</progression>
-    <other>Students will have the opportunity to participate in numerous enrichment activities that benefit their studies and make studying at college more enjoyable.
+A key part of the course focuses on leadership, where learners are taught how to plan, deliver, and evaluate their own outdoor activity sessions.  They learn how to organise activities, communicate clearly with others, and lead groups in a safe and effective way.  This helps to build important skills such as teamwork, responsibility, and confidence when working with others.
 
-Options to complete additional qualifications such as First Aid, Coaching badges, fitness related qualifications etc., are also available.</other>
+Alongside the core units, learners also study an optional unit, which allows them to focus on a specific area of interest such as physical fitness, sports injuries, expedition planning, or anatomy and physiology.  This provides an opportunity to personalise their learning and explore potential career pathways in more detail.
+
+The course is delivered through a combination of practical sessions, classroom-based learning, and group activities.  Overall, it provides learners with a strong foundation in sport and outdoor education, while developing key life skills that are useful for further study or future employment in the sport and leisure industry.
+</content>
+    <assessment>Learners are assessed through a combination of written coursework, practical activities, observations, and self-evaluation, allowing them to demonstrate both their knowledge and their ability in real-life situations.
+
+</assessment>
+    <progression>Further Education
+
+Level 3 Diploma in Sport
+Level 3 Extended Diploma in Sport
+Level 3 Outdoor Education Courses
+
+Apprenticeships
+
+Sports coaching apprenticeship
+Leisure operations apprenticeship
+Outdoor activity instructor apprenticeship
+
+Long term progression
+
+Sports coach
+PE Teacher
+Outdoor instructor
+Fitness instructor
+
+</progression>
     <accyear>2026/2027</accyear>
-    <targetgroup>16-18; 19+ adult</targetgroup>
-    <curriculumarea>sport &amp; fitness</curriculumarea>
+    <targetgroup>16-18</targetgroup>
+    <curriculumarea>public services; sport &amp; fitness</curriculumarea>
     <attendance>full time</attendance>
-    <teachingandlearning>This programme aims to combine theoretical and practical skills, bringing together the various elements of the topics mentioned above that are used within a sports environment. Students will be exposed to a variety of teaching and learning methods including classroom-based and practical sessions.</teachingandlearning>
+    <teachingandlearning>NCFE Level 2 Certificate in Sport (Outdoors) is mainly practical and interactive, designed to suit learners who prefer hands-on experiences rather than purely classroom-based study.  Students learn by actively taking part in sports and outdoor activities, which allows them to develop their skills through real-life situations instead of just theory.
+
+Lessons are delivered using a mix of practical sessions and classroom learning.  In practical lessons, learners participate in activities such as team sports, outdoor challenges and leadership tasks.  These sessions help them build confidence, improve fitness and develop teamwork and communication skills.  In the classroom, learners cover the theoretical side of the course, including topics like health and safety, rules of activities and planning sessions. </teachingandlearning>
   </course>
   <course>
     <id>6263</id>
@@ -1264,26 +1385,6 @@ Assessed work must be submitted by a strict deadline.</assessment>
     <curriculumarea>engineering</curriculumarea>
     <attendance>part time</attendance>
     <teachingandlearning>&lt;P&gt;A variety of teaching strategies will be employed in delivering this qualification, dependent upon the unit content.&amp;nbsp; This may include:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;lectures&lt;/LI&gt;  &lt;LI&gt;seminars&lt;/LI&gt;  &lt;LI&gt;practical work&lt;/LI&gt;  &lt;LI&gt;simulated work environments&lt;/LI&gt;  &lt;LI&gt;group activities&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Teaching and learning activities will take place in a range of specialist facilities, laboratories and classrooms.&lt;/P&gt;&lt;P&gt;The programme is delivered on a day-release basis; all classes will be taught on one day per week.&lt;/P&gt;</teachingandlearning>
-  </course>
-  <course>
-    <id>6264</id>
-    <title>NCFE L3 DIPLOMA IN SPORT AND PHYSICAL ACTIVITY (SPORTS COACHING)</title>
-    <level>3</level>
-    <imagethumb>/courseimages/thumbs/SI020Fthumb.jpg</imagethumb>
-    <imagebanner>/courseimages/banners/SI020Fbanner.jpg</imagebanner>
-    <target>16-19
-This is intended for post-16 learners who want to progress directly to self-employment in the health and fitness sector as a personal trianer.</target>
-    <duration>2 years from September</duration>
-    <requirements>English and Maths Grade 4-9</requirements>
-    <content>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"&gt;&lt;HTML&gt;&lt;HEAD&gt;&lt;/HEAD&gt;&lt;BODY contentEditable=true&gt;&lt;P&gt;12 units split over a 2-year period with 6 units in year 1 and 6 in year 2.&amp;nbsp; The units are:&lt;/P&gt;&lt;P&gt;YEAR 1&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Careers in the Sport and Active Leisure Industry&lt;/LI&gt;  &lt;LI&gt;Health, Wellbeing and Sport&lt;/LI&gt;  &lt;LI&gt;Fitness Skills Development&lt;/LI&gt;  &lt;LI&gt;Self-employment in Sport and Physical Activity&lt;/LI&gt;  &lt;LI&gt;Business and Technology in Personal Training&lt;/LI&gt;  &lt;LI&gt;Organising Events in Sport and Physical Activities&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;YEAR 2&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Fitness Testing&lt;/LI&gt;  &lt;LI&gt;Fitness Training&lt;/LI&gt;  &lt;LI&gt;Ethical and Current Issues in Sport&lt;/LI&gt;  &lt;LI&gt;Personal Trainer Skills Development&lt;/LI&gt;  &lt;LI&gt;Research Project in Sport&lt;/LI&gt;  &lt;LI&gt;Nutrition for Physical Performance&lt;/LI&gt;&lt;/UL&gt;&lt;/BODY&gt;&lt;/HTML&gt;</content>
-    <assessment>Internally assessed coursework</assessment>
-    <progression>&lt;UL&gt;  &lt;LI&gt;Higher education&lt;/LI&gt;  &lt;LI&gt;Personal training&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Additionally, the breadth of optional content in the qualification allows learners to widen their opportunities to progress to a number of different higher-education courses.&lt;/P&gt;</progression>
-    <accyear>2026/2027</accyear>
-    <targetgroup>16-18; 19+ adult</targetgroup>
-    <curriculumarea>sport &amp; fitness</curriculumarea>
-    <campaign>summer 2024</campaign>
-    <attendance>full time</attendance>
-    <teachingandlearning>Teaching will be done through theory and practical sessions and learning through formative assessment and observations including demonstrations with high quality experienced staff.</teachingandlearning>
   </course>
   <course>
     <id>6265</id>
@@ -1640,7 +1741,7 @@ The Diploma will guide and assess the development of knowledge and skills relati
     <assessment>Each unit is assignment based</assessment>
     <progression>Completing the course will give the learners the opportunity to progress into industry or higher education within the cyber security sector</progression>
     <accyear>2026/2027</accyear>
-    <targetgroup>19+ adult</targetgroup>
+    <targetgroup>19+ adult; higher education</targetgroup>
     <curriculumarea>digital computing &amp; it</curriculumarea>
     <attendance>part time</attendance>
     <teachingandlearning>The course will run over the course of the academic year (September - July).  As a classroom based unit, you will be required to attend 1 day per week from 9 am - 8 pm</teachingandlearning>
@@ -1669,6 +1770,24 @@ Assessment is sampled by VTCT external verifiers.</assessment>
 Underpinning this qualification you will develop a sound knowledge of health and safety whilst working in the barbering industry. You will also develop a knowledge and understanding of the practical skills learned throughout this qualification.
 
 The purpose of this qualification is to develop your practical skills to a high level of occupational ability to enable you to perform.</teachingandlearning>
+  </course>
+  <course>
+    <id>6285</id>
+    <title>L3 C&amp;G AWARD IN EDUCATION &amp; TRAINING</title>
+    <level>3</level>
+    <imagethumb>/courseimages/thumbs/HC018Pthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/HC018Pbanner.jpg</imagebanner>
+    <target>This course provides an introduction to teaching and training.  It is for those intending to teach in Further Education colleges, independent training providers, local authorities and voluntary organisations. You do not need to be working in a teaching role to complete this course.  It is an ideal taster for anyone interested in teaching in the Lifelong sector (age 14+) which includes colleges, adult education and work-based training.</target>
+    <duration>&lt;UL&gt;  &lt;LI&gt;Attendance is one evening session per week&lt;/LI&gt;  &lt;LI&gt;Wednesdays 5:00 -8:00 pm&lt;/LI&gt;&lt;/UL&gt;</duration>
+    <requirements>&lt;ul&gt;&lt;li&gt;It is recommended to hold Level 2 qualifications in Mathematics and English Language, but the latter is essential&lt;/li&gt;&lt;li&gt;Candidates must be willing to undertake an initial assessment of their skills in English, record their development needs and follow an action plan to address them where necessary&lt;/li&gt;&lt;li&gt;The minimum age requirement for the Award in Education and Training is 18 years&lt;/li&gt;&lt;/ul&gt;</requirements>
+    <content>The content on this course covers topics which focus on the key principles and practices of teaching and learning in lifelong learning (age 14+). Topics include:&lt;ul&gt;&lt;li&gt;Roles and responsibilities and relationships in education and training&lt;/li&gt;&lt;li&gt;Understanding assessment in education and training&lt;/li&gt;&lt;li&gt;Understanding and using inclusive teaching and learning approaches in education and training&lt;/li&gt;&lt;/ul&gt;The course is classroom based.  Weekly sessions are delivered by experienced tutors who will demonstrate best practice in the delivery of the course content.  This course is designed to encourage learners to acquire knowledge and skills which are an essential foundation for being an effective practitioner.</content>
+    <assessment>To pass the Level 3 Award you will need to complete a number of short written assignments and undertake a short teaching session (micro teach) for the other students in your group and your tutor.</assessment>
+    <progression>On successful completion, students can progress to the Level 4 Certificate in Education and Training.</progression>
+    <other>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"&gt;&lt;HTML&gt;&lt;HEAD&gt;&lt;/HEAD&gt;&lt;BODY contentEditable=true&gt;There is an expectation that students will work in their own time to complete the necessary reading, homework and assessment tasks. Please think carefully before undertaking a course of this nature as it is demanding and students will need to consider their work, family and other commitments. An interview is required to be accepted onto the programme. &lt;P&gt;&amp;nbsp;&lt;/P&gt;&lt;/BODY&gt;&lt;/HTML&gt;</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>19+ adult</targetgroup>
+    <curriculumarea>education &amp; teaching</curriculumarea>
+    <attendance>part time</attendance>
   </course>
   <course>
     <id>6286</id>
@@ -1718,7 +1837,7 @@ Uniform is compulsory.  Bursary students can apply for support with purchasing t
     <imagethumb>/courseimages/thumbs/SI004Pthumb.jpg</imagethumb>
     <imagebanner>/courseimages/banners/SI004Pbanner.jpg</imagebanner>
     <target>Adults wishing to pursue a career in the health and fitness sector as gym-based fitness instructors.</target>
-    <duration>From September&amp;nbsp;&lt;UL&gt;  &lt;LI&gt;Attendance is one evening session per week&lt;/LI&gt;  &lt;LI&gt;Thursday 5 - 9 pm&lt;/LI&gt;&lt;/UL&gt;</duration>
+    <duration>&lt;UL&gt;  &lt;LI&gt;Attendance is one evening session per week&lt;/LI&gt;  &lt;LI&gt;Thursday 5 - 9 pm&lt;/LI&gt;&lt;/UL&gt;</duration>
     <requirements>Some experience of gym-based exercises, including free weights, is highly recommended&lt;ul&gt;&lt;li&gt;The course requires physical exertion and individual participation is essential; therefore, a degree of physical fitness is necessary&lt;/li&gt;&lt;li&gt;There is also an element of communication (discussing, presenting, reading and writing) involved and learners should have basic skills in communication pitched at level 2&lt;/li&gt;&lt;/ul&gt;</requirements>
     <content>&lt;ul&gt;&lt;li&gt;Reflect on and develop own practice in providing exercise and physical activity&lt;/li&gt;&lt;li&gt;Promote health, safety and welfare in active leisure and recreation&lt;/li&gt;&lt;li&gt;Work with clients to help them to adhere to exercise and physical activity&lt;/li&gt;&lt;li&gt;Plan and prepare gym-based exercise&lt;/li&gt;&lt;li&gt;Instruct and supervise gym-based exercise&lt;/li&gt;</content>
     <assessment>&lt;ul&gt;&lt;li&gt;Client interview&lt;/li&gt;&lt;li&gt;Worksheet&lt;/li&gt;&lt;li&gt;Theory papers&lt;/li&gt;&lt;/ul&gt;</assessment>
@@ -1740,17 +1859,17 @@ Learners may also broaden their knowledge and skills by progressing to Level 2 q
     <imagethumb>/courseimages/thumbs/SI027Pthumb.jpg</imagethumb>
     <imagebanner>/courseimages/banners/SI027Pbanner.jpg</imagebanner>
     <target>Adults (aged 19+) wishing to pursue a career in the health and fitness/sport sector as a Sports Massage Therapist </target>
-    <duration>&lt;UL&gt;  &lt;LI&gt;September to January 2026&lt;/LI&gt;  &lt;LI&gt;One evening per week&lt;/LI&gt;  &lt;LI&gt;Wednesday 5-9 pm&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;OR&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;January to May 2026&lt;/LI&gt;  &lt;LI&gt;One evening per week&lt;/LI&gt;  &lt;LI&gt;Thursday 5-9 pm&lt;/LI&gt;&lt;/UL&gt;</duration>
-    <requirements>&lt;P&gt;* Learners should be aged 19+ to be eligible for Advanced Learner Loan funding&lt;/P&gt;&lt;P&gt;* There is an element of communication involved (discussing, presenting, reading and writing) and learners should have basic skills in communication pitched at level 3 &lt;/P&gt;&lt;P&gt;* Performing sports massage is a physical activity and learners will need to be fit enough to carry this out&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</requirements>
-    <content>&lt;P&gt;Learners must complete the five mandatory units (37 credits).&lt;/P&gt;&lt;P&gt;* Anatomy and Physiology for Sports Massage Therapy&lt;/P&gt;&lt;P&gt;* Principles of Health and Fitness&lt;/P&gt;&lt;P&gt;* Understand the Principles of Soft Tissue Dysfunction&lt;/P&gt;&lt;P&gt;* Professional Practice in Sports Massage&lt;/P&gt;&lt;P&gt;* Sports Massage Treatments&lt;/P&gt;</content>
-    <assessment>&lt;P class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT face=Arial&gt;Learners will complete a portfolio of evidence including:&lt;?xml:namespace prefix = "o" ns = "urn:schemas-microsoft-com:office:office" /&gt;&lt;o:p&gt;&lt;/o:p&gt;&lt;/FONT&gt;&lt;/P&gt;&lt;P class=MsoListParagraphCxSpFirst style="MARGIN: 0cm 0cm 0cm 36pt; TEXT-INDENT: -18pt; mso-list: l0 level1 lfo1"&gt;&lt;SPAN style="FONT-FAMILY: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol"&gt;&lt;SPAN style="mso-list: Ignore"&gt;·&lt;SPAN style='FONT: 7pt "Times New Roman"'&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/SPAN&gt;&lt;/SPAN&gt;&lt;/SPAN&gt;&lt;FONT face=Arial&gt;Q&amp;amp;A on each of the units&lt;o:p&gt;&lt;/o:p&gt;&lt;/FONT&gt;&lt;/P&gt;&lt;P class=MsoListParagraphCxSpMiddle style="MARGIN: 0cm 0cm 0cm 36pt; TEXT-INDENT: -18pt; mso-list: l0 level1 lfo1"&gt;&lt;SPAN style="FONT-FAMILY: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol"&gt;&lt;SPAN style="mso-list: Ignore"&gt;·&lt;SPAN style='FONT: 7pt "Times New Roman"'&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/SPAN&gt;&lt;/SPAN&gt;&lt;/SPAN&gt;&lt;FONT face=Arial&gt;3 x Practical assessments&lt;o:p&gt;&lt;/o:p&gt;&lt;/FONT&gt;&lt;/P&gt;&lt;P class=MsoListParagraphCxSpMiddle style="MARGIN: 0cm 0cm 0cm 36pt; TEXT-INDENT: -18pt; mso-list: l0 level1 lfo1"&gt;&lt;SPAN style="FONT-FAMILY: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol"&gt;&lt;SPAN style="mso-list: Ignore"&gt;·&lt;SPAN style='FONT: 7pt "Times New Roman"'&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/SPAN&gt;&lt;/SPAN&gt;&lt;/SPAN&gt;&lt;FONT face=Arial&gt;Client case study&lt;o:p&gt;&lt;/o:p&gt;&lt;/FONT&gt;&lt;/P&gt;&lt;P class=MsoListParagraphCxSpLast style="MARGIN: 0cm 0cm 8pt 36pt"&gt;&lt;o:p&gt;&lt;FONT face=Arial&gt;&amp;nbsp;&lt;/FONT&gt;&lt;/o:p&gt;&lt;/P&gt;</assessment>
-    <progression>&lt;P class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT face=Arial&gt;Learners who complete this qualification could progress to the following:&lt;?xml:namespace prefix = "o" ns = "urn:schemas-microsoft-com:office:office" /&gt;&lt;o:p&gt;&lt;/o:p&gt;&lt;/FONT&gt;&lt;/P&gt;&lt;P class=MsoListParagraphCxSpFirst style="MARGIN: 0cm 0cm 0cm 36pt; TEXT-INDENT: -18pt; mso-list: l0 level1 lfo1"&gt;&lt;SPAN style="FONT-FAMILY: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol"&gt;&lt;SPAN style="mso-list: Ignore"&gt;·&lt;SPAN style='FONT: 7pt "Times New Roman"'&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/SPAN&gt;&lt;/SPAN&gt;&lt;/SPAN&gt;&lt;FONT face=Arial&gt;Active IQ Level 4 Certificate in Sports Massage Therapy&lt;o:p&gt;&lt;/o:p&gt;&lt;/FONT&gt;&lt;/P&gt;&lt;P class=MsoListParagraphCxSpMiddle style="MARGIN: 0cm 0cm 0cm 36pt; TEXT-INDENT: -18pt; mso-list: l0 level1 lfo1"&gt;&lt;SPAN style="FONT-FAMILY: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol"&gt;&lt;SPAN style="mso-list: Ignore"&gt;·&lt;SPAN style='FONT: 7pt "Times New Roman"'&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/SPAN&gt;&lt;/SPAN&gt;&lt;/SPAN&gt;&lt;FONT face=Arial&gt;Routes into fitness instructing&lt;o:p&gt;&lt;/o:p&gt;&lt;/FONT&gt;&lt;/P&gt;&lt;P class=MsoListParagraphCxSpLast style="MARGIN: 0cm 0cm 8pt 36pt; TEXT-INDENT: -18pt; mso-list: l0 level1 lfo1"&gt;&lt;SPAN style="FONT-FAMILY: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol"&gt;&lt;SPAN style="mso-list: Ignore"&gt;·&lt;SPAN style='FONT: 7pt "Times New Roman"'&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/SPAN&gt;&lt;/SPAN&gt;&lt;/SPAN&gt;&lt;FONT face=Arial&gt;Physiotherapy&lt;/FONT&gt;&lt;o:p&gt;&lt;/o:p&gt;&lt;/P&gt;</progression>
+    <duration>&lt;UL&gt;  &lt;LI&gt;September to January&lt;/LI&gt;  &lt;LI&gt;One evening per week&lt;/LI&gt;  &lt;LI&gt;Wednesday 5-9 pm&lt;/LI&gt;&lt;/UL&gt;</duration>
+    <requirements>&lt;UL&gt;  &lt;LI&gt;Learners should be aged 19+ to be eligible for Advanced Learner Loan   funding&lt;/LI&gt;  &lt;LI&gt;There is an element of communication involved (discussing, presenting,   reading and writing) and learners should have basic skills in communication   pitched at level 3 &lt;/LI&gt;  &lt;LI&gt;Performing sports massage is a physical activity and learners will need to   be fit enough to carry this out&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</requirements>
+    <content>&lt;P&gt;Learners must complete the five mandatory units (37 credits)&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Anatomy and Physiology for Sports Massage Therapy&lt;/LI&gt;  &lt;LI&gt;Principles of Health and Fitness&lt;/LI&gt;  &lt;LI&gt;Understand the Principles of Soft Tissue Dysfunction&lt;/LI&gt;  &lt;LI&gt;Professional Practice in Sports Massage&lt;/LI&gt;  &lt;LI&gt;Sports Massage Treatments&lt;/LI&gt;&lt;/UL&gt;</content>
+    <assessment>&lt;P class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT face=Arial&gt;Learners will complete a portfolio of evidence including:&lt;/FONT&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;  &lt;DIV class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT face=Arial&gt;Q&amp;amp;A on   each of the units&lt;/FONT&gt;&lt;/DIV&gt;&lt;/LI&gt;  &lt;LI&gt;  &lt;DIV class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT face=Arial&gt;3 Practical   assessments&lt;/FONT&gt;&lt;/DIV&gt;&lt;/LI&gt;  &lt;LI&gt;  &lt;DIV class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT face=Arial&gt;Client case   study&lt;/FONT&gt;&lt;/DIV&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;P class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT face=Arial&gt;&lt;/FONT&gt;&amp;nbsp;&lt;/P&gt;&lt;P class=MsoListParagraphCxSpFirst style="MARGIN: 0cm 0cm 0cm 36pt; TEXT-INDENT: -18pt; mso-list: l0 level1 lfo1"&gt;&lt;SPAN style="FONT-FAMILY: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol"&gt;&lt;SPAN style="mso-list: Ignore"&gt;&lt;/SPAN&gt;&lt;/SPAN&gt;&amp;nbsp;&lt;/P&gt;</assessment>
+    <progression>&lt;P class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT face=Arial&gt;Learners who complete this qualification could progress to the following:&lt;/FONT&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;  &lt;DIV class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT face=Arial&gt;Active IQ   Level 4 Certificate in Sports Massage Therapy&lt;/FONT&gt;&lt;/DIV&gt;&lt;/LI&gt;  &lt;LI&gt;  &lt;DIV class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT face=Arial&gt;Routes into   fitness instructing&lt;/FONT&gt;&lt;/DIV&gt;&lt;/LI&gt;  &lt;LI&gt;  &lt;DIV class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&lt;FONT   face=Arial&gt;Physiotherapy&lt;/FONT&gt;&lt;/DIV&gt;&lt;/LI&gt;&lt;/UL&gt;</progression>
     <accyear>2026/2027</accyear>
     <targetgroup>19+ adult</targetgroup>
     <curriculumarea>sport &amp; fitness</curriculumarea>
     <attendance>part time</attendance>
     <teachingandlearning>
-A combination of practical activities (including providing massage treatments), seminars and theory sessions. 
+A combination of practical activities (including providing massage treatments), seminars and theory sessions 
 </teachingandlearning>
   </course>
   <course>
@@ -1791,6 +1910,45 @@ A combination of practical activities (including providing massage treatments), 
     <curriculumarea>electrical; construction</curriculumarea>
     <attendance>full time</attendance>
     <teachingandlearning>&lt;P&gt;A variety of teaching strategies will be employed in delivering this qualification, dependant upon the unit content.&amp;nbsp; This may include lectures, seminars, practical work, simulated work environments and group activities.&lt;/P&gt;&lt;P&gt;Teaching and learning activities will take place in a range of specialist facilities, laboratories and classrooms.&lt;/P&gt;&lt;P&gt;The programme is delivered on a full-time basis; classes will be taught Monday to Friday.&lt;/P&gt;</teachingandlearning>
+  </course>
+  <course>
+    <id>6296</id>
+    <title>L3 AUTOMOTIVE ENGINEERING</title>
+    <level>3</level>
+    <imagethumb>/courseimages/thumbs/FWA009Fthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/FWA009Fbanner.jpg</imagebanner>
+    <target>&lt;P&gt;This programme is aimed at learners who have completed the Level 2 automotive engineering programme and wish to further develop their craft and practical skills, with a view to progressing to apprenticeships and employment.&lt;/P&gt;</target>
+    <duration>1 year</duration>
+    <requirements>Prospective learners are required to have a City &amp;amp; Guilds Level 2 Diploma in Light Vehicle Maintenance and Repair Principles.&amp;nbsp;&amp;nbsp; Alternative entry qualifications will be considered on an individual basis.&amp;nbsp;&lt;BR&gt;</requirements>
+    <content>&lt;P&gt;The Level 3 automotive engineering programme consists of a City &amp;amp; Guilds Level 3 Diploma in Light Vehicle Maintenance &amp;amp;&amp;nbsp;Repair Principles and a mandatory tutorial session.&amp;nbsp; Learners without a GCSE Grade 4 (or equivalent) in English and/or Maths will be required to complete a suitable qualification in these areas alongside their engineering course.&lt;/P&gt;&lt;P&gt;The City &amp;amp; Guilds Level 3 Diploma has been designed to further develop learners' knowledge, skills and behaviours to enable them to progress into apprenticeships, employment and further study within the automotive sector.&lt;/P&gt;&lt;P&gt;Learners will complete units covering health and safety, good workshop practice, job roles within the industry, common ancillary skills used in vehicle fitting, light vehicle engine systems, light vehicle chassis systems, light vehicle transmission systems and light vehicle electrical systems.&lt;/P&gt;&lt;P&gt;The mandatory tutorial session will allow learners to interact with their assigned tutor for progress and development, as well as engage with the Hartlepool College of Further Education tutorial programme.&lt;/P&gt;</content>
+    <assessment>&lt;P&gt;Assessment is at unit-level and consists of a number of assignments and multiple-choice tests.&lt;/P&gt;&lt;P&gt;The overall qualification will be graded either Pass/Fail, dependent on the outcomes of the individual units assessments.&lt;/P&gt;</assessment>
+    <progression>&lt;P&gt;Upon successful completion of this programme of study, learners will hold qualifications that are recognised nationally by further and higher education establishments, as well as employers and other stakeholders.&amp;nbsp; This will enable them to progress to employment, apprenticeships and further study.&lt;/P&gt;&lt;P&gt;This could include Level 4 qualifications in advanced automotive subjects.&lt;/P&gt;</progression>
+    <other>Personal Protective Equipment (PPE) will be provided to learners for use 
+in the workshop.</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>16-18</targetgroup>
+    <curriculumarea>automotive; engineering</curriculumarea>
+    <attendance>full time</attendance>
+    <teachingandlearning>&lt;P&gt;A variety of teaching strategies will be employed in delivering this qualification, dependent upon the unit content.&amp;nbsp; This may include lectures, seminars, practical work, simulated work environments and group activities.&lt;/P&gt;&lt;P&gt;Teaching and learning activities will take place in a range of specialist facilities, laboratories and classrooms.&lt;/P&gt;&lt;P&gt;The programme is delivered on a full-time basis; classes will be taught Monday to Friday.&lt;/P&gt;</teachingandlearning>
+  </course>
+  <course>
+    <id>6297</id>
+    <title>BENG (HONS) BUILDING SERVICES ENGINEERING</title>
+    <level>Level 6</level>
+    <imagethumb>/courseimages/thumbs/HED001FPthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/HED001FPbanner.jpg</imagebanner>
+    <target>&lt;P&gt;Part Time students:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Building Services Engineering professionals progressing from HNC to Degree   part time study in NE England&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Full Time students:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Undergraduates wishing to study and pursue a career in Building Services   Engineering form across the UK and overseas&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</target>
+    <duration>&lt;UL&gt;  &lt;LI&gt;3 years part time&lt;/LI&gt;  &lt;LI&gt;2 years full time (ex Placement)&lt;/LI&gt;  &lt;LI&gt;2 years full time (inc Placement)&lt;/LI&gt;&lt;/UL&gt;</duration>
+    <requirements>HNC Building Services Engineering</requirements>
+    <content>&lt;P&gt;&lt;STRONG&gt;3 Years PT Study&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Year 1&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Applied Mathematical Modelling L5 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Integrated Digital Design (BIM) L5 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Building Mechanical Systems L5 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Building Electrical Systems L5 (20 Credits)&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Year 2&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Building Energy Performance and Modelling L5 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Collaborative Group Project L5 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Renewable Energy and Low Carbon Systems L6 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Control Eng and Intelligent Building Technology L6 (20 Credits)&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Year 3&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Engineering Project Management L6 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Individual Investigative Project L6 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Digital Information Management in Construction L6 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Individual Investigative Project L6 (20 Credits)&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;STRONG&gt;2 Years FT Study&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Year 1&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Applied Mathematical Modelling L5 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Integrated Digital Design (BIM) L5 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Building Mechanical Systems L5 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Building Electrical Systems L5 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Building Energy Performance and Modelling L5 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Collaborative Group Project L5 (20 Credits)&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Optional Placement Year&lt;/P&gt;&lt;P&gt;Professional Placement&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Placement (40 Credits)&lt;/P&gt;&lt;P&gt;Year 2&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Renewable Energy and Low Carbon Systems L6 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Control Eng and Intelligent Building Technology L6 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Engineering Project Management L6 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Individual Investigative Project L6 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Digital Information Management in Construction L6 (20 Credits)&lt;/LI&gt;  &lt;LI&gt;Individual Investigative Project L6 (20 Credits)&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</content>
+    <assessment>&lt;UL&gt;  &lt;LI&gt;Assignment&lt;/LI&gt;  &lt;LI&gt;Examination&lt;/LI&gt;  &lt;LI&gt;Dissertation&lt;/LI&gt;&lt;/UL&gt;</assessment>
+    <progression>&lt;UL&gt;  &lt;LI&gt;Masters in Building Services Engineering&lt;/LI&gt;  &lt;LI&gt;Masters in Building Services Engineering related fields (project   management, renewables, facilities management)&lt;/LI&gt;&lt;/UL&gt;</progression>
+    <other>This will be the only Degree in Building Services Engineering in the North East of England</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>16-18; 19+ adult; higher education</targetgroup>
+    <curriculumarea>building services</curriculumarea>
+    <attendance>part time</attendance>
+    <teachingandlearning>&lt;UL&gt;  &lt;LI&gt;Lectures&lt;/LI&gt;  &lt;LI&gt;Seminars&lt;/LI&gt;  &lt;LI&gt;Workshops&lt;/LI&gt;&lt;/UL&gt;</teachingandlearning>
   </course>
   <course>
     <id>6298</id>
@@ -1899,6 +2057,48 @@ https://www.tees.ac.uk/undergraduate_courses/engineering_&amp;_construction/hnc_
     <attendance>full time; part time</attendance>
   </course>
   <course>
+    <id>6309</id>
+    <title>LEVEL 2 CITY &amp; GUILDS DIPLOMA IN AIRCRAFT MAINTENANCE (CIVIL)</title>
+    <level>Level 2</level>
+    <imagethumb>/courseimages/thumbs/ENG007Fthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/ENG007Fbanner.jpg</imagebanner>
+    <target>An ideal qualification for school leavers wishing to follow a hands-on career in the aeronautical engineering sector.    </target>
+    <duration>1 academic year from September</duration>
+    <requirements>5 GCSEs at grade 3 and above, including Maths and English
+
+</requirements>
+    <content>&lt;UL&gt;  &lt;LI&gt;Fundamentals of aviation mathematics and science&lt;/LI&gt;  &lt;LI&gt;Fundamentals of aircraft gas turbine engines &lt;/LI&gt;  &lt;LI&gt;Fundamentals of aircraft propellers &lt;/LI&gt;  &lt;LI&gt;Human factors in aviation&lt;/LI&gt;  &lt;LI&gt;Fundamental of electrics and theory of flight&lt;/LI&gt;  &lt;LI&gt;Fundamentals of airframe construction and systems&lt;/LI&gt;  &lt;LI&gt;Fundamentals of aircraft electrical and avionic systems&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</content>
+    <assessment>There will be training, both in a classroom environment and in the workshop.  There will be assessment of both written and practical work.  There are a combination of online multiple-choice assessments and centre devised assignments covering practical skills and knowledge.  </assessment>
+    <progression>Level 3 Award in Advanced Manufacturing Engineering - Aero</progression>
+    <other>Due to growth at Teesside Airport, there is a demand for this training in the Tees Valley and wider region.  </other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>16-18</targetgroup>
+    <curriculumarea>engineering; fabrication &amp; welding</curriculumarea>
+    <attendance>full time</attendance>
+    <teachingandlearning>The qualification will be delivered on a full-time basis with a combination of classroom, hangar and workshop activities.</teachingandlearning>
+  </course>
+  <course>
+    <id>6310</id>
+    <title>CITY &amp; GUILDS LEVEL 1 CERTIFICATE IN ENGINEERING (FABRICATION &amp; WELDING)</title>
+    <level>1</level>
+    <imagethumb>/courseimages/thumbs/FWA014Fthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/FWA014Fbanner.jpg</imagebanner>
+    <target>An ideal qualification for school leavers wishing to follow a hands-on career in the fabrication and welding sector    </target>
+    <duration>1 academic year from September</duration>
+    <requirements>5 GCSEs at grades 2/3 and above, including Maths, English and Science</requirements>
+    <content>&lt;P&gt;Working in Engineering (Mandatory unit). This will cover the need to recognise and use safe working practices, consideration of the environment and working effectively as a part of a team.&amp;nbsp; It includes the basic materials that engineers use in their everyday work as well as the information technology that is used.&lt;/P&gt;&lt;P&gt;There are six learning outcomes to this unit.&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Know safe working practices&lt;/LI&gt;  &lt;LI&gt;Know the engineering environment&lt;/LI&gt;  &lt;LI&gt;Understand the importance of maintaining working relationships&lt;/LI&gt;  &lt;LI&gt;Know the sectors within engineering &lt;/LI&gt;  &lt;LI&gt;Know the key engineering materials &lt;/LI&gt;  &lt;LI&gt;Know basic engineering information technology requirements&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Working with sheet metals.&amp;nbsp; This unit is concerned with the processes and technology associated with working with sheet metal to make simple assemblies.&amp;nbsp; It covers a range of cutting, forming and joining techniques that are used in sheet metal working.&amp;nbsp; Candidates will be able to identify appropriate tools and methods of working for the desired result.&amp;nbsp; The health and safety requirements common to the use of this process are also covered.&amp;nbsp; There are three outcomes to this unit &lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Be able to prepare sheet metal work equipment, tools and materials&lt;/LI&gt;  &lt;LI&gt;Be able to use equipment and tools for metal work forming operations&lt;/LI&gt;  &lt;LI&gt;Be able to produce fabrications using sheet metalwork assembly techniques   &lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Carrying out MIG welding processes.&amp;nbsp; This unit is concerned with the underlying process technology associated with Metal Inert Gas (MIG) welding at low carbon steel.&amp;nbsp; It covers a range of joints and simple welding positions used in industry that reflect the level of the qualification.&amp;nbsp; The candidate will be able to select the appropriate tools and working methods to achieve the desired outcome.&amp;nbsp; The candidate will be able to state the risks involved in MIG welding and how to mitigate them. There are three outcomes to this unit.&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Know how to prepare MIG welding equipment and tools for safe use.&lt;/LI&gt;  &lt;LI&gt;Know how to use equipment safely for MIG welding low carbon steel&lt;/LI&gt;  &lt;LI&gt;Be able to produce welded joints safely using MIG welding&lt;/LI&gt;&lt;/UL&gt;</content>
+    <assessment>There will be assessment of both written and practical work.  There is an online multiple-choice assessment for the mandatory unit and one assignment for each of the optional units. </assessment>
+    <progression>City &amp; Guilds L2 Diploma in Engineering - Fabrication and Welding
+
+</progression>
+    <other>There is a huge demand for welders and welder training in the Tees Valley and wider region.  </other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>16-18</targetgroup>
+    <curriculumarea>fabrication &amp; welding</curriculumarea>
+    <attendance>full time</attendance>
+    <teachingandlearning>The qualification will be delivered on a full-time basis as a combination of classroom based and workshop sessions.</teachingandlearning>
+  </course>
+  <course>
     <id>6312</id>
     <title>FIRST AID AT WORK</title>
     <level> 3 Award</level>
@@ -1916,6 +2116,25 @@ https://www.tees.ac.uk/undergraduate_courses/engineering_&amp;_construction/hnc_
     <curriculumarea>health &amp; safety</curriculumarea>
     <attendance>part time</attendance>
     <teachingandlearning>Taught by qualified First-Aiders with real life experience in performing First Aid</teachingandlearning>
+  </course>
+  <course>
+    <id>6313</id>
+    <title>EMERGENCY FIRST AID AT WORK</title>
+    <level> 3 Award</level>
+    <imagethumb>/courseimages/thumbs/ES010Vthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/ES010Vbanner.jpg</imagebanner>
+    <target>This qualification is targeted at First Aiders in lower-risk work environments.  This qualification is specifically for those individuals who are to become an Emergency First-Aider in the workplace.</target>
+    <duration>&lt;P&gt;One day course on Thursday 30th October 2025&lt;/P&gt;</duration>
+    <requirements>Self-certified as fit to perform physical requirements</requirements>
+    <content>&lt;UL&gt;  &lt;LI&gt;The roles and responsibilities of a first aider&lt;/LI&gt;  &lt;LI&gt;Use of a First Aid kit&lt;/LI&gt;  &lt;LI&gt;Minimise infection&lt;/LI&gt;  &lt;LI&gt;Assessing an emergency situation safely and priority of treatment&lt;/LI&gt;  &lt;LI&gt;Conduct a Primary survey&lt;/LI&gt;  &lt;LI&gt;Unconscious casualty&lt;/LI&gt;  &lt;LI&gt;Place casualty in Safe Airway Position&lt;/LI&gt;  &lt;LI&gt;CPR and AED&lt;/LI&gt;  &lt;LI&gt;administering first aid to a choking casualty&lt;/LI&gt;  &lt;LI&gt;dealing with shock, burns, scalds, bleeds and minor injuries&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</content>
+    <assessment>Each candidate will be assessed with a practical assessemnt on each topic</assessment>
+    <progression>Level 3  Award in First Aid at Work</progression>
+    <other>&lt;P&gt;3 year refresher required to maintain the qualification&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;commercial bookings only&lt;/LI&gt;  &lt;LI&gt;email - &lt;A   href="mailto:business@hartlepoolfe.ac.uk"&gt;business@hartlepoolfe.ac.uk&lt;/A&gt; or   &lt;A   href="mailto:sam-amy.hall@hartlepoolfe.ac.uk"&gt;sam-amy.hall@hartlepoolfe.ac.uk&lt;/A&gt;&lt;/LI&gt;  &lt;LI&gt;telephone - 01429 292888 or 01429 857199&lt;/LI&gt;&lt;/UL&gt;</other>
+    <accyear>2025/2026</accyear>
+    <targetgroup>19+ adult</targetgroup>
+    <curriculumarea>health &amp; safety</curriculumarea>
+    <attendance>part time</attendance>
+    <teachingandlearning>Taught by qualified First-Aiders instructors with real life experience in performing First Aid</teachingandlearning>
   </course>
   <course>
     <id>6315</id>
@@ -2123,13 +2342,13 @@ https://www.tees.ac.uk/undergraduate_courses/engineering_&amp;_construction/hnc_
     <imagebanner>/courseimages/banners/ ES082Vbanner.jpg</imagebanner>
     <target>&lt;P&gt;&lt;FONT face=Calibri&gt;This qualification is designed for project managers, department heads, and other practising middle managers.&amp;nbsp; Develop your skills and experience, improve your performance, and prepare for senior management responsibilities.&lt;/FONT&gt;&lt;FONT face=Calibri&gt;Become a strategic, inspiring and forward-thinking middle manager with a qualification from the Institute of Leadership &amp;amp; Management.&lt;/FONT&gt;&lt;/P&gt;</target>
     <duration>&lt;FONT face=Calibri&gt;Average completion time is 9 - 12 months.&amp;nbsp; Attendance one day a month on a Wednesday.&lt;/FONT&gt;</duration>
-    <requirements>&lt;FONT face=Calibri&gt;This course is designed for mid-level managers who want to prepare for senior management roles.&amp;nbsp; You don't need any formal qualifications to enrol, but you should be 18+ with at least 2 years' full time (or 3 years' part time) work experience.&lt;/FONT&gt;</requirements>
+    <requirements>&lt;FONT face=Calibri&gt;This course is designed for mid-level managers who want to prepare for senior management roles.&amp;nbsp; Ideally you should hold at least a Level 3 qualification to enrol, and also be 18+&amp;nbsp;with at least 2 years' full time (or 3 years' part time) work experience.&lt;/FONT&gt;</requirements>
     <content>&lt;P&gt;&lt;FONT face=Calibri&gt;To achieve the Diploma you will complete the following units:&lt;/FONT&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;521 Managing own Continuing Professional development   part 1&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;Introduction to academic skills&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;522 Becoming an effective leader&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;400 Understanding the management role to improve   Management performance&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;519 Developing and Leading Teams to Achieve   Organisational Goals and Objectives&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;508 Managing stress and conflict in the   organisation&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;507 Understanding the organisational   environment&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;506 Understanding organisational culture and   ethics&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;521 Managing own Continuing Professional development   part 2&lt;/FONT&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;FONT face=Calibri&gt;&lt;/FONT&gt;&amp;nbsp;&lt;/P&gt;</content>
     <assessment>&amp;nbsp;&lt;FONT face=Calibri&gt;Each unit is assignment based.&lt;/FONT&gt;</assessment>
     <progression>&lt;FONT face=Calibri&gt;L7 Diploma in Strategic Management and Leadership&lt;/FONT&gt;</progression>
     <other>&lt;UL&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;£1,436+VAT+ILM registration fee (total price   £1,635+VAT)&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;Payment by Direct Debit is accepted&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;For further information contact Sam-Amy Hall on either   01429 857199 or&lt;/FONT&gt;&lt;/LI&gt;  &lt;LI&gt;&lt;FONT face=Calibri&gt;&lt;A   href="mailto:sam-amy.hall@hartlepoolfe.ac.uk"&gt;sam-amy.hall@hartlepoolfe.ac.uk&lt;/A&gt;&lt;/FONT&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;&lt;P&gt;&lt;FONT face=Calibri&gt;&lt;/FONT&gt;&lt;FONT face=Calibri&gt;&lt;/FONT&gt;&amp;nbsp;&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</other>
     <accyear>2026/2027</accyear>
-    <targetgroup>19+ adult; training</targetgroup>
+    <targetgroup>19+ adult; training; higher education</targetgroup>
     <curriculumarea>management &amp; leadership</curriculumarea>
     <attendance>part time</attendance>
     <teachingandlearning>&lt;P&gt;&lt;FONT face=Calibri&gt;Start any time, study at your own pace and set your own schedule&lt;/FONT&gt;&lt;/P&gt;&lt;P&gt;&lt;FONT face=Calibri&gt;User Support period 15 months with 1:1 tutor support.&lt;/FONT&gt;&lt;/P&gt;</teachingandlearning>
@@ -2171,5 +2390,391 @@ https://www.tees.ac.uk/undergraduate_courses/engineering_&amp;_construction/hnc_
     <curriculumarea>assessment</curriculumarea>
     <attendance>part time</attendance>
     <teachingandlearning>There is a learning based element to this qualification (usually via one-to-one sessions) and the learning and assessment takes place in the workplace.</teachingandlearning>
+  </course>
+  <course>
+    <id>6332</id>
+    <title>CITY &amp; GUILDS LEVEL 2 NVQ DIPLOMA IN RAIL ENGINEERING TRACK MAINTENANCE &amp; CITY &amp; GUILDS LEVEL 2 TECHNICAL CERTIFICATE IN RAIL ENGINEERING UNDERPINNING KNOWLEDGE</title>
+    <level>Level 2</level>
+    <imagethumb>/courseimages/thumbs/ES028Vthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/ES028Vbanner.jpg</imagebanner>
+    <target>&lt;P&gt;This course is aimed at adults seeking to progress into a career within the Rail Industry.&amp;nbsp; Fee remission is potentially available for this program based on individual circumstances:&lt;/P&gt;&lt;P&gt;* 19 years plus in receipt of benefits - UC/JSA/ESA&lt;/P&gt;&lt;P&gt;* Employed and earning less than £33,210 per year (TVCA residents) or £25,750 (non-TVCA residents)&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</target>
+    <duration>&lt;P class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;This is an eight-week programme, six x weeks L2 Rail Engineering qualification, two x weeks Safety Critical Training and assessment.&lt;/P&gt;&lt;P class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;L2 Rail Engineering - six weeks full time, Mon-Fri 09:00-16:00 delivered at college site and practical training location (Seymour's Skills Academy, Brenda Road, Hartlepool, TS25 2BJ).&lt;/P&gt;&lt;P class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;Additional Safety Critical Training is arranged by Hartlepool College with an external provider, delivery will take place at the College site over two weeks, Mon-Fri 09:00-17:00.&amp;nbsp; The PTS certificate is a mandatory requirement set by Network Rail in order to work on rail tracks.&amp;nbsp; Attendance to all sessions in this section are mandatory and failure to attend/arrive on time will result in a learner being removed from the programme.&lt;/P&gt;&lt;P class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&amp;nbsp;&lt;/P&gt;&lt;P class=MsoNormal style="MARGIN: 0cm 0cm 8pt"&gt;&amp;nbsp;&lt;/P&gt;</duration>
+    <requirements>&lt;P&gt;* Attendance to IAG prior to start is mandatory&lt;/P&gt;&lt;P&gt;* Initial Assessments will be carried out on day 1, learners to be working at entry level 3 &lt;/P&gt;&lt;P&gt;* Pass Drug test on day 1 induction&lt;/P&gt;</requirements>
+    <content>This qualification aims to provide candidates with sufficient knowledge, understanding and practical skills needed to work within the Rail Engineering and Track Maintenance sector.  Full practical training and PPE is provided at Seymour's Skills Academy on our large- scale mock rail track to provide hands- on, real life experience of working on the railway.  On completion of the six-week programme candidates will be given the opportunity to complete an additional two-week Personal Track safety and Track Induction course, a mandatory qualification required to work on the railway.  Full rail track approved PPE is provided.
+
+ </content>
+    <assessment>Portfolio building and a range of practical assessments to demonstrate knowledge and understanding.</assessment>
+    <progression>Candidates are provided with the qualifications and cards required to progress within a career in the Rail industry.  Each learner is linked to an employer as a 'sponsor' who support with offering employment. 
+
+Level 3 Diploma in Engineering (Railway Specific) - dates available upon request.  Delivered online.
+
+</progression>
+    <other>Travel costs available for learners living 1.5 miles away from college and meals vouchers via college bursary application.
+Transport to and from practical location for training is provided to all learners if required.
+
+Referrals to be made to employerservices@hartlepoolfe.ac.uk
+
+</other>
+    <accyear>2025/2026</accyear>
+    <targetgroup>19+ adult</targetgroup>
+    <curriculumarea>engineering</curriculumarea>
+    <attendance>part time</attendance>
+    <teachingandlearning>&lt;P&gt;This railway engineering programme will give the candidates the following qualifications, certificates and Network Rail mandatory competencies:&lt;/P&gt;&lt;P&gt;CITY &amp;amp; GUILDS LEVEL 2 TECHNICAL CERTIFICATE IN RAIL ENGINEERING UNDERPINNING KNOWLEDGE UNITS:&lt;/P&gt;&lt;P&gt;* Engineering technology&lt;/P&gt;&lt;P&gt;* Maintenance technology&lt;/P&gt;&lt;P&gt;* Maintaining mechanical devices and equipment&lt;/P&gt;&lt;P&gt;CITY AND GUILDS LEVEL 2 NVQ DIPLOMA IN RAIL ENGINEERING TRACK MAINTENANCE UNITS:&lt;/P&gt;&lt;P&gt;* Undertake routine maintenance of the permanent way&lt;/P&gt;&lt;P&gt;* Carry out routine adjustments to permanent way assets&lt;/P&gt;&lt;P&gt;* Prepare to undertake duties in the rail engineering industry&lt;/P&gt;&lt;P&gt;* Carry out routine inspection of the permanent way&lt;/P&gt;&lt;P&gt;* Assist in preparing resources for permanent way activities &lt;/P&gt;&lt;P&gt;* Undertake replacement of permanent way assets and components&lt;/P&gt;&lt;P&gt;* Restore track geometry to operational condition by the manual repair of permanent way assets&lt;/P&gt;&lt;P&gt;* Prepare small plant, measuring equipment and tools for permanent way renewal or maintenance&lt;/P&gt;&lt;P&gt;* Deal with incidents and contingencies within the railway environment&lt;/P&gt;&lt;P&gt;* Lift and move permanent way materials, components and equipment&lt;/P&gt;&lt;P&gt;* Restore plain line track geometry to operational condition &lt;/P&gt;&lt;P&gt;Other industry relevant units covered included in:&lt;/P&gt;&lt;P&gt;* Personal Track Safety (PTS)&lt;/P&gt;&lt;P&gt;* Track Induction Competencies (TIC)&lt;/P&gt;&lt;P&gt;* Overhead Line Equipment Construction (OLEC 1)&lt;/P&gt;&lt;P&gt;* Safety Awareness&lt;/P&gt;&lt;P&gt;* Manual Handling&lt;/P&gt;&lt;P&gt;* Emergency First Aid&lt;/P&gt;&lt;P&gt;* Fire Awareness &lt;/P&gt;&lt;P&gt;* Hand Tools/Small Plant Training &amp;amp; Assessment&lt;/P&gt;&lt;P&gt;Mandatory Network Rail Medical and D&amp;amp;A is carried out during week four of the program which learners must pass in order to be given clearance to work on the railway&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</teachingandlearning>
+  </course>
+  <course>
+    <id>6334</id>
+    <title> L2 DIPLOMA FOR THE EARLY YEARS PRACTITIONER</title>
+    <level>2</level>
+    <imagethumb>/courseimages/thumbs/HC010Pthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/HC010Pbanner.jpg</imagebanner>
+    <target>Suitable for anyone wanting to work with children between the ages of 0-7 years. This qualifies to count in the level 2 ratio as a qualified Level 2 Practitioner in the roles of:-&lt;UL&gt;  &lt;LI&gt;Nursery Practitioner&lt;/LI&gt;  &lt;LI&gt;Classroom assistant&lt;/LI&gt;  &lt;LI&gt;Pre School Practitioner&lt;/LI&gt;&lt;/UL&gt;</target>
+    <duration>&lt;UL&gt;  &lt;LI&gt;One year from September &lt;/LI&gt;  &lt;LI&gt;Attendance is one&amp;nbsp;evening a week&lt;/LI&gt;  &lt;LI&gt;Thursday 6-9 pm&lt;/LI&gt;&lt;/UL&gt;</duration>
+    <requirements>&lt;ul&gt;&lt;li&gt;A DBS check will be necessary&lt;/li&gt;&lt;li&gt;A placement in an early years setting for two days every week is essential&lt;/li&gt;&lt;/ul&gt;</requirements>
+    <content>&lt;UL&gt;  &lt;LI&gt;Roles and responsibilites of the Early Years Practitioner&lt;/LI&gt;  &lt;LI&gt;Health and safety of babies and young children in the early years&lt;/LI&gt;  &lt;LI&gt;Equality, diversity and inclusive practice in Early   Years&amp;nbsp;Settings&lt;/LI&gt;  &lt;LI&gt;Safeguarding, protection and welfare of babies and young children in Early   Years Settings&amp;nbsp;&lt;/LI&gt;  &lt;LI&gt;Understand how to support children's development&lt;/LI&gt;  &lt;LI&gt;Support care routines for babies and young children &lt;/LI&gt;  &lt;LI&gt;Support the planning and delivery of activities, purposeful play   opportunities and educational programmes &lt;/LI&gt;  &lt;LI&gt;Promote play in an Early Years Setting&lt;/LI&gt;  &lt;LI&gt;Support the well-being of babies and young children for healthy   lifestyles&lt;/LI&gt;  &lt;LI&gt;Support babies and young children to be physically active&lt;/LI&gt;  &lt;LI&gt;Support the needs of babies and young children with Special Educational   Needs and Disability&lt;/LI&gt;  &lt;LI&gt;Promote positive behaviour in Early Years Settings&lt;/LI&gt;  &lt;LI&gt;Partnership working in the early years&lt;/LI&gt;  &lt;LI&gt;Support the needs of the child in preparing for school&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</content>
+    <assessment>&lt;UL&gt;  &lt;LI&gt;Learners will complete written assessment tasks for each unit&lt;/LI&gt;  &lt;LI&gt;Learners will be assessed in the work environment by an assessor&lt;/LI&gt;  &lt;LI&gt;Learners must successfully achieve both the written tasks and their   practical experience in order to successfully complete the programme&lt;/LI&gt;&lt;/UL&gt;</assessment>
+    <progression>Progression to Level 3 Diploma for the Early Years Practitioner (Early Years Educator)</progression>
+    <other>&lt;UL&gt;  &lt;LI&gt;All students will be required to complete a DBS check  &lt;LI&gt;There is an expectation that students will work in their own time to   complete the necessary reading, homework and assessment work &lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>16-18; 19+ adult</targetgroup>
+    <curriculumarea>early years</curriculumarea>
+    <attendance>part time</attendance>
+    <teachingandlearning>&lt;UL&gt;  &lt;LI&gt;learners will attend College one evening a week for the underpinning   knowledge of the programme&lt;/LI&gt;  &lt;LI&gt;learners will also need a practical placement for 2 days every week and   collate a portfolio of evidence&lt;/LI&gt;&lt;/UL&gt;</teachingandlearning>
+  </course>
+  <course>
+    <id>6337</id>
+    <title> FOUNDATION DEGREE (ARTS) IN COUNSELLING</title>
+    <level>Level 4 and 5</level>
+    <imagethumb>/courseimages/thumbs/HED002Pthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/HED002Pbanner.jpg</imagebanner>
+    <target>Students who hold a Level 3 Achievement in Counselling</target>
+    <duration>&lt;UL&gt;  &lt;LI&gt;part time attendance 2 days per week&lt;/LI&gt;  &lt;LI&gt;Tuesday and Wednesday 9 - 5 pm&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</duration>
+    <requirements>&lt;UL&gt;  &lt;LI&gt;GCSE (or standard entry) in English Grade C (4) or above&lt;/LI&gt;  &lt;LI&gt;Level 3 Achievement in Counselling&lt;/LI&gt;  &lt;LI&gt;Satisfactory Enhanced Disclosure and Barring Service check (DBS) you will   be asked to declare any criminal convictions and be aware that enhanced checks   for regulated activity will be carried out prior to you undertaking clinical   practice&lt;/LI&gt;  &lt;LI&gt;Written references from 2 sources to demonstrate appropriateness to   undertake professional counselling training (1 reference from your Level 3   tutor)&lt;BR&gt;&lt;/LI&gt;  &lt;LI&gt;A commitment to undertake 10 hours of personal therapy each year&lt;/LI&gt;  &lt;LI&gt;A voluntary placement consisting of 100 face to face clinical hours&lt;/LI&gt;  &lt;LI&gt;Commitment to attend 2 full weekend workshops each year&lt;/LI&gt;&lt;/UL&gt;</requirements>
+    <content>&lt;P&gt;This higher education course is in partnership with Teesside University.&amp;nbsp; Our study programme is designed to support graduates to gain extensive knowledge and understanding of Counselling theories alongside a range of professional, practical and personal skills for employability.&lt;/P&gt;&lt;P&gt;An overview of the modules:&lt;/P&gt;&lt;P&gt;Level 4 modules:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Person-Centred Theory and Practice&lt;/LI&gt;  &lt;LI&gt;Developing Skills for Professional Practice&lt;/LI&gt;  &lt;LI&gt;Foundations of Personal and Professional Practice&lt;/LI&gt;  &lt;LI&gt;Cognitive Behaviour Therapy&lt;/LI&gt;  &lt;LI&gt;Counselling Skills Practice&lt;/LI&gt;  &lt;LI&gt;Personal &amp;amp; Professional Development&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Level 5 modules:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Advanced Counselling Skills&lt;/LI&gt;  &lt;LI&gt;Professional Development in Practice&lt;/LI&gt;  &lt;LI&gt;Psychodynamic Approaches&lt;/LI&gt;  &lt;LI&gt;Mental Health and Emotional Wellbeing&lt;/LI&gt;  &lt;LI&gt;Professional Development in Practice&lt;/LI&gt;  &lt;LI&gt;Understanding Research in Counselling&lt;/LI&gt;  &lt;LI&gt;Counselling Approaches and Practice; working from an Integrative   Perspective&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</content>
+    <assessment>Assessment is via Assignments and practical skills assessment</assessment>
+    <progression>BA Hons in Counselling</progression>
+    <other>For further information and to apply go to:
+https://www.tees.ac.uk/undergraduate_courses/psychology/fda_counselling.cfm</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>19+ adult; higher education</targetgroup>
+    <curriculumarea>careers &amp; counselling</curriculumarea>
+    <attendance>full time</attendance>
+    <teachingandlearning>Course modules on our programme are delivered in class room based lessons in HCFE over 2 years.  Each module is supported through our online Virtual Learning System, which adheres as a minimum to the University's Threshold Quality Standards.</teachingandlearning>
+  </course>
+  <course>
+    <id>6338</id>
+    <title>MARKETING MADE SIMPLE - SHORT COURSE </title>
+    <level>LEVEL 3</level>
+    <imagethumb>/courseimages/thumbs/PC020Pthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/PC020Pbanner.jpg</imagebanner>
+    <target>19+</target>
+    <duration>&lt;UL&gt;  &lt;LI&gt;14 weeks from September 2026&lt;/LI&gt;  &lt;LI&gt;1 day per week - Monday 9-5 pm&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;Each session includes:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;simple explanations and demonstrations&lt;/LI&gt;  &lt;LI&gt;practical activities and workshops&lt;/LI&gt;  &lt;LI&gt;troubleshooting and discussion&lt;/LI&gt;  &lt;LI&gt;templates, checklists or guides to take away&lt;/LI&gt;  &lt;LI&gt;You'll also receive a short follow-up email after each session with a   recap, useful tips, tools and optional things to explore further&lt;/LI&gt;&lt;/UL&gt;</duration>
+    <requirements>Interview with course tutor.
+Thank you for your interest in the Marketing short course.  This is a clear overview of what will be covered each week, so you can see whether the course feels right for you.  The course is designed to make marketing feel understandable, practical and doable, not overwhelming or jargon-heavy.  Everything is taught in a hands-on way, using real examples, demonstrations, workshops and time to apply learning to your own business, workplace, freelance practice, or a provided scenario if you don't currently have one.  It's a Level 3 short course, but there are no assignments or exams, just turn up, learn, try things out, ask questions and build confidence week by week.</requirements>
+    <content>&lt;P&gt;&lt;STRONG&gt;Week 1 - Marketing, but made simple&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;What marketing actually is, why it matters, and how people find businesses they don't already know.&amp;nbsp; We'll look at everyday questions like how people discover you online, the difference between attracting people versus chasing them, and why using more than one channel usually works better.&amp;nbsp;&amp;nbsp; We'll look at the different ways people hear about a business, such as email, social media blogs, search, and more.&amp;nbsp; We'll introduce the idea of the customer journey and how someone goes from curious to interested to taking action.&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&lt;/STRONG&gt;&amp;nbsp; you understand the "point" of marketing, the main channels, and the basics of how a customer moves through a business.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 2 - Brand basics: who you are and how you want to be seen&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Getting clear on who you are, why you exist, who you're for and what you want people to feel when they come across you.&amp;nbsp; No buzzwords, just practical clarity you can actually use.&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp; &lt;/STRONG&gt;a confident brand foundation to build your marketing around.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 3 - Understanding your audience and competitors&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Simple, practical ways to understand customer behaviour, create easy-to-use audience profiles, and explore competitors and trends without expensive tools.&amp;nbsp; &lt;STRONG&gt;Outcome: &lt;/STRONG&gt;you know who you're speaking to and why that matters, and how to plan for them.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 4 - Planning your marketing (without it taking over your life)&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Annual, monthly and weekly planning made realistic.&amp;nbsp; We'll look at simple goals, scheduling and how your marketing channels fit together to move customers along the journey.&amp;nbsp; We will also explore project management tools and content planners to help you stay organised.&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome: &lt;/STRONG&gt;a marketing rhythm that fits into real life and busy schedules.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 5 - Visual content creation: Canva + Graphic Design&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Learn to create posts, flyers, graphics, and simple marketing visuals using Canva and basic design principals (layout, hierarchy, colour, fonts).&amp;nbsp; We'll discuss when the paid version is worth it and when the free version is enough.&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp; &lt;/STRONG&gt;confidence producing professional-looking visual content efficiently.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 6 - Photography using your phone&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Learn to take quality images for your business using your existing equipment.&amp;nbsp; We cover lighting, composition, simple styling, and basic editing.&amp;nbsp; We will explore a range of useful apps to support your editing.&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp; &lt;/STRONG&gt;images you feel confident sharing on your website, social media, or marketing materials.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 7 - Video content &amp;amp; simple editing&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Planning, filming, and editing video content using your phone, from idea to post.&amp;nbsp; We focus on confidence and simplicity rather than perfection.&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp; &lt;/STRONG&gt;usable video content that supports your marketing goals.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 8 - Copywriting &amp;amp; messaging that connects&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Writing captions, emails, and website copy that sounds human and encourages action.&amp;nbsp; We'll explore hooks, clarity, and how to be persuasive in a value-led, helpful way, guiding the right people to take action without being pushy.&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp; &lt;/STRONG&gt;clear, confident messaging that resonates with your audience and builds trust.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 9 - Website essentials: UX/UI &amp;amp; CMS&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;How to make your website clear, easy to navigate, and visually aligned with your brand.&amp;nbsp; We'll cover content, management systems ( WordPress, Wix, Squarespace), structuring pages, calls-to-action, and adding visuals and copy.&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp; &lt;/STRONG&gt;a functional, user-friendly website that acts as the heart of your business.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 10 - Getting found online&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;How people discover businesses through searching, what search engines actually look for, and how to use tools like Google Business Profiles effectively.&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp;&amp;nbsp;&lt;/STRONG&gt;small, realistic changes that help the right people find you.&amp;nbsp; &lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 11 - Social media management (without burnout)&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Understanding different platforms, how they decide what gets seen, and how to plan, schedule, and manage content without it taking over your time.&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp; &lt;/STRONG&gt;a calmer, more intentional approach to social media.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 12 - Email marketing and building relationships over time&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Why email still matters, how to grow an audience, and how interest can turn into action gradually rather than all at once.&amp;nbsp; We'll cover email marketing, how to create helpful resources or giveaways that encourage the right people to engage with your business, simple automation, and how to nurture prospective customers.&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp; &lt;/STRONG&gt;understanding how people move from "just looking" to taking action.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 13 - Knowing what's working (and fixing what isn't)&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;How to check whether your marketing is actually doing its job, without obsessing over numbers.&amp;nbsp; We'll look at testing, tweaking and improving over time.&amp;nbsp; We'll cover simple tracking, testing, and improving your approach.&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp; &lt;/STRONG&gt;confidence reviewing and improving your marketing.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Week 14 - Advancing your marketing and working smarter&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;Exploring paid options (when and if they're right for you), automation, using AI sensibly, and gently covering accessiblity, legal and ethical considerations.&amp;nbsp; We'll also share recommended tools, software, people to follow and resources to support next steps.&amp;nbsp;&amp;nbsp; &lt;STRONG&gt;Outcome:&amp;nbsp; &lt;/STRONG&gt;clarity on how to move forward and grow when you're ready.&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</content>
+    <other>&lt;P&gt;&lt;STRONG&gt;&lt;U&gt;A note on flexibility&lt;/U&gt;&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;This course is responsive to the group.&amp;nbsp; While this structure gives a clear roadmap, some sessions may be adapted slightly to better suit the cohort's needs, industries or experience levels, without losing the core learning.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;&lt;U&gt;&lt;/U&gt;&lt;/STRONG&gt;&amp;nbsp;&lt;/P&gt;</other>
+    <accyear>2025/2026</accyear>
+    <targetgroup>19+ adult</targetgroup>
+    <attendance>part time</attendance>
+  </course>
+  <course>
+    <id>6339</id>
+    <title>FOUNDATION DEGREE IN SALON MANAGEMENT (HAIRDRESSING)</title>
+    <level>4 &amp; 5</level>
+    <imagethumb>/courseimages/thumbs/HED006Fthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/HED006Fbanner.jpg</imagebanner>
+    <target>Students who have completed a Level 3 Hairdressing course and are interested in managing or setting up their own business</target>
+    <duration>2 years from September </duration>
+    <requirements>&lt;UL&gt;  &lt;LI&gt;Level 3 Hairdressing qualification&lt;/LI&gt;  &lt;LI&gt;English and Mathematics at a Level 4 or above&lt;/LI&gt;&lt;/UL&gt;</requirements>
+    <content>The course has been designed to reflect the combination of theoretical and practical knowledge and experience required in the hairdressing sector.  Students will study modules developing both practical and theoretical skills, library research skills, study skills and personal development planning are built into the course.  Opportunities for developing skills of reflective practice are also in-built throughout the year.  As part of the course students will be expected to work out of hours, this is industry relevant as many organisations run events on evenings and weekends.
+Students will have the opportunity to access the salons for their practical modules.  The College has two salons and a reception area.  Furthermore, the salons are both fully working salons with regular customers, requesting a variety of treatments</content>
+    <assessment>An exciting variety of assessment methods have been designed to monitor the development of students in alignment with the assessment criteria and in collaboration with the salon needs.  Portfolios and journals will record and highlight the importance of professional development within the sector.  Practical delivery and observation will allow students to reflect on their practical skills.  An innovative approach to assessment is evident with industry-led tasks which are current to the industry and vital to produce a more industry ready learner; this coincides with a large number of employee needs.  A number of other methods such as essays, reports, presentations and reflections will be used to improve the academic skills of each student and prepare them for progression</assessment>
+    <progression>Students will have the opportunity to progress onto a Level 6 in Business at Teesside University, this will provide them with an opportunity to achieve a full degree in a 3-year period</progression>
+    <other>To apply or for more information, please see link below:
+
+https://www.tees.ac.uk/undergraduate_courses/business_management_&amp;_enterprise/fda_salon_management.cfm</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>19+ adult; higher education</targetgroup>
+    <curriculumarea>hairdressing; management &amp; leadership</curriculumarea>
+    <attendance>full time</attendance>
+    <teachingandlearning>&lt;P&gt;Modules will be taught throughout the year; at Level 4 all the modules are year-long.&amp;nbsp; Students will be taught over a 2 day period.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Level 4 - year-long&lt;/STRONG&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Advanced Colour for the Hair Practitioner&lt;/LI&gt;  &lt;LI&gt;Sales and Marketing&lt;/LI&gt;  &lt;LI&gt;Managing and Developing People&lt;/LI&gt;  &lt;LI&gt;The Work Environment and Self Analysis&lt;/LI&gt;  &lt;LI&gt;Starting a Business&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;STRONG&gt;Level 5 - Semesters&lt;/STRONG&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Wellbeing&lt;/LI&gt;  &lt;LI&gt;Cultural Awareness in Industry&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;STRONG&gt;Year-long&lt;/STRONG&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Advanced Creative Styling&lt;/LI&gt;  &lt;LI&gt;Setting Standards and the Commercial Environment&lt;/LI&gt;  &lt;LI&gt;Industry Related Project&lt;/LI&gt;&lt;/UL&gt;</teachingandlearning>
+  </course>
+  <course>
+    <id>6340</id>
+    <title>LEVEL 3 EXTENDED DIPLOMA PERFORMING ARTS PRACTICE (DANCE)</title>
+    <level>3</level>
+    <imagethumb>/courseimages/thumbs/SI028Pthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/SI028Pbanner.jpg</imagebanner>
+    <target>The BTEC Level 3 National Foundation Diploma and Extended Diploma in Performing Arts Practice is a practical, career-focused qualification designed for students who want to develop skills in peformance and pursue careers in the performing arts industry.
+It combines hand-on performance training, creative development, and industry preparation.</target>
+    <duration>2 Years</duration>
+    <requirements>4 GCSEs at grade 9-4/5, including English and/or Maths, or a Merit in a relevant Level 2 course.  A strong record of attendance and punctuality is also required.</requirements>
+    <content>Throughout the course, you will explore performance through practical workshops, rehearsals and live productions.  You will develop technical skills in your chosen discipline - such as acting, dance, musical theatre or physical theatre - while strengthening your confidence, creativity and stage presence.
+DEVELOPING SKILLS AND TECHNIQUES
+Build strong foundations in movement, voice, characterisation and performance technique.  Through regular classes and rehearsal, you will refine your physical and vocal control, learn repertoire and develop professional rehearsal discipline.
+PERFORMING ARTS IN CONTEXT
+Gain an understanding of influential practitioners, performance styles and historical movements.  You will explore how theatre and performance reflect society and culture, helping you make informed and creative artisitic choices.
+CREATING  PERFORMANCE MATERIAL
+Work collaboratively to devise original performance pieces.  You will repsond to creative briefs, explore themes and experiment with staging, choreograpy and interpretation, developing teamwork and problem-solving skills.
+PRODUCTION AND PERFORMANCE PROJECTS
+Plan, rehearse and deliver live performances to audiences.  You will experience the full creative process - from initial ideas through to the final production - mirroring professional industry practice.
+PROFESSIONAL PRACTICE
+Prepare for progression with audition techniques, portfolio development, CV writing and an understanding of employment opportunities within the creative industries.</content>
+    <assessment>Students are assessed on live performances.  Tutors evaluate technical skill, interpretation, creativity, rehearsal discipline and overall  professionalism.  Learners respond to industry-style briefs, developing and presenting original performance material.  Assessment considers planning, research, development process, collaboration and outcome.
+The assessment structure is designed to:
+Reflect professional industry practice.
+Encourage creativity and independence.
+Develop reflective and evaluate skills.
+Build confidence through practical demonstration.
+This balanced approach ensures students graduate with both practical performance ability and the academic skills required for higher education or employment.
+</assessment>
+    <progression>Successful completion of the course can lead to:
+
+University degrees in Performing Arts, Drama, Dance or Musical Theatre.
+Specialist drama schools and conservatoires.
+Apprenticeships within the creative sector.
+Employment in theatre, live events, community arts or entertainment industries.
+</progression>
+    <other>The course provides exciting opportunities to engage with local schools and the wider community, placing enrichment and student experience at the heart of learning. With annual trips across the UK and overseas, students can develop independence, confidence, and practical skills that will support their future careers in the performing arts. Additional specialist courses are also available to enhance students’ professional profiles, including Level 3 Gym Instructor, Sports Massage, and Personal Training qualifications, helping to build a strong and versatile CV.</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>16-18</targetgroup>
+    <curriculumarea>performing arts</curriculumarea>
+    <attendance>full time; part time</attendance>
+    <teachingandlearning>Teaching of the main programme will commence over 3 days per week.  A significant part of the course is delivered through workshops and practical classes.  Students receive expert tuition in:
+Acting, dance, musical theatre and physical theatre.
+Vocal and movement techniques.
+Repertoire, improvisation and choreography.
+These sessions allow learners to develop skills in a structured environment with immediate feedback and support from tutors, mirroring professional rehearsal and training practices.
+
+The course integrates professional practice and insight including:
+Weekly Guest workshops from industry practitioners.
+Master classes in specific disciplines.
+Guidance on auditions, CV's and portfolios.
+This ensures learners develop transferable skills, professional standards and a realistic understanding of the creative sector</teachingandlearning>
+  </course>
+  <course>
+    <id>6343</id>
+    <title>NCFE LEVEL 3 EXTENDED DIPLOMA IN SPORT &amp; PHYSICAL ACTIVITY (OUTDOORS)</title>
+    <level>3</level>
+    <imagethumb>/courseimages/thumbs/SI029Pthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/SI029Pbanner.jpg</imagebanner>
+    <target>&lt;P&gt;The target audience for the NCFE Level 3 Extended Diploma in Sport and Physical Activity (Outdoors) is learners who are 16 years or older and have a strong interest in sport, physical activity, and outdoor adventure.&amp;nbsp; This course is aimed at students who want to develop advanced practical skills and theoretical knowledge in outdoor sport and leisure, and who are considering careers or higher education in sport, outdoor leadership, coaching, or adventure activities.&amp;nbsp; &lt;/P&gt;&lt;P&gt;* It is particularly suitable for learners who:&lt;BR&gt;* Enjoy practical, hands-on learning rather than purely academic study&lt;BR&gt;* Have already completed a Level 2 qualification in sport, outdoor education or a related subject&lt;BR&gt;* Want to build skills in leadership. teamwork, and activity planning within outdoor and adventurous settings&lt;BR&gt;* Are motivated to pursue higher education, apprenticeships or employment in the sport, leisure, or outdoor activity sectors&lt;/P&gt;&lt;P&gt;In short, the course is designed for active, motivated learners who wish to combine sport, outdoor adventure, and leadership skills into a pathway for further study or career opportunities.&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</target>
+    <duration>2 Year</duration>
+    <requirements>Learners need 4 GCSEs at grade 4 (previously c) or above, including English and Maths, or an equivalent Level 2 qualification.</requirements>
+    <content>&lt;P&gt;The curriculum covers a broad range of topics to support learners' development in sport and outdoor activity practice.&amp;nbsp; Learners explore subjects such as:&lt;/P&gt;&lt;P&gt;* Exercise, health and lifestyle, which builds an understanding of fitness, wellbeing, and performance.&lt;/P&gt;&lt;P&gt;* Careers in sport and physical activity, helping learners plan their future pathways.&lt;/P&gt;&lt;P&gt;* Principles and practices in outdoor adventure, including leadership and risk management.&lt;/P&gt;&lt;P&gt;* Skills for land-based and water-based activities &lt;/P&gt;&lt;P&gt;* Psychology in sports performance and sports nutrition &lt;/P&gt;&lt;P&gt;* Leading activity sessions, organising events, and understanding impact and sustainability in outdoor environments.&lt;/P&gt;&lt;P&gt;* Practical team sports and individual sport skills.&lt;/P&gt;&lt;P&gt;This varied content equips learners with a strong foundation across both physical performance and activity leadership within outdoor setting&lt;/P&gt;</content>
+    <assessment>Assessment is mostly internal and ongoing.  It includes written work, practical work, practical assessments, observations, and presentations rather than traditional formal exams.  This approach allows learners to build a portfolio of evidence demonstrating their skills and understanding over time.   </assessment>
+    <progression>&lt;P&gt;Further Education&lt;/P&gt;&lt;P&gt;University degrees in Sport, Outdoor Leadership, Adventure Education, or Sports Science.&amp;nbsp; Because this qualification carries UCAS points, learners are able to use it when applying to university through the UCAS system, helping them gain places on relevant undergraduate programmes.&lt;/P&gt;&lt;P&gt;Level 4/5 vocational courses in sports coaching, outdoor activity, leadership, or leisure management&lt;/P&gt;&lt;P&gt;Apprenticeships&lt;/P&gt;&lt;P&gt;Outdoor Activity Instructor Apprenticeships&lt;BR&gt;Sports Coaching Apprenticeships&lt;BR&gt;Leisure Centre or Adventure Tourism Apprenticeships&lt;/P&gt;&lt;P&gt;Outdoor activity instructor&lt;/P&gt;&lt;P&gt;Sports coach or assistant coach&lt;BR&gt;Leisure centre or community sports worker&lt;BR&gt;Adventure education or expedition assistant&lt;/P&gt;&lt;P&gt;Long-Term Career Progression&lt;/P&gt;&lt;P&gt;Senior leadership roles in outdoor education centres&lt;BR&gt;PE teacher or sports development officer (with further study)&lt;BR&gt;Fitness and wellbeing specialist roles&lt;BR&gt;Adventure tourism or environmental education careers&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</progression>
+    <other>Opportunities to gain extra qualifications in the outdoor sector which allow students to pursue instructing employment opportunities.
+
+</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>16-18</targetgroup>
+    <curriculumarea>sport &amp; fitness</curriculumarea>
+    <attendance>full time</attendance>
+    <teachingandlearning>Teaching in this course combines classroom-based study with practical learning.  Learners are taught through a mixture of written assignments, group discussions, observations in real-life activities, practical leadership tasks, and presentations.  The practical element is significant, ensuring learners develop hands-on experience in outdoor pursuits as they apply theoretical knowledge in real situations.</teachingandlearning>
+  </course>
+  <course>
+    <id>6344</id>
+    <title>FOUNDATION DEGREE IN SPORT COACHING &amp; EXERCISE SCIENCE</title>
+    <level>L4/L5</level>
+    <imagethumb>/courseimages/thumbs/HED02FPthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/HED02FPbanner.jpg</imagebanner>
+    <target>Make the move into Sport and Exercise sector with the Foundation Degree in Sports Coaching and Exercise at Hartlepool College.  Recent graduates have benefited from the range and diversity of the course units to progress into employment with National Governing Bodies, secondary schools and local authority Sports Development teams.</target>
+    <duration>&lt;UL&gt;  &lt;LI&gt;Two year full or part time from September &lt;/LI&gt;  &lt;LI&gt;part time attendance on a Thursday 1300-2100&lt;/LI&gt;&lt;/UL&gt;</duration>
+    <requirements>&lt;UL&gt;  &lt;LI&gt;9-4 in English, Mathematics and Science GCSE or equivalent&lt;/LI&gt;  &lt;LI&gt;A previous Level 3 qualification&lt;/LI&gt;  &lt;LI&gt;Must be employed or volunteering in industry&lt;/LI&gt;  &lt;LI&gt;Professional qualifications and experience will be taken into   consideration&lt;/LI&gt;  &lt;LI&gt;Interviews will also be conducted for students who have relevant   vocational qualifications prior to learning&lt;/LI&gt;  &lt;LI&gt;DBS disclosure is a requirement for this programme&lt;/LI&gt;&lt;/UL&gt;</requirements>
+    <content>&lt;P&gt;Modules include:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Introduction to Sports Coaching and Exercise&lt;/LI&gt;  &lt;LI&gt;Human Body in Action&lt;/LI&gt;  &lt;LI&gt;Mind and Movement&lt;/LI&gt;  &lt;LI&gt;Fundamentals of Sport and Exercise&lt;/LI&gt;  &lt;LI&gt;Coaching in a Practical Environment&lt;/LI&gt;  &lt;LI&gt;Analysis of Performance&lt;/LI&gt;  &lt;LI&gt;Nutrition for the Exercise Practitioner&lt;/LI&gt;  &lt;LI&gt;Development of Sport and Exercise&lt;/LI&gt;  &lt;LI&gt;Coaching in an Alternative Environment&lt;/LI&gt;  &lt;LI&gt;Work Based Project&lt;/LI&gt;&lt;/UL&gt;</content>
+    <assessment>Includes reports, essays, presentations and exams.</assessment>
+    <progression>Further progression into employment or onto the third year of a part time degree BSc (Hons) in Applied Science or part-time or full-time onto a BSc (Hons) in Sports Coaching.</progression>
+    <other>"Completing the FdSc through Hartlepool College has given me the opportunity and ability to develop a career of my choice and allowed me to research areas which are relevant to me and my coaching. The Foundation Degree offered me the flexibility to be able to study part time whilst continuing to work, as a mature student this was essential for me."
+James Wiggan, County Cricket Coach Durham CCC
+
+For further information and to apply go to:-
+
+https://www.tees.ac.uk/undergraduate_courses/sport_&amp;_exercise/fdsc_sports_coaching_and_exercise.cfm</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>higher education</targetgroup>
+    <curriculumarea>sport &amp; fitness</curriculumarea>
+    <campaign>teesside university</campaign>
+    <attendance>part time</attendance>
+  </course>
+  <course>
+    <id>6345</id>
+    <title> FOUNDATION DEGREE SUPPORTING TEACHING AND LEARNING</title>
+    <level>4/5</level>
+    <imagethumb>/courseimages/thumbs/HED007Pthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/HED007Pbanner.jpg</imagebanner>
+    <target>This programme is suitable for students who are already working or volunteering in a classroom supportive role within an educational setting.  The course aims to develop professional practice and increase knowledge in particular when working with special educational needs. On completion, the progression into the BA (Hons) Education is available with many students taking further opportunities into a chosen teaching career.</target>
+    <duration>&lt;UL&gt;  &lt;LI&gt;2 years part time from September &lt;/LI&gt;  &lt;LI&gt;Tuesday and Wednesday 13:00-18:00&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</duration>
+    <requirements>&lt;P&gt;&lt;STRONG&gt;For entry at Year 1 - Level 4, applicants must have:&lt;/STRONG&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;  &lt;DIV align=left&gt;A level 3 Diploma qualification or equivalent in a subject   area relevant to supporting teaching and learning in an educational setting   (for example, Childcare, Education, Supporting Teaching and Learning, Health   and Social Care);&lt;/DIV&gt;&lt;/LI&gt;  &lt;LI&gt;  &lt;DIV align=left&gt;Access to 150 hours work (paid or voluntary) in an area   related to supporting teaching and learning with children and young people   aged 5-16 in an educational setting (not organised by the University or   College);&lt;/DIV&gt;&lt;/LI&gt;  &lt;LI&gt;  &lt;DIV align=left&gt;A satisfactory enhanced Disclosure and Barring Service (DBS)   check for regulated activity.&amp;nbsp; Students not currently in relevant paid   work will be required to obtain this via University and College processes at   their own cost.&lt;/DIV&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;STRONG&gt;For entry at Year 2 - Level 5, applicants must have:&lt;/STRONG&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;120 credits at Level 4 in a FdA Supporting Teaching and Learning or   equivalent (for example, in Childcare, Early Years, Education);&lt;/LI&gt;  &lt;LI&gt;Experience working in the supporting teaching and learning sector;&lt;/LI&gt;  &lt;LI&gt;Access to 150 hours work (paid or voluntary) in an area related to   supporting teaching and learning with children and young people aged 5-16 in   an educational setting (not organised by the University or College);&lt;/LI&gt;  &lt;LI&gt;A satisfactory enhanced Disclosure and Barring Service (DBS) check for   regulated activity.&amp;nbsp; Students not currently in relevant paid work will be   required to obtain this via University and College processes at their own   cost.&lt;/LI&gt;&lt;/UL&gt;</requirements>
+    <content>&lt;P&gt;&lt;STRONG&gt;Year 1 (Level +4):&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;The first year of the programme is designed in such a way to meet the needs of the students and provide appropriate supported opportunities for progression.&lt;/P&gt;&lt;P&gt;Modules delivered:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Working with Children and Young People with SEND&lt;/LI&gt;  &lt;LI&gt;Exploring and Planning Learning&lt;/LI&gt;  &lt;LI&gt;Behaviour that Challenges&lt;/LI&gt;  &lt;LI&gt;Personal and Professional Development Plan&lt;/LI&gt;  &lt;LI&gt;Personal and Professional Development Portfolio&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;In addition to your taught modules you need to complete a minimum of 150 hours work placement.&amp;nbsp; Your work placement is designed to allow you to embed your learning from the taught modules and relect on and enhance professional practice.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Year 2 (Level 5):&lt;/STRONG&gt;&lt;/P&gt;&lt;P&gt;The final year of the programme is designed to follow a similar structure to Year 1. The final year will provide an excellent grounding for further study to the top-up degree.&lt;/P&gt;&lt;P&gt;Modules delivered:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Inclusive practice&lt;/LI&gt;  &lt;LI&gt;Research in Education&lt;/LI&gt;  &lt;LI&gt;Safeguarding Children and Young People&lt;/LI&gt;  &lt;LI&gt;Professional Development Plan&lt;/LI&gt;  &lt;LI&gt;Professional Development Portfolio&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;In addition to your taught modules you need to complete a minimum of 150 hours work placement for each academic year.&amp;nbsp; Your work placement will give you the opportunity to use examples to support discussions and debates in class and your academic writing&amp;nbsp; for your assessed work.&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</content>
+    <assessment>&lt;P&gt;A variety of assessment methods will take place throughout the programme and have been chosen to allow students to become confident, critical and creative in their work to be able to adapt their academic writing style to a range of situations.&amp;nbsp; Assessments throughout the modules will include both formative and assessment methods.&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Assessment methods:&lt;/STRONG&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Portfolio -&amp;nbsp; this is designed to allow students to identify a range   of&amp;nbsp; personal and professional development needs and to build up evidence   from a range of sources to support this development and encourage them to   critically reflect on their progress and become a more confident   practitioner.&lt;/LI&gt;  &lt;LI&gt;Essays - these are designed to develop students' academic writing   skills.&amp;nbsp; In encouraging students to write at length on a given topic or   issues in supporting teaching and learning, using a range of academic sources   and texts.&lt;/LI&gt;  &lt;LI&gt;Report&amp;nbsp;and small-scale research project - the aim of this style of   assessment is to develop key skills in report writing to support progression   onto the top-up degree for the Individual Practice Project.&lt;/LI&gt;  &lt;LI&gt;Case study and teaching resource - these assessment methods are designed   to offer an alternative style of writing which embeds theory into professional   practice.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</assessment>
+    <progression>Successful students may progress to the Level 6 (top-up) qualification: BA (Hons) in Education and Training  at Hartlepool College of Further Education.</progression>
+    <other>&lt;P&gt;For further information and to apply go to:&lt;/P&gt;&lt;P&gt;&lt;TABLE style="WIDTH: 811pt; BORDER-COLLAPSE: collapse" cellSpacing=0 cellPadding=0 width=1081 border=0&gt;  &lt;COLGROUP&gt;  &lt;COL style="WIDTH: 811pt; mso-width-source: userset; mso-width-alt: 38428"   width=1081&gt;  &lt;TBODY&gt;  &lt;TR style="HEIGHT: 15.6pt" height=21&gt;    &lt;TD class=xl66     style="BORDER-TOP: #f0f0f0; HEIGHT: 15.6pt; BORDER-RIGHT: #f0f0f0; WIDTH: 811pt; BORDER-BOTTOM: #f0f0f0; BORDER-LEFT: #f0f0f0; BACKGROUND-COLOR: transparent"     height=21 width=1081&gt;&lt;SPAN style="FONT-SIZE: 12pt"&gt;&lt;FONT face=Calibri&gt;      &lt;P class=MsoNormal style="MARGIN: 0cm"&gt;&lt;A       href="https://www.tees.ac.uk/undergraduate_courses/education_&amp;amp;_youth/fda_supporting_teaching_and_learning.cfm"&gt;&lt;FONT       color=#467886       face=Arial&gt;https://www.tees.ac.uk/undergraduate_courses/education_&amp;amp;_youth/fda_supporting_teaching_and_learning.cfm&lt;/FONT&gt;&lt;/A&gt;&lt;?xml:namespace       prefix = "u5" /&gt;&lt;u5:p&gt;&lt;/u5:p&gt;&lt;?xml:namespace prefix = "o" ns =       "urn:schemas-microsoft-com:office:office" /&gt;&lt;o:p&gt;&lt;/o:p&gt;&lt;/P&gt;      &lt;P class=MsoNormal style="MARGIN: 0cm"&gt;&lt;u5:p&gt;&lt;FONT       face=Arial&gt;&amp;nbsp;&lt;/FONT&gt;&lt;/u5:p&gt;&lt;o:p&gt;&lt;/o:p&gt;&lt;/P&gt;&lt;/FONT&gt;&lt;/SPAN&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/P&gt;</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>higher education</targetgroup>
+    <curriculumarea>early years; education &amp; teaching</curriculumarea>
+    <campaign>teesside university</campaign>
+    <attendance>part time</attendance>
+    <teachingandlearning>This programme is designed to meet the needs of students who are engaged in practice (paid or unpaid) supporting teaching and learning in an educational setting.  To broaden access to the programme as widely as possible blended learning approaches will be used which are replicated across each of the modules.  Delivery methods include lecture and seminar activities and students will be further supported by group and individual tutorials and workshops with the use of a virtual learning environment (VLE).  Students will use the IT Lab to develop IT skills and for online research.
+
+Tutors delivering the modules will demonstrate models of good practice with regard to teaching/learning to accommodate students with a range of learning difficulties and/or disabilities.</teachingandlearning>
+  </course>
+  <course>
+    <id>6346</id>
+    <title>BA (HONS) EDUCATION &amp; TRAINING</title>
+    <level>5/6</level>
+    <imagethumb>/courseimages/thumbs/ HED011Pthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/ HED011Pbanner.jpg</imagebanner>
+    <target>Those people who work in education either delivering or supporting learning.</target>
+    <duration>&lt;UL&gt;  &lt;LI&gt;1 or 2 years part time depending upon entry qualifications&lt;/LI&gt;  &lt;LI&gt;Attendance is&amp;nbsp;one evening per week&lt;/LI&gt;  &lt;LI&gt;Wednesday&amp;nbsp;5 - 9 pm&lt;/LI&gt;&lt;/UL&gt;</duration>
+    <requirements>For entry to L5, possession of an appropriate qualification worth at least 120 HE credits at L4 (such as Certificate in Education). Applicants who do not have a foundation degree in a non-educational related subject may be able to join at L5.  Applicants would follow a two-year programme.&lt;br/&gt;&lt;br/&gt;For direct entry to L6, entrants will be expected to have attained a foundation degree or equivalent credits (120 at L4 and 120 at L5) in a relevant and appropriate educational area. These entrants will follow a one-year programme.&lt;br/&gt;&lt;br/&gt;APL and APEL will be considered via individual application.  Please contact the programme leader for guidance.Applicants must be in paid or unpaid employment in an educational practice for at least 2-5 hours per week.</requirements>
+    <content>Year 1 (Level 5):&lt;ul&gt;&lt;li&gt;Effective and Innovative Learning Environments&lt;/li&gt;&lt;li&gt;Educational Contexts and Educational Practice&lt;/li&gt;&lt;li&gt;Education Psychology&lt;/li&gt;&lt;li&gt;Inclusive Practice&lt;/li&gt;&lt;li&gt;Information Technology in Practice or Reflective Practice&lt;/li&gt;&lt;li&gt;Reflective Practice&lt;/li&gt;&lt;/ul&gt;Year 2 (Level 6):&lt;ul&gt;&lt;li&gt;Planning Research in Education&lt;/li&gt;&lt;li&gt;Promoting Positive Behaviour&lt;/li&gt;&lt;li&gt;Education Policy &amp; Education Practice&lt;/li&gt;&lt;li&gt;Curriculum Design and Assessment&lt;/li&gt;&lt;li&gt;Individual Practice Project&lt;/li&gt;&lt;/ul&gt;</content>
+    <assessment>A variety of informative and summative assessment methods are used including written assignments, presentations, reflective journals and a dissertation at Level 6.</assessment>
+    <progression>Graduate teaching programme, PGCE or Master's Degree in Education.</progression>
+    <other>There is an expectation that students will work in their own time to complete the necessary reading, reflection, evaluation and assessment work. It is advised that you spend significant hours of independent study outside timetabled sessions. Please think carefully before undertaking a course of this nature as it is demanding and you will need to consider your work, family and social commitments. 
+
+For further information and to apply go to:-
+
+https://www.tees.ac.uk/undergraduate_courses/education_&amp;_youth/BA_(Hons)_Education_and_Training.cfm
+</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>higher education</targetgroup>
+    <curriculumarea>education &amp; teaching</curriculumarea>
+    <campaign>teesside university</campaign>
+    <attendance>part time</attendance>
+  </course>
+  <course>
+    <id>6347</id>
+    <title>FOUNDATION DEGREE (FDA) IN PUBLIC SERVICES</title>
+    <level>4/5</level>
+    <imagethumb>/courseimages/thumbs/HED003Fthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/HED003Fbanner.jpg</imagebanner>
+    <target>Consultations with the emergency services, armed forces and employers have endorsed and the FdA reflects the changing environment of the emergency services and armed forces. This programme has been created in consultation with a variety of employers in the Public Services sector. These employers have made suggestions to the content in relation to sector demands and areas for development for employees such as the Director of Training at the International Fire Training Centre as well as Her Majesties Armed Forces.
+
+The FdA programme has taken into consideration the potential future developments in the Policing Degree structure which is the recognised progression route upon completion of the programme.
+
+The aim of the programme is to equip individuals with knowledge, understanding and skills for success in employment in the public services industry. The programme also enables progression to an undergraduate degree or further professional qualification in public services or related area by providing opportunities for specialist study relevant to individual vocations and contexts. The FdA will help develop the individual's ability in the public services industry through effective use and combination of the knowledge and skills gained in different parts of the programme. The FdA also provides flexibility, knowledge, skills and motivation as a basis for future studies and career development in public services.</target>
+    <duration>Two years full-time from September </duration>
+    <requirements>A Levels (60 points); BTEC Extended/Subsidiary Diploma in a relevant subject; Level 3 Apprenticeship in a relevant subject area or where applicable a NVQ Level 3 qualification in a relevant subject.
+
+Other comparable qualifications including professional qualifications related to the public services and/or relevant work experience.
+
+The academic requirement may be offset by three years recent and substantial relevant industrial experience. Applicants who do not hold relevant Level 3 qualifications or equivalents will have the opportunity for their application to be discussed with the admissions tutor and the employer to ensure that students are able to meet the academic challenges of the programme.</requirements>
+    <content>The programme is structured the same for each academic year with Year 1 and Year 2 containing three core modules and three optional modules each year. These modules include: Practical Outdoor Skills, Emergency Planning, Human and Criminal Behaviour, Crimes of Violence and Practical Outdoor Management.
+
+The FdA in Public Services will provide a variety of innovative and inspiring teaching and learning methods to ensure learners fulfil their potential. With a foundation drawn from the regular work based experiences, each module will be grounded by methods of both lecture and seminar to provide the theoretical knowledge. Methods such as simulation, discussion, workshop and practical strategies will be carefully chosen to ensure the key learning outcomes of each module are achieved with success.</content>
+    <assessment>A range of assessment methods are used within the programme. The aim is to achieve critical and evaluative learning through which knowledge and understanding is developed through theory and practice. Both the task and the assessment criteria will be clearly explained to students within the module outline and within the assessment brief.</assessment>
+    <progression>The progression routes upon successful completion of the FdA programme include direct entry onto the Policing Degree or progression into employment.</progression>
+    <other>The course will be delivered on a full time basis and part-time basis. When delivered on a part-time basis all students will be required to be either employed or volunteering at some point during the rest of the week. They will also be required to complete all assessments autonomously within their own weekly schedules.
+
+For further information and to apply go to:-
+
+https://www.tees.ac.uk/prospectus/ug/ug_course.cfm?courseid=370&amp;fos=2&amp;fossub=7
+</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>higher education</targetgroup>
+    <curriculumarea>public services</curriculumarea>
+    <campaign>teesside university</campaign>
+    <attendance>full time</attendance>
+  </course>
+  <course>
+    <id>6348</id>
+    <title>FOUNDATION DEGREE IN CULINARY ARTS &amp; MANAGEMENT</title>
+    <level>4-5</level>
+    <imagethumb>/courseimages/thumbs/HED004Fthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/HED004Fbanner.jpg</imagebanner>
+    <target>If you want a qualification that will progress your development and knowledge of the food industry, our Culinary
+Arts course is the perfect choice for you.
+Whether you want to be executive head chef at a 5-star hotel, manage a high-profile restaurant kitchen or create
+new products as a development chef, our Flagship facilities and course tutorship will give you the skills, knowledge
+and experience you need.
+From our incredible professional training kitchens and our busy restaurant within the college, there is no place better for you to perfect your culinary skills.</target>
+    <duration>2 years from September </duration>
+    <requirements>The main qualifications and skills required are: GCSE grade C or above in English, Mathematics and Science or 
+equivalent  Level 3 qualifications (including A Levels, Diploma, NVQ or equivalent)</requirements>
+    <content>The Culinary Arts and Management course provides professional training that equips you with the knowledge and
+skills to work in the hospitality sector.  The course combines theory with fundamental practical knowledge in a variety of hospitality disciplines.
+Opportunities to compete in a wide range of prestigious culinary competitions whilst developing the advanced skills
+required to progress within the industry with the relevant management skills and knowledge.</content>
+    <assessment>Assessment will be broken down into the relevant core modules with coursework and practical work.
+Our teaching and learning are underpinned by our Teaching, Learning and Assessment strategy.</assessment>
+    <progression>Apply online at Teesside University (full-time) through UCAS</progression>
+    <other>This course requires a uniform and kit.  (Prices are subject to change each year - exact costs and information on
+how to order required items will be provided to you prior to enrolment).
+
+To apply or for more information please follow link below: 
+
+https://www.tees.ac.uk/undergraduate_courses/aviation_&amp;_tourism/fda_culinary_arts_and_management.cfm
+
+</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>19+ adult; higher education</targetgroup>
+    <curriculumarea>hospitality &amp; catering</curriculumarea>
+    <attendance>full time</attendance>
+    <teachingandlearning>Will take place in our state of the art kitchens and restaurant and provide you with the most amazing platform to 
+learn as you would in the real workplace.
+You will learn all the essential skills and develop the required knowledge to succeed in this industry whilst being taught by
+industry expert lecturers.</teachingandlearning>
+  </course>
+  <course>
+    <id>6349</id>
+    <title>FOUNDATION DEGREE IN AVIATION, TRAVEL &amp; TOURISM</title>
+    <level>4 and 5</level>
+    <imagethumb>/courseimages/thumbs/HED002FPthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/HED002FPbanner.jpg</imagebanner>
+    <target>Students who have completed a full Level 3 qualification and have at least 40 – 48 UCAS points.
+
+Adults who have previous life and work experience and would like a change in career and already have Level 3 qualification. 
+
+Staff who already work in the industry and would like to develop into a management role in their career or improve their level of understanding and achieve a foundation degree.
+
+
+This course is an award of Teesside University delivered in partnership with Hartlepool College. Designed in partnership with employers, it gives you a solid theoretical and practical understanding of aviation travel and tourism management, enabling you to progress to higher-level studies or directly into industry. You have the chance to apply what you learn to your own workplace experience.
+
+
+</target>
+    <duration>&lt;P&gt;2 years full time from September&lt;/P&gt;</duration>
+    <requirements>&lt;P&gt;A typical offer is 40-48 tariff points and GCSE grade 4 in Mathematics and English.&amp;nbsp; The entry criteria are based on your ability to succeed and can be demonstrated in a variety of ways including:&amp;nbsp; &lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;a range of Level 3 qualifications (NCFE Diploma, NVQ 3, BTEC Award, A   Level)&lt;/LI&gt;  &lt;LI&gt;appropriate training through work&lt;/LI&gt;  &lt;LI&gt;Mathematics and English at GCSE grade 4 or above (or equivalent)&lt;/LI&gt;&lt;/UL&gt;</requirements>
+    <content>&lt;P&gt;&lt;STRONG&gt;Managing Service Standards in the Aviation, Travel &amp;amp; Tourism Sector &lt;/STRONG&gt;- this module starts to develop your knowledge with the importance of good service in this dynamic industry how to manage a team and coach them to provide this service&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Sales &amp;amp; Marketing &lt;/STRONG&gt;considers the theories and the imperative nature of marketing correctly in this industry, this module requires you to understand and present from a management perspective&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Managing &amp;amp; Developing People &lt;/STRONG&gt;considers the importance of managing your staff with equality and diversity and the importance of this, it examines employment laws and starts to develop your academic writing with an essay&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;The Work Environment and Self-analysis&lt;/STRONG&gt; requires you to establish a relationship with an organisation and reflect on your own skills and how they meet their objectives&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Aviation Services &lt;/STRONG&gt;introduces you to the world of aviation and career possibilities, with key milestones, size and scope of the industry, operational requirements of passenger service operations and effective communication&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;UK Tourism - Diversity and Importance&amp;nbsp;&lt;/STRONG&gt;this module examines the diverse nature of tourism in this country&lt;/P&gt;&lt;P&gt;The&lt;STRONG&gt; Level 5 modules&lt;/STRONG&gt; start to enhance skills and knowledge from Level 4 but continues to allow choice of industry&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Current Global Issues in Aviation Travel &amp;amp; Tourism &lt;/STRONG&gt;really allows an in-depth study of a sector of your choice in the industry (Aviation, Travel or Tourism)&lt;/P&gt;&lt;P&gt;The &lt;STRONG&gt;Events in The Industry&lt;/STRONG&gt; module requires you to work together successfully to plan and implement a live event and then reflect on it.&amp;nbsp; This develops your personal aims from work environment Level 4, and self-evaluation&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Managing Airport and Airline Operations&lt;/STRONG&gt; follows on from Aviation Services at Level 4 and continues to study this industry specifically.&amp;nbsp; It gives an in-depth insight into the world of aviation and the role of senior crew&lt;/P&gt;&lt;P&gt;&lt;STRONG&gt;Aviation and Travel Technology&lt;/STRONG&gt; analyses the development and importance of E-Business within the aviation and travel industries&lt;/P&gt;&lt;P&gt;Finally, the &lt;STRONG&gt;Industry Related Project &lt;/STRONG&gt;module develops the skills required to be successful in your top-up degree.&amp;nbsp; This links directly from the Level 4 module &lt;STRONG&gt;The Work Environment and Self-Analysis&lt;/STRONG&gt; and the relationship formed with the industry.&amp;nbsp; Work experience is required/encouraged to support your research knowledge&lt;/P&gt;</content>
+    <assessment>&lt;P&gt;&lt;SPAN style='FONT-SIZE: 12pt; FONT-FAMILY: "Calibri",sans-serif; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: Arial; mso-ansi-language: EN-GB; mso-fareast-language: EN-GB; mso-bidi-language: AR-SA'&gt;The knowledge and skills developed through the course are assessed in a variety of ways, using both in-course and end assessments. Methods include reports, essays, projects, case studies, role play scenarios, individual or group presentation, group activity and a personal development portfolio&lt;/SPAN&gt;&lt;/P&gt;</assessment>
+    <progression>Top up degree level 6.</progression>
+    <other>
+
+The aviation, travel and tourism industry are a vast, dynamic industry offering a wide range of career opportunities. Typical areas of the industry which you could progress into include tour operations (UK and overseas), conference and events management, travel agency operations, aviation sector (airlines and airports), public sector tourism in the UK (tourist boards, regional development agencies and tourist information centres), attractions management (UK and overseas), transport provision, hospitality sector management and tourist guiding services. 
+You may also further your studies and progress to the BA (Hons) International Tourism Management (Top-up), Airline &amp; Airport Management (top-Up).
+Our graduates have gone on to have successful careers with Emirates, Jet 2, Swissport, TUI, Newcastle International Airport, British Airways, Teesside International Airport and many more. 
+
+For further information and to apply go to:
+
+https://www.tees.ac.uk/undergraduate_courses/aviation_&amp;_tourism/fda_aviation_travel_and_tourism.cfm
+
+
+</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>higher education; 16-18</targetgroup>
+    <curriculumarea>aviation travel &amp; tourism</curriculumarea>
+    <attendance>full time</attendance>
+    <teachingandlearning>You gain a comprehensive knowledge and understanding of the aviation travel and tourism industry as well as a range of practical, professional, and key transferable skills required for graduate employability and lifelong learning.
+
+
+</teachingandlearning>
+  </course>
+  <course>
+    <id>6350</id>
+    <title>BTEC EXTENDED DIPLOMA IN SPORTS, FITNESS &amp; PERSONAL TRAINING</title>
+    <level>&lt;P&gt;Level 3&lt;/P&gt;</level>
+    <imagethumb>/courseimages/thumbs/SI021Fthumb.jpg</imagethumb>
+    <imagebanner>/courseimages/banners/SI021Fbanner.jpg</imagebanner>
+    <target>16-18</target>
+    <duration>&lt;P&gt;Two full academic years&lt;/P&gt;</duration>
+    <requirements>4 GCSEs grade 4 to 9, a suitable school report or reference.</requirements>
+    <content>&lt;P&gt;There are 12 units on the course.&amp;nbsp; 6 units will be completed each year.&amp;nbsp; They aim to provide an overview of the sport industry with specific units to help understanding of the sports sector.&amp;nbsp; It provides a range of career options including:&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Personal Training&lt;/LI&gt;  &lt;LI&gt;Teaching&lt;/LI&gt;  &lt;LI&gt;Coaching&lt;/LI&gt;  &lt;LI&gt;Nutrition&lt;/LI&gt;  &lt;LI&gt;Lecturing&lt;/LI&gt;  &lt;LI&gt;Sport Psychology and many more&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;STRONG&gt;&lt;U&gt;YEAR 1&lt;/U&gt;&lt;/STRONG&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Careers in Sport&lt;/LI&gt;  &lt;LI&gt;Health &amp;amp; Wellbeing&lt;/LI&gt;  &lt;LI&gt;Fitness Skills Development&lt;/LI&gt;  &lt;LI&gt;Self-Employment in Sport&lt;/LI&gt;  &lt;LI&gt;Business &amp;amp; Technology in Personal Training&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;STRONG&gt;&lt;U&gt;YEAR 2&lt;/U&gt;&lt;/STRONG&gt;&lt;/P&gt;&lt;UL&gt;  &lt;LI&gt;Personal Training Skills&lt;/LI&gt;  &lt;LI&gt;Research Project&lt;/LI&gt;  &lt;LI&gt;Sports Nutrition]&lt;/LI&gt;  &lt;LI&gt;Sports Massage&lt;/LI&gt;  &lt;LI&gt;Sporting Injuries&lt;/LI&gt;  &lt;LI&gt;Fitness Training&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;U&gt;&lt;/U&gt;&amp;nbsp;&lt;/P&gt;&lt;P&gt;&amp;nbsp;&lt;/P&gt;</content>
+    <assessment>All 12 units are internally assessed through coursework.  The exam board will sample units throughout the year.  The grading criteria is Pass/Merit/Distinction</assessment>
+    <progression>Most students progress into higher education &amp; university of their choice or can progress directly into training or job in a range of opportunities in the fitness industry.</progression>
+    <other>The programme also has a wide range of enrichment activities included,  such as volunteering in the sports industry, visitor attraction residentials at home or abroad.  There are opportunities for work placements in local primary schools and sports clubs.  Included will be L2 Gym Instructor in Year 1 and L3 Personal Training in Year 2.</other>
+    <accyear>2026/2027</accyear>
+    <targetgroup>16-18</targetgroup>
+    <curriculumarea>sport &amp; fitness</curriculumarea>
+    <attendance>full time</attendance>
+    <teachingandlearning>The 12 units are made up of course work assignments which will form a student BTEC portfolio of evidence.  Classes will be a mixture of formal theory and practical sessions in our tailor-made Gym.  You will also have a relevant research project in sport.</teachingandlearning>
   </course>
 </courselist>

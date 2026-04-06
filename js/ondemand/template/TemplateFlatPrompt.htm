@@ -15,24 +15,27 @@
 		</tbody>
 	</table>
 	<br>
-	
+
 	<div id="QASCapture_PromptDiv">
 		<br><br>
 		<span class="translation">LANGUAGES.ADDRESS_CAPTURE.EnterTheAddressElementsRequestedBelow</span>
 		<br><br><br>
-		 
-		<table id="QASCapture_QASTable"  style="margin:0px;width:100%">
+
+		<table id="QASCapture_QASTable" style="margin:0px;width:100%">
 			<tr>
 				<td colspan="3">
 					<P>
 						<br>
 						<br>
-						<a id="QASCapture_HyperlinkAlternate" href="#" onclick="addresscapture_InputController.alternatelLinkPressed()"><span class="translation">LANGUAGES.ADDRESS_CAPTURE.IfYouDoNotKnowThePostalCode</span></a>
+						<div class="alert alert-secondary" role="alert">
+							<a id="QASCapture_HyperlinkAlternate" href="#" onclick="addresscapture_InputController.alternatelLinkPressed()"><span class="translation">LANGUAGES.ADDRESS_CAPTURE.IfYouDoNotKnowThePostalCode</span></a>
+						</div>
 					</P>
 				</td>
 			</tr>
 		</table>
 	</div>
 	<br>
-	<input name='ButtonNext' type='submit' onclick='addresscapture_InputController.nextButtonPressed()' class='translation' value='LANGUAGES.ADDRESS_CAPTURE.ButtonNext' />
+	<button id="ButtonBack" onclick="history.back()" class="btn btn-default">&lt; Back</button>
+	<input name='ButtonNext' type='submit' onclick='addresscapture_InputController.nextButtonPressed()' class='btn btn-default translation' value='LANGUAGES.ADDRESS_CAPTURE.ButtonNext' />
 </form>

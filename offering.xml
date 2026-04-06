@@ -1,21 +1,57 @@
 <?xml version="1.0"?>
 <offeringlist>
   <offering>
-    <id>6135</id>
-    <offeringid>139032</offeringid>
-    <title>NCFE L2 CERTIFICATE FOR AIRLINE CABIN CREW (LF)</title>
-    <startdate>2025-11-06T00:00:00+00:00</startdate>
-    <enddate>2026-07-02T00:00:00+01:00</enddate>
+    <id>6146</id>
+    <offeringid>138871</offeringid>
+    <title>IOSH MANAGING SAFELY  </title>
+    <startdate>2025-08-01T00:00:00+01:00</startdate>
+    <enddate>2026-07-31T00:00:00+01:00</enddate>
     <fees>0.00</fees>
     <attendance>Part Time</attendance>
     <accyear>2025/2026</accyear>
-    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
-    <Webtitle>Apply</Webtitle>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/enquire</Webaddress>
+    <Webtitle>Enquire</Webtitle>
+  </offering>
+  <offering>
+    <id>6147</id>
+    <offeringid>139008</offeringid>
+    <title>IOSH WORKING SAFELY </title>
+    <startdate>2025-08-01T00:00:00+01:00</startdate>
+    <enddate>2026-07-31T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2025/2026</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/enquire</Webaddress>
+    <Webtitle>Enquire</Webtitle>
   </offering>
   <offering>
     <id>6150</id>
     <offeringid>142513</offeringid>
     <title>ILM L5 DIPLOMA IN LEADERSHIP &amp;  MANAGEMENT</title>
+    <startdate>2025-08-01T00:00:00+01:00</startdate>
+    <enddate>2026-07-31T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2025/2026</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/enquire</Webaddress>
+    <Webtitle>Enquire</Webtitle>
+  </offering>
+  <offering>
+    <id>6151</id>
+    <offeringid>142257</offeringid>
+    <title>C&amp;G 2382-22 18TH EDITION OF THE IEE WIRING REGULATIONS (4 CONS DAY)</title>
+    <startdate>2025-08-01T00:00:00+01:00</startdate>
+    <enddate>2026-07-31T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2025/2026</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/enquire</Webaddress>
+    <Webtitle>Enquire</Webtitle>
+  </offering>
+  <offering>
+    <id>6198</id>
+    <offeringid>142250</offeringid>
+    <title>C&amp;G L3 AWARD IN INITIAL &amp; PERIODIC INSPECTION &amp; TESTING OF ELEC INSTALLATIONS</title>
     <startdate>2025-08-01T00:00:00+01:00</startdate>
     <enddate>2026-07-31T00:00:00+01:00</enddate>
     <fees>0.00</fees>
@@ -265,6 +301,18 @@
     <Webtitle>Apply</Webtitle>
   </offering>
   <offering>
+    <id>6217</id>
+    <offeringid>143090</offeringid>
+    <title>C&amp;G 2850 L3 DIPLOMA IN ENGINEERING (FABRICATION &amp; WELDING )</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2027-07-30T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
     <id>6218</id>
     <offeringid>142941</offeringid>
     <title>CACHE L2 CERTIFICATE IN SUPPORTING TEACHING &amp; LEARNING IN SCHOOLS  PT EVE SEPTEMBER START</title>
@@ -278,10 +326,10 @@
   </offering>
   <offering>
     <id>6219</id>
-    <offeringid>142945</offeringid>
-    <title>CACHE L3 CERTIFICATE IN SUPPORTING TEACHING &amp; LEARNING IN SCHOOLS  P/T EVE FEB START</title>
-    <startdate>2027-02-18T00:00:00+00:00</startdate>
-    <enddate>2028-03-02T00:00:00+00:00</enddate>
+    <offeringid>142946</offeringid>
+    <title>CACHE L3 DIPLOMA IN SUPPORT FOR TEACHING &amp; LEARNING IN SCHOOLS  PT EVE SEPTEMBER START</title>
+    <startdate>2026-09-16T00:00:00+01:00</startdate>
+    <enddate>2027-07-30T00:00:00+01:00</enddate>
     <fees>0.00</fees>
     <attendance>Part Time</attendance>
     <accyear>2026/2027</accyear>
@@ -290,10 +338,10 @@
   </offering>
   <offering>
     <id>6219</id>
-    <offeringid>142946</offeringid>
-    <title>CACHE L3 DIPLOMA IN SUPPORT FOR TEACHING &amp; LEARNING IN SCHOOLS  PT EVE SEPTEMBER START</title>
-    <startdate>2026-09-16T00:00:00+01:00</startdate>
-    <enddate>2027-07-30T00:00:00+01:00</enddate>
+    <offeringid>143022</offeringid>
+    <title>C&amp;G L3 DIPLOMA FOR THE EARLY YEARS PRACTITIONER (EARLY YEARS EDUCATOR) (LO) PT DAY</title>
+    <startdate>2026-09-29T00:00:00+01:00</startdate>
+    <enddate>2028-06-20T00:00:00+01:00</enddate>
     <fees>0.00</fees>
     <attendance>Part Time</attendance>
     <accyear>2026/2027</accyear>
@@ -424,18 +472,6 @@
     <id>6229</id>
     <offeringid>142827</offeringid>
     <title>PEARSON BTEC L3 NATIONAL FOUNDATION DIPLOMA IN ESPORTS</title>
-    <startdate>2026-09-14T00:00:00+01:00</startdate>
-    <enddate>2027-07-30T00:00:00+01:00</enddate>
-    <fees>0.00</fees>
-    <attendance>Full Time</attendance>
-    <accyear>2026/2027</accyear>
-    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
-    <Webtitle>Apply</Webtitle>
-  </offering>
-  <offering>
-    <id>6229</id>
-    <offeringid>143681</offeringid>
-    <title>PEARSON BTEC L3 NATIONAL EXTENDED DIPLOMA IN ESPORTS </title>
     <startdate>2026-09-14T00:00:00+01:00</startdate>
     <enddate>2027-07-30T00:00:00+01:00</enddate>
     <fees>0.00</fees>
@@ -817,18 +853,6 @@
     <Webtitle>Apply</Webtitle>
   </offering>
   <offering>
-    <id>6258</id>
-    <offeringid>143685</offeringid>
-    <title>NCFE L3 EXTENDED DIPLOMA IN TRAVEL AND TOURISM</title>
-    <startdate>2026-09-14T00:00:00+01:00</startdate>
-    <enddate>2027-07-30T00:00:00+01:00</enddate>
-    <fees>0.00</fees>
-    <attendance>Full Time</attendance>
-    <accyear>2026/2027</accyear>
-    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
-    <Webtitle>Apply</Webtitle>
-  </offering>
-  <offering>
     <id>6259</id>
     <offeringid>142913</offeringid>
     <title>C&amp;G L1 DIPLOMA IN INTRODUCTION TO PROFESSIONAL COOKERY (LF)</title>
@@ -884,18 +908,6 @@
     <enddate>2027-07-30T00:00:00+01:00</enddate>
     <fees>0.00</fees>
     <attendance>Part Time</attendance>
-    <accyear>2026/2027</accyear>
-    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
-    <Webtitle>Apply</Webtitle>
-  </offering>
-  <offering>
-    <id>6264</id>
-    <offeringid>143686</offeringid>
-    <title>PEARSON BTEC L3 NATIONAL EXTENDED DIPLOMA IN SPORTS COACHING AND DEVELOPMENT</title>
-    <startdate>2026-09-14T00:00:00+01:00</startdate>
-    <enddate>2027-07-30T00:00:00+01:00</enddate>
-    <fees>0.00</fees>
-    <attendance>Full Time</attendance>
     <accyear>2026/2027</accyear>
     <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
     <Webtitle>Apply</Webtitle>
@@ -1057,6 +1069,30 @@
     <Webtitle>Apply</Webtitle>
   </offering>
   <offering>
+    <id>6276</id>
+    <offeringid>143023</offeringid>
+    <title>C&amp;G L3 DIPLOMA FOR THE EARLY YEARS PRACTITIONER (EARLY YEARS EDUCATOR) PT EVE</title>
+    <startdate>2026-06-20T00:00:00+01:00</startdate>
+    <enddate>2028-06-16T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6276</id>
+    <offeringid>143669</offeringid>
+    <title>CACHE L3 DIPLOMA FOR EARLY YEARS WORKFORCE (EYE) (L3E/FCJ) PT DAY SEPTEMBER START</title>
+    <startdate>2026-10-08T00:00:00+01:00</startdate>
+    <enddate>2028-08-02T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
     <id>6277</id>
     <offeringid>143194</offeringid>
     <title>PEARSON L3 CERTIFICATE IN ASSESSING VOCATIONAL ACHIEVEMENT </title>
@@ -1165,6 +1201,18 @@
     <Webtitle>Apply</Webtitle>
   </offering>
   <offering>
+    <id>6285</id>
+    <offeringid>143808</offeringid>
+    <title>C&amp;G L3 AWARD IN EDUCATION &amp; TRAINING </title>
+    <startdate>2026-09-16T00:00:00+01:00</startdate>
+    <enddate>2026-12-09T00:00:00+00:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
     <id>6286</id>
     <offeringid>143443</offeringid>
     <title>NOCN E3 DIPLOMA IN SKILLS FOR EMP TRAIN &amp; PERS DEV - SKILLS FOR LIFE(INSPIRE,CHOICES &amp; SEND )</title>
@@ -1237,6 +1285,30 @@
     <Webtitle>Apply</Webtitle>
   </offering>
   <offering>
+    <id>6296</id>
+    <offeringid>143087</offeringid>
+    <title>C&amp;G L3 7290-13 DIPLOMA IN LIGHT VEHICLE MAINT &amp; REPAIR PRINCIPLES</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2027-07-30T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6297</id>
+    <offeringid>143786</offeringid>
+    <title>B/ENG HONOURS IN BUILDING SERVICES ENGINEERING</title>
+    <startdate>2026-09-22T00:00:00+01:00</startdate>
+    <enddate>2029-05-18T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
     <id>6298</id>
     <offeringid>143364</offeringid>
     <title>HNC IN AERONAUTICAL ENGINEERING</title>
@@ -1251,7 +1323,7 @@
   <offering>
     <id>6299</id>
     <offeringid>143264</offeringid>
-    <title>HNC IN CONSTRUCTION (BUILDING STUDIES)</title>
+    <title>HNC IN BUILDING STUDIES</title>
     <startdate>2026-09-16T00:00:00+01:00</startdate>
     <enddate>2028-04-26T00:00:00+01:00</enddate>
     <fees>0.00</fees>
@@ -1285,9 +1357,45 @@
     <Webtitle>Enquire</Webtitle>
   </offering>
   <offering>
+    <id>6309</id>
+    <offeringid>142857</offeringid>
+    <title>C&amp;G L2 2675-02 DIPLOMA IN AIRCRAFT MAINTENANCE (LF)</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2027-07-30T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6310</id>
+    <offeringid>142856</offeringid>
+    <title>C&amp;G L1 2850-10 CERTIFICATE IN ENGINEERING (LF)</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2027-07-30T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
     <id>6312</id>
     <offeringid>142211</offeringid>
     <title>ITC LEVEL 3 AWARD IN FIRST AID AT WORK </title>
+    <startdate>2025-08-01T00:00:00+01:00</startdate>
+    <enddate>2026-07-31T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2025/2026</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/enquire</Webaddress>
+    <Webtitle>Enquire</Webtitle>
+  </offering>
+  <offering>
+    <id>6313</id>
+    <offeringid>142213</offeringid>
+    <title>ITC LEVEL 3 AWARD IN EMERGENCY FIRST AID AT WORK </title>
     <startdate>2025-08-01T00:00:00+01:00</startdate>
     <enddate>2026-07-31T00:00:00+01:00</enddate>
     <fees>0.00</fees>
@@ -1463,5 +1571,185 @@
     <accyear>2026/2027</accyear>
     <Webaddress>http://www.hartlepoolfe.ac.uk/enquire</Webaddress>
     <Webtitle>Enquire</Webtitle>
+  </offering>
+  <offering>
+    <id>6332</id>
+    <offeringid>139301</offeringid>
+    <title>CG L2 NVQ DIPLOMA IN RAIL ENGINEERING TRACK MAINTENANCE (AEB)(LF)</title>
+    <startdate>2025-08-01T00:00:00+01:00</startdate>
+    <enddate>2026-07-31T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2025/2026</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/enquire</Webaddress>
+    <Webtitle>Enquire</Webtitle>
+  </offering>
+  <offering>
+    <id>6332</id>
+    <offeringid>142039</offeringid>
+    <title>C&amp;G L2 NVQ DIPLOMA IN RAIL ENGINEERING TRACK MAINTENANCE (AEB)</title>
+    <startdate>2025-08-01T00:00:00+01:00</startdate>
+    <enddate>2026-07-31T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2025/2026</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/enquire</Webaddress>
+    <Webtitle>Enquire</Webtitle>
+  </offering>
+  <offering>
+    <id>6334</id>
+    <offeringid>143483</offeringid>
+    <title>CACHE L2 DIPLOMA FOR THE EARLY YEARS PRACTITIONER PT EVE (LF) SEPTEMBER START</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2027-07-29T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6337</id>
+    <offeringid>142935</offeringid>
+    <title>TEESSIDE UNIVERSITY - FOUNDATION DEGREE IN COUNSELLING</title>
+    <startdate>2026-09-15T00:00:00+01:00</startdate>
+    <enddate>2028-05-05T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/enquire</Webaddress>
+    <Webtitle>Enquire</Webtitle>
+  </offering>
+  <offering>
+    <id>6338</id>
+    <offeringid>141849</offeringid>
+    <title>MARKETING ESSENTIALS FOR SMALL BUSINESSES: BUILD YOUR OWN BRAND WITH CONFIDENCE</title>
+    <startdate>2026-03-02T00:00:00+00:00</startdate>
+    <enddate>2026-06-19T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2025/2026</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6339</id>
+    <offeringid>143779</offeringid>
+    <title>FOUNDATION DEGREE IN SALON MANAGEMENT</title>
+    <startdate>2025-09-15T00:00:00+01:00</startdate>
+    <enddate>2027-05-19T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6340</id>
+    <offeringid>143434</offeringid>
+    <title>PEARSON BTEC LEVEL 3 EXTENDED DIPLOMA IN PERFORMING ARTS PRACTICE</title>
+    <startdate>2026-09-21T00:00:00+01:00</startdate>
+    <enddate>2028-07-28T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6343</id>
+    <offeringid>143684</offeringid>
+    <title>NCFE L3 EXTENDED DIPLOMA IN SPORT AND PHYSICAL ACTIVITY ( OUTDOOR )</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2027-07-30T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6344</id>
+    <offeringid>143100</offeringid>
+    <title>FOUNDATION DEGREE IN SPORT COACHING &amp; EXERCISE SCIENCE</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2028-05-19T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6345</id>
+    <offeringid>142965</offeringid>
+    <title>TEESSIDE UNIVERSITY - FOUNDATION DEGREE IN SUPPORTING TEACHING &amp; LEARNING </title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2028-05-03T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6346</id>
+    <offeringid>143011</offeringid>
+    <title>TEESSIDE UNIVERSITY - BA (HONS) IN EDUCATION &amp; TRAINING</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2028-05-05T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Part Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6347</id>
+    <offeringid>143013</offeringid>
+    <title>FOUNDATION DEGREE IN PUBLIC SERVICES</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2027-05-21T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6348</id>
+    <offeringid>143709</offeringid>
+    <title>FOUNDATION DEGREE IN CULINARY ARTS &amp; MANAGEMENT</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2028-05-19T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6349</id>
+    <offeringid>143449</offeringid>
+    <title>FOUNDATION DEGREE IN AVIATION TRAVEL &amp; TOURISM</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2028-05-19T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
+    <id>6350</id>
+    <offeringid>143869</offeringid>
+    <title>BTEC L3 NATIONAL EXTENDED DIPLOMA IN SPORT, FITNESS AND PERSONAL TRAINING</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2027-07-30T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
   </offering>
 </offeringlist>

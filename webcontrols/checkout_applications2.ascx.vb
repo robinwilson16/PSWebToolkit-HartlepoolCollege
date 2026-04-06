@@ -31,15 +31,22 @@ Partial Class checkout_applications2
         CourseDetails.Text = offeringRow.Code & " - " & offeringRow.Name
 
         If Not IsPostBack Then
-            postcode.Value = WorkingData.ApplicationRequestRow.PostcodeOut & WorkingData.ApplicationRequestRow.PostcodeIn
-            PopulateEthnicOriginDropDown()
-            If Not String.IsNullOrEmpty(WorkingData.ApplicationRequestRow.EthnicGroupID) Then
-                drpEthnicGroup.SelectedIndex = drpEthnicGroup.Items.IndexOf(drpEthnicGroup.Items.FindByValue(WorkingData.ApplicationRequestRow.EthnicGroupID))
+            postcode.Value = WorkingData.ApplicationRequestRow.PostcodeOut & " " & WorkingData.ApplicationRequestRow.PostcodeIn
+
+            If Not String.IsNullOrEmpty(WorkingData.ApplicationRequestRow.PostcodeOut) Then
+                postcode.Value = WorkingData.ApplicationRequestRow.PostcodeOut & " " & WorkingData.ApplicationRequestRow.PostcodeIn
+            Else
+                postcode.Value = WorkingData.EnrolmentRequestRow.PostcodeOut & " " & WorkingData.EnrolmentRequestRow.PostcodeIn
             End If
-        End If
+
+            PopulateEthnicOriginDropDown()
+                If Not String.IsNullOrEmpty(WorkingData.ApplicationRequestRow.EthnicGroupID) Then
+                    drpEthnicGroup.SelectedIndex = drpEthnicGroup.Items.IndexOf(drpEthnicGroup.Items.FindByValue(WorkingData.ApplicationRequestRow.EthnicGroupID))
+                End If
+            End If
 
 
-        If Me.Page.Validators.Count > 0 Then
+            If Me.Page.Validators.Count > 0 Then
 
             ScrollToBottom()
         End If

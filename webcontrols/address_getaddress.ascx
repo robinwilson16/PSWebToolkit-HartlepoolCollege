@@ -2,9 +2,6 @@
 <%@ Register Assembly="PSWebEnrolmentKit" Namespace="CompassCC.ProSolution.PSWebEnrolmentKit"
     TagPrefix="cc1" %>
 
-
-
-
 <div id="zone-pre-content-wrapper" class="zone-wrapper zone-pre-content-wrapper clearfix">  
 	<div id="zone-pre-content" class="zone zone-pre-content clearfix container-12">
 		<div class="grid-9 region region-pre-content" id="region-pre-content">
@@ -54,6 +51,7 @@
 													
 							</div>
 						</div>
+
 
 						<div id="Panel1" class="form" runat="server">
 							<div class="we-form-item" style="color:white;border-collapse: collapse; border: none;">

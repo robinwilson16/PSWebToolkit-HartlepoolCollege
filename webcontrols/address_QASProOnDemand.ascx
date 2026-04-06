@@ -17,11 +17,11 @@
                   <li class="active">Address</li>
                 </ol>
      
-        <script type="text/javascript" src="/js/ondemand/jquery/jquery.tmpl.min.js"></script>
-        <script type="text/javascript" src="/js/ondemand/jquery/jquery.cookie.js"></script>
-        <script type="text/javascript" src="/js/ondemand/jquery/jquery.showLoading.min.js"></script>
-        <script type="text/javascript" src="/js/ondemand/qas-ic.js"></script>
-        <script type ="text/javascript" src="/js/ondemand/qas-ic.addresscapture.js"></script>
+        <script type="text/javascript" src="/Courses/js/ondemand/jquery/jquery.tmpl.min.js"></script>
+        <script type="text/javascript" src="/Courses/js/ondemand/jquery/jquery.cookie.js"></script>
+        <script type="text/javascript" src="/Courses/js/ondemand/jquery/jquery.showLoading.min.js"></script>
+        <script type="text/javascript" src="/Courses/js/ondemand/qas-ic.js"></script>
+        <script type ="text/javascript" src="/Courses/js/ondemand/qas-ic.addresscapture.js"></script>
         <script type="text/javascript">
             $(function () {
                 qas.addresscapture.Initialize("div#QAS_Container");

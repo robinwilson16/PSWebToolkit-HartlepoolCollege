@@ -16,7 +16,7 @@ Partial Class webcontrols_address_QASProOnDemandProcess
 
                 'avoid dodgy postcodes breaking system
                 Try
-                    WorkingData.EnrolmentRequestRow.PostcodeOut = pcode.Substring(0, pcode.Length - 3)
+                    WorkingData.EnrolmentRequestRow.PostcodeOut = pcode.Substring(0, pcode.Length - 3).TrimEnd(" ")
                 Catch ex As ArgumentOutOfRangeException
                     WorkingData.EnrolmentRequestRow.PostcodeOut = ""
                 End Try
