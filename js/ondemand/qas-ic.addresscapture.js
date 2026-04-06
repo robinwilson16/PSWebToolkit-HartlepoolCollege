@@ -1422,7 +1422,7 @@ qas.addresscapture.FinalController = function () {
 		console.log(addressLines);
 		// Update dynamic contents
 		var i = 0;
-        for (i = 0; i < addressLines.length - 1; i++) { // Remove last line which is country line which will be displayed separately
+        for (i = 0; i < addressLines.length; i++) {
 			var line = addressLines[i];
 			if (typeof line === 'undefined' || line === null) {
 				continue;
