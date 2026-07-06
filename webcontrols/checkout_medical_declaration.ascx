@@ -7,8 +7,15 @@
 <div id="zone-pre-content-wrapper" class="zone-wrapper zone-pre-content-wrapper clearfix">  
 	<div id="zone-pre-content" class="zone zone-pre-content clearfix container-12">
 		<div class="grid-9 region region-pre-content" id="region-pre-content">
-			Location: <div class="breadcrumb"><a href="https://www.hartlepoolfe.ac.uk">Home</a> &raquo; <a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></div>
-			<h1 class="title" id="page-title">LEARNER CONTACT & CONSENT</h1>	
+			<nav aria-label="breadcrumb">
+				<ol class="breadcrumb">
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk">Home</a></li>
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></li>
+					<li class="breadcrumb-item active" aria-current="page">Enrolment Form</li>
+				</ol>
+			</nav>
+
+			<h1 class="title" id="page-title">Learner Contact &amp; Consent</h1>	
 		</div>
 	</div>
 </div>
@@ -112,6 +119,15 @@
 					<%--<div class="we-form-item">
 						<cc1:StudentEnrolmentField StudentEnrolmentFieldType="StudentDetailUserDefinedHealth2" CustomCaption="Medical Conditions" ID="StudentEnrolmentField1" runat="server" IsRequired="false" LabelWidth="200" ClientIDMode="Static" />
 					</div>--%>
+
+					<div class="alert alert-primary mt-3 hstack gap-3" role="alert">
+						<div>
+							<h1><i class="fa-solid fa-circle-info"></i></h1>
+						</div>
+						<div>
+							<p>We use the information collected above for to meet our funding agreement requirements with the Department for Education (DfE), Tees Valley Combined Authority (TVCA), and the North East Mayoral Strategic Authority and our Health and Safety requirements and any learning support you require.</p>
+						</div>
+					</div>
 				</div>
 
 				<div>

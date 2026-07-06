@@ -5,7 +5,14 @@
 <div id="zone-pre-content-wrapper" class="zone-wrapper zone-pre-content-wrapper clearfix">  
 	<div id="zone-pre-content" class="zone zone-pre-content clearfix container-12">
 		<div class="grid-9 region region-pre-content" id="region-pre-content">
-			Location: <div class="breadcrumb"><a href="https://www.hartlepoolfe.ac.uk">Home</a> &raquo; <a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></div>
+			<nav aria-label="breadcrumb">
+				<ol class="breadcrumb">
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk">Home</a></li>
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></li>
+					<li class="breadcrumb-item active" aria-current="page">Enrolment Form</li>
+				</ol>
+			</nav>
+
 			<h1 class="title" id="page-title">Course Enrolment</h1>	
 		</div>
 	</div>
@@ -85,6 +92,15 @@
 							<cc1:CCCFileUpload ID="CCCflupSettledStatus" runat="server" data-html="true" ClientIDMode="static"  IsRequired="false" />
 							<asp:Label ID="lblAlreadyUplodadedSettledStatusEvidence" runat="server" Text="You have already uploaded settled status evidence!" Visible="false" Font-Bold="true" />
 							<p>Please note: uploading evidence at this point is not mandatory, however if you do not upload any you will be invited into the College to provide your evidence.</p>
+						</div>
+					</div>
+
+					<div class="alert alert-primary mt-3 hstack gap-3" role="alert">
+						<div>
+							<h1><i class="fa-solid fa-circle-info"></i></h1>
+						</div>
+						<div>
+							<p>We use the information collected above for identification purposes and to meet the requirements detailed in the privacy notice (visible later in this form) to meet our funding agreement with the Department for Education (DfE), Tees Valley Combined Authority (TVCA), and the North East Mayoral Strategic Authority.</p>
 						</div>
 					</div>
 

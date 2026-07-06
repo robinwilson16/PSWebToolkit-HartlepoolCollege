@@ -129,7 +129,7 @@ Partial Class webcontrols_checkout_enrolments4
         If WorkingData.EnrolmentRequestRow.StudentDetailUserDefinedHealth1 = "True" Then
             radHasEHCPlan.SelectedValue = "Y"
         ElseIf WorkingData.EnrolmentRequestRow.StudentDetailUserDefinedHealth1 = "False" Then
-            radHasEHCPlan.SelectedValue = "Y"
+            radHasEHCPlan.SelectedValue = "N"
         End If
 
         If WorkingData.EnrolmentRequestRow.LearningDiffOrDisID = "1" Then

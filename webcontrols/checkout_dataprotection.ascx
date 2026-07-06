@@ -15,7 +15,14 @@
 <div id="zone-pre-content-wrapper" class="zone-wrapper zone-pre-content-wrapper clearfix">  
 	<div id="zone-pre-content" class="zone zone-pre-content clearfix container-12">
 		<div class="grid-9 region region-pre-content" id="region-pre-content">
-			Location: <div class="breadcrumb"><a href="https://www.hartlepoolfe.ac.uk">Home</a> &raquo; <a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></div>
+			<nav aria-label="breadcrumb">
+				<ol class="breadcrumb">
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk">Home</a></li>
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></li>
+					<li class="breadcrumb-item active" aria-current="page">Enrolment Form</li>
+				</ol>
+			</nav>
+
 			<h1 class="title" id="page-title">Course Enrolment</h1>	
 		</div>
 	</div>
@@ -71,14 +78,37 @@
 				<!-- DfE Privacy Notice -->
 				<h3><b>DfE Privacy Notice <%=AcademicYearID %></b></h3>
 				<p>Hartlepool College of Further Education is required to share your personal data with the Department for Education (DfE) and Education & Skills Funding Agency (ESFA).</p>
-				<p>Please read the DfE's privacy policy: <a id="DFEPrivacyPolicyURL" runat="server" href="https://guidance.submit-learner-data.service.gov.uk/25-26/ilr/ilrprivacynotice" target="_blank" rel="noopener">https://guidance.submit-learner-data.service.gov.uk/25-26/ilr/ilrprivacynotice</a></p>
+				<p>Please read the DfE's privacy policy: <a id="DFEPrivacyPolicyURL" runat="server" href="https://guidance.submit-learner-data.service.gov.uk/26-27/ilr/ilrprivacynotice" target="_blank" rel="noopener">https://guidance.submit-learner-data.service.gov.uk/26-27/ilr/ilrprivacynotice</a></p>
 				<br />
 				<!-- End DfE Privacy Notice -->
 				<!-- Start HCFE Declaration -->
 				<h3><b>Hartlepool College of Further Education Student Declaration</b></h3>
-				<p><strong>I will abide by College regulations.</strong> To the best of my knowledge, everything I have declared on this form is both true and complete. I will inform the College if anything changes. If I am currently in receipt of a qualifying benefit I agree to inform the College immediately if my benefits status changes. I understand that I may be asked to provide evidence of continued eligibility to fee remission. I also confirm that any photographs or video footage taken may be used for marketing purposes. Further information can be found at: <a href="https://www.hartlepoolfe.ac.uk/privacy-policy/student-privacy-policy" target="_blank" rel="noopener">https://www.hartlepoolfe.ac.uk/privacy-policy/student-privacy-policy</a></p>
-				<p>I agree that the College may contact my parents or guardians (for learners aged under 18 at the start of the programme) or employer (if the employer is paying your fees or you are released from work) relating to my academic performance, attendance, punctuality or behaviour.</p>
-				<p><strong>Please ensure that all of the required information has been entered correctly before confirming and signing below. You also confim that you have recieved initial guidance prior to enrolment and induction</strong></p>
+				<p><strong>I will abide by College regulations.</strong> To the best of my knowledge, everything I have declared on this form is both true and complete. I will inform the College if anything changes. If I am currently in receipt of a qualifying benefit I agree to inform the College immediately if my benefits status changes. I understand that I may be asked to provide evidence of continued eligibility to fee remission. I also confirm that any photographs or video footage taken may be used for marketing purposes.</p>
+
+				<p>The college's privacy policy can be found at: <a href="https://www.hartlepoolfe.ac.uk/privacy-policy/student-privacy-policy" target="_blank" rel="noopener">https://www.hartlepoolfe.ac.uk/privacy-policy/student-privacy-policy</a>. Here you will find detailed information on why we collect your data and how 
+we will use it along with your rights in relation to your personal information.</p>
+
+				<div class="form">
+					<span class="checkbox">
+						<asp:CheckBox ID="fldConfirmUnderstandDataCollectionReasons" runat="server" ClientIDMode="static"
+							Text=" Please tick to confirm you understand the reasons detailed throughout the enrolment form for the collection of your personal data and where you can find further details." Font-Bold="True" 
+							CausesValidation="True" />
+					</span>	
+					<asp:CustomValidator ID="fldConfirmUnderstandDataCollectionReasonsValidator" runat="server"></asp:CustomValidator>
+				</div>
+				
+				<p class="mt-5">The College may contact parent(s)/carer(s) to support learners' education, wellbeing and safety, including sharing information about attendance, progress, behaviour and safeguarding. This applies to learners under 18 and, where appropriate, adult learners with safeguarding or support needs.</p>
+				
+				<div class="form">
+					<span class="checkbox">
+						<asp:CheckBox ID="fldDoNotRoutinelyContactParents" runat="server" ClientIDMode="static"
+							Text=" Learners may request that routine contact is limited, if you <strong><em>do not</em></strong> wish the college to routinely contact my parent(s)/carer(s) please tick. Information may still be shared where there is a legal duty or safeguarding concern." Font-Bold="True" 
+							CausesValidation="True" />
+					</span>
+					<asp:CustomValidator ID="fldDoNotRoutinelyContactParentsValidator" runat="server"></asp:CustomValidator>
+				</div>
+
+				<p class="mt-5"><strong>Please check these details and then sign below to confirm you have received initial guidance prior to enrolment and induction.</strong></p>
 				<p>I have read the information regarding the course I wish to enrol onto. I understand that I meet the entry requirements. In order to successfully complete the learning programme, I understand that I am required to attend all timetabled sessions, undertake private study and complete all coursework, homework and assignments. Whilst the agreed course may have been externally advertised as full-time, we may have tailored the programme to part-time to suit particular unemployed learning needs. The learner acknowledges that should employment be offered to them they will have to leave their College course. I understand that the College can provide Additional Learning Support and other types of support, if required.</p>
 				<p>All fees must be arranged and agreed.</p>
 				<div class="form">

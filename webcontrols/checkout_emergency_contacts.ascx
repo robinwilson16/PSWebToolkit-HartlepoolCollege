@@ -4,8 +4,15 @@
 <div id="zone-pre-content-wrapper" class="zone-wrapper zone-pre-content-wrapper clearfix">  
 	<div id="zone-pre-content" class="zone zone-pre-content clearfix container-12">
 		<div class="grid-9 region region-pre-content" id="region-pre-content">
-			Location: <div class="breadcrumb"><a href="https://www.hartlepoolfe.ac.uk">Home</a> &raquo; <a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></div>
-			<h1 class="title" id="page-title">Emergency Contacts</h1>	
+			<nav aria-label="breadcrumb">
+				<ol class="breadcrumb">
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk">Home</a></li>
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></li>
+					<li class="breadcrumb-item active" aria-current="page">Enrolment Form</li>
+				</ol>
+			</nav>
+
+			<h1 class="title" id="page-title">Course Enrolment</h1>	
 		</div>
 	</div>
 </div>
@@ -29,11 +36,16 @@
 					<h5>Parent/Guardian 1</h5>
 					<span style="color:white;">* indicates a mandatory field.</span>
 					
-					<div class="alert alert-primary mt-3" role="alert">
-						<h5 class="alert-heading">Address and Contact Information for Students Under 18</h5>
-						<p>When students enrol to the college, they must declare their correct home address and emergency contact information, this should be their parent, carer, or guardian.</p>
+					<div class="alert alert-primary mt-3 hstack gap-3" role="alert">
+						<div>
+							<h1><i class="fa-solid fa-circle-info"></i></h1>
+						</div>
+						<div>
+							<h5 class="alert-heading">Address and Contact Information for Students Under 18</h5>
+							<p>When students enrol to the college, they must declare their correct home address and emergency contact information, this should be their parent, carer, or guardian.</p>
 
-						<p><strong>It is the student’s responsibility to provide the college with any changes to this information throughout the academic year.</strong></p>
+							<p><strong>It is the student’s responsibility to provide the college with any changes to this information throughout the academic year.</strong></p>
+						</div>
 					</div>
 
 					<div class="we-form-item">

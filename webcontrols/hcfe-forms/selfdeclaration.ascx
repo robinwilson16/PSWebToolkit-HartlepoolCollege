@@ -6,8 +6,15 @@
 <div id="zone-pre-content-wrapper" class="zone-wrapper zone-pre-content-wrapper clearfix">  
 	<div id="zone-pre-content" class="zone zone-pre-content clearfix container-12">
 		<div class="grid-9 region region-pre-content" id="region-pre-content">
-			Location: <div class="breadcrumb"><a href="https://www.hartlepoolfe.ac.uk">Home</a> &raquo; <a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></div>
-			<h2 class="title" id="page-title" style="color:black;">Self Declaration Of Receipt Of Benefit And/Or Progression Into Employment</h2>
+			<nav aria-label="breadcrumb">
+				<ol class="breadcrumb">
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk">Home</a></li>
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></li>
+					<li class="breadcrumb-item active" aria-current="page">Enrolment Form</li>
+				</ol>
+			</nav>
+
+			<h2 class="title" id="page-title">Self Declaration Of Receipt Of Benefit And/Or Progression Into Employment</h2>	
 
 			<ul id="steps">
 				<li><a href="/courses/webenrolment.aspx?page=~/webcontrols/checkout.ascx">1. Your course(s)</a></li>
@@ -43,7 +50,7 @@
 			<li>Photocopy of current Housing Department letter (all pages) confirming Maximum Housing Benefit because of an Income-Based claim - this must be stated on the letter</li>
 			<li>Unemployed learners who are a named dependant on an eligible benefit</li>
 			<li><asp:label ID="benefitLabelOther" runat="server">Payslips for the last six months for those learners who are employed and earn 16 times less than the NMW a week or &pound;892 a month</asp:label></li>
-			<li><asp:label ID="benefitLabelLW" runat="server">I am employed and/or self-employed and my annual gross salary is less than &pound;25,000, or &pound;33,210 if you are a Tees Valley Resident</asp:label></li>
+			<li><asp:label ID="benefitLabelLW" runat="server">I am employed and/or self-employed and my annual gross salary is less than &pound;26,800 (for non-devolved areas), &pound;32,000 (North East Mayoral Strategic Authority resident), or you are self-referring and a TVCA Resident</asp:label></li>
 		</ul>
 		<p><strong>NO REMISSION FOR FULL COST COURSES, H.E. (Teesside University) COURSES or where the learner does not meet the residency criteria</strong></p>
 		<h3>List of non-accepted documents</h3>
@@ -73,7 +80,7 @@
 						<asp:ListItem Value="2" Text="I am in receipt of Employment and Support Allowance (ESA)" />
 						<asp:ListItem Value="3" Text="I/We receive Universal Credit (UC), and my/our take-home pay as recorded on my/our UC statement (disregarding UC payments and other benefits) is less than &pound;892 a month (individual) or &pound;1,437 a month (household claims)" />
 						<asp:ListItem Value="4" Text="I am in receipt of another state benefit (not listed above) and earn less than 16 times the NMW a week or &pound;892 a month (individual) or &pound;1,437 (household claims) and want to be employed or progress into more sustainable employment." />
-						<asp:ListItem Value="5" Text="I am employed and/or self-employed and my annual gross salary is less than &pound;25,000, or &pound;33,210 if you are a Tees Valley Resident" />
+						<asp:ListItem Value="5" Text="I am employed and/or self-employed and my annual gross salary is less than &pound;26,800 (for non-devolved areas), &pound;32,000 (North East Mayoral Strategic Authority resident), or you are self-referring and a TVCA Resident" />
                     </asp:RadioButtonList>
 
 					<div class="form" id="pnlOtherBenefit" runat="server" style="color:white">

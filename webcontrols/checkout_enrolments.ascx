@@ -5,7 +5,14 @@
 <div id="zone-pre-content-wrapper" class="zone-wrapper zone-pre-content-wrapper clearfix">  
 	<div id="zone-pre-content" class="zone zone-pre-content clearfix container-12">
 		<div class="grid-9 region region-pre-content" id="region-pre-content">
-			Location: <div class="breadcrumb"><a href="https://www.hartlepoolfe.ac.uk">Home</a> &raquo; <a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></div>
+			<nav aria-label="breadcrumb">
+				<ol class="breadcrumb">
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk">Home</a></li>
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></li>
+					<li class="breadcrumb-item active" aria-current="page">Enrolment Form</li>
+				</ol>
+			</nav>
+
 			<h1 class="title" id="page-title">Course Enrolment</h1>	
 		</div>
 	</div>
@@ -47,6 +54,14 @@
 				<div class="form">
 					<h5>Personal Details</h5>
 					<span style="color:white;">* indicates a mandatory field.</span>
+					<div class="we-form-item">
+						<span class="textfieldlabelrequired">Are you enrolled at another college/training provider currently? *</span>
+						<asp:RadioButtonList runat="server" ID="fldEnrolledAtAnotherProvider" CssClass="form-input">
+							<asp:ListItem Text="Yes" Value="True"></asp:ListItem>
+							<asp:ListItem Text="No" Value="False"></asp:ListItem>
+						</asp:RadioButtonList>
+						<asp:CustomValidator ID="fldEnrolledAtAnotherProviderValidator" runat="server"></asp:CustomValidator>
+					</div>
 					<div class="we-form-item">
 						<cc1:StudentEnrolmentField StudentEnrolmentFieldType="Title" CustomCaption="Title *" ID="fldTitle" runat="server" IsRequired="true" LabelWidth="200" ClientIDMode="Static" />
 					</div>

@@ -23,6 +23,12 @@ Partial Class webcontrols_checkout_enrolments
             Else
                 divAnyPreviousNames.Visible = False
             End If
+
+            If WorkingData.EnrolmentRequestRow.StudentDetailUserDefined20 = "True" Then
+                fldEnrolledAtAnotherProvider.SelectedValue = "True"
+            ElseIf WorkingData.EnrolmentRequestRow.StudentDetailUserDefined20 = "False" Then
+                fldEnrolledAtAnotherProvider.SelectedValue = "False"
+            End If
         End If
 
         If Me.Page.Validators.Count > 0 Then
@@ -61,6 +67,14 @@ Partial Class webcontrols_checkout_enrolments
     End Sub
 
     Public Overrides Sub ValidateControl()
+
+        If fldEnrolledAtAnotherProvider.SelectedValue = "" Then
+            fldEnrolledAtAnotherProviderValidator.ErrorMessage = "Please confirm if you are enrolled at another college/training provider currently"
+            fldEnrolledAtAnotherProviderValidator.IsValid = False
+            fldEnrolledAtAnotherProviderValidator.CssClass = "error alert alert-danger"
+            'fldEnrolledAtAnotherProvider.CssClass = "ErrorInput"
+            fldEnrolledAtAnotherProvider.Style.Add("border", "1px solid red")
+        End If
 
         If Not String.IsNullOrEmpty(datepicker.Value.ToString) Then
             Dim AgeOn31Aug As Integer = GetAgeOn31AugFromAcademicYear(Convert.ToDateTime(datepicker.Value), HartlepoolCollege.HCFESessionHandler.AcademicYearDataTable.Rows(0)("Number").ToString)
@@ -114,6 +128,14 @@ Partial Class webcontrols_checkout_enrolments
 
         Page.ClientScript.RegisterStartupScript(Me.GetType, "ScrollToBottom", ScriptStr.ToString)
 
+    End Sub
+
+    Private Sub btnContinue_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnContinue.Click
+        If fldEnrolledAtAnotherProvider.SelectedValue = "True" Then
+            WorkingData.EnrolmentRequestRow.StudentDetailUserDefined20 = "True"
+        ElseIf fldEnrolledAtAnotherProvider.SelectedValue = "False" Then
+            WorkingData.EnrolmentRequestRow.StudentDetailUserDefined20 = "False"
+        End If
     End Sub
 
 End Class

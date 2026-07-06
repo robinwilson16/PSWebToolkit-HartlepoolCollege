@@ -3,19 +3,25 @@
   "defaultProvider": "cdnjs",
   "libraries": [
     {
-      "library": "jquery@3.7.1",
+      "provider": "jsdelivr",
+      "library": "jquery@4.0.0",
       "destination": "Scripts/jquery/"
     },
     {
-      "library": "jqueryui@1.13.3",
+      "provider": "jsdelivr",
+      "library": "jquery-migrate@4.0.2",
+      "destination": "Scripts/jquery-migrate/"
+    },
+    {
+      "library": "jqueryui@1.14.2",
       "destination": "Scripts/jquery-ui/"
     },
     {
-      "library": "twitter-bootstrap@5.3.3",
+      "library": "twitter-bootstrap@5.3.8",
       "destination": "Scripts/bootstrap/"
     },
     {
-      "library": "font-awesome@6.5.2",
+      "library": "font-awesome@7.0.1",
       "destination": "Scripts/font-awesome/"
     },
     {
@@ -23,16 +29,16 @@
       "destination": "Scripts/momentjs/"
     },
     {
-      "library": "marked@13.0.2",
+      "library": "marked@16.3.0",
       "destination": "Scripts/marked/"
     },
     {
-      "library": "bs5-lightbox@1.8.3",
+      "library": "bs5-lightbox@1.8.5",
       "destination": "Scripts/bs5-lightbox/"
     },
     {
       "provider": "jsdelivr",
-      "library": "getaddress-autocomplete-native@1.1.1",
+      "library": "getaddress-autocomplete-native@2.2.1",
       "destination": "Scripts/get-address/"
     }
   ]

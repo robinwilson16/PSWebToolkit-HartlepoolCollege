@@ -159,6 +159,8 @@ Partial Class webcontrols_checkout_employment
             chkLowWage.Text = "Tick this box if you are employed and/or self-employed and your annual gross salary is less than &pound;20,319, or &pound;33,210 if you are a Tees Valley Resident"
         ElseIf AcademicYearID <= "24/25" Then
             chkLowWage.Text = "Tick this box if you are employed and/or self-employed and your annual gross salary is less than &pound;25,000, or &pound;33,210 if you are a Tees Valley Resident"
+        ElseIf AcademicYearID <= "25/26" Then
+            chkLowWage.Text = "Tick this box if you are employed and/or self-employed and your annual gross salary is less than &pound;33,210 (for Tees Valley resident), &pound;25,750 (for non-devolved areas) or &pound;30,000 (North East Combined Authority resident)"
         End If
 
         MyBase.RenderControl(writer)

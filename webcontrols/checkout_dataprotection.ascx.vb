@@ -28,6 +28,18 @@ Partial Class checkout_dataprotection
             WorkingData.EnrolmentRequestRow.RestrictedUseAllowContactByTelephone = False
         End If
 
+        If WorkingData.EnrolmentRequestRow.StudentDetailUserDefined34 = "True" Then
+            fldConfirmUnderstandDataCollectionReasons.Checked = True
+        ElseIf WorkingData.EnrolmentRequestRow.StudentDetailUserDefined34 = "False" Then
+            fldConfirmUnderstandDataCollectionReasons.Checked = False
+        End If
+
+        If WorkingData.EnrolmentRequestRow.StudentDetailUserDefined35 = "True" Then
+            fldDoNotRoutinelyContactParents.Checked = True
+        ElseIf WorkingData.EnrolmentRequestRow.StudentDetailUserDefined35 = "False" Then
+            fldDoNotRoutinelyContactParents.Checked = False
+        End If
+
         If Me.Page.Validators.Count > 0 Then
             ScrollToBottom()
         End If
@@ -45,6 +57,12 @@ Partial Class checkout_dataprotection
         If AcademicYearID <= "23/24" Then
             DFEPrivacyPolicyURL.HRef = "https://guidance.submit-learner-data.service.gov.uk/23-24/ilr/ilrprivacynotice"
             DFEPrivacyPolicyURL.InnerText = "https://guidance.submit-learner-data.service.gov.uk/23-24/ilr/ilrprivacynotice"
+        ElseIf AcademicYearID <= "24/25" Then
+            DFEPrivacyPolicyURL.HRef = "https://guidance.submit-learner-data.service.gov.uk/24-25/ilr/ilrprivacynotice"
+            DFEPrivacyPolicyURL.InnerText = "https://guidance.submit-learner-data.service.gov.uk/24-25/ilr/ilrprivacynotice"
+        ElseIf AcademicYearID <= "25/26" Then
+            DFEPrivacyPolicyURL.HRef = "https://guidance.submit-learner-data.service.gov.uk/25-26/ilr/ilrprivacynotice"
+            DFEPrivacyPolicyURL.InnerText = "https://guidance.submit-learner-data.service.gov.uk/25-26/ilr/ilrprivacynotice"
         End If
 
         MyBase.RenderControl(writer)
@@ -60,6 +78,14 @@ Partial Class checkout_dataprotection
                 .IsValid = False
             }
             Me.Page.Validators.Add(v)
+        End If
+
+        If fldConfirmUnderstandDataCollectionReasons.Checked = False Then
+            fldConfirmUnderstandDataCollectionReasonsValidator.ErrorMessage = "Please confirm you understand the reasons detailed throughout the enrolment form for the collection of your personal data and where you can find further details"
+            fldConfirmUnderstandDataCollectionReasonsValidator.IsValid = False
+            fldConfirmUnderstandDataCollectionReasonsValidator.CssClass = "error alert alert-danger"
+            'fldConfirmUnderstandDataCollectionReasons.CssClass = "ErrorInput"
+            fldConfirmUnderstandDataCollectionReasons.Style.Add("border", "1px solid red")
         End If
 
         If Not chkConfirm.Checked Then
@@ -97,6 +123,18 @@ Partial Class checkout_dataprotection
                 WorkingData.EnrolmentRequestRow.CriminalConvictionID = "2"
             Else
                 WorkingData.EnrolmentRequestRow.CriminalConvictionID = "3"
+            End If
+
+            If fldConfirmUnderstandDataCollectionReasons.Checked = True Then
+                WorkingData.EnrolmentRequestRow.StudentDetailUserDefined34 = "True"
+            ElseIf fldConfirmUnderstandDataCollectionReasons.Checked = False Then
+                WorkingData.EnrolmentRequestRow.StudentDetailUserDefined34 = "False"
+            End If
+
+            If fldDoNotRoutinelyContactParents.Checked = True Then
+                WorkingData.EnrolmentRequestRow.StudentDetailUserDefined35 = "True"
+            ElseIf fldDoNotRoutinelyContactParents.Checked = False Then
+                WorkingData.EnrolmentRequestRow.StudentDetailUserDefined35 = "False"
             End If
 
             If chkConsentToSMS.Checked Then

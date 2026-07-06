@@ -4,7 +4,14 @@
 <div id="zone-pre-content-wrapper" class="zone-wrapper zone-pre-content-wrapper clearfix">  
 	<div id="zone-pre-content" class="zone zone-pre-content clearfix container-12">
 		<div class="grid-9 region region-pre-content" id="region-pre-content">
-			Location: <div class="breadcrumb"><a href="https://www.hartlepoolfe.ac.uk">Home</a> &raquo; <a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></div>
+			<nav aria-label="breadcrumb">
+				<ol class="breadcrumb">
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk">Home</a></li>
+					<li class="breadcrumb-item"><a href="https://www.hartlepoolfe.ac.uk/courses/finder">Courses</a></li>
+					<li class="breadcrumb-item active" aria-current="page">Enrolment Form</li>
+				</ol>
+			</nav>
+
 			<h1 class="title" id="page-title">Course Enrolment</h1>	
 		</div>
 	</div>
@@ -65,7 +72,7 @@
 					<div class="we-form-item" id="LowWageDiv">
 						<span class="checkbox">
 							<asp:CheckBox ID="chkLowWage" runat="server" ClientIDMode="static"
-								Text="Tick this box if you are employed and/or self-employed and your annual gross salary is less than &pound;33,210 (for Tees Valley resident), &pound;25,750 (for non-devolved areas) or &pound;30,000 (North East Combined Authority resident)" Font-Bold="True" 
+								Text="Tick this box if you are employed and/or self-employed and your annual gross salary is less than &pound;26,800 (for non-devolved areas), &pound;32,000 (North East Mayoral Strategic Authority resident), or you are self-referring and a TVCA Resident" Font-Bold="True" 
 								CausesValidation="True" />
 						</span>	
 						<br />
@@ -113,6 +120,15 @@
 					</div>
 					<div class="we-form-item">
 						<cc1:StudentEnrolmentField StudentEnrolmentFieldType="EmployerPaying" CustomCaption="Tick the box below if your employer is paying your College fees direct. (A letter or Purchase Order from your employer must be provided)" ID="StudentEnrolmentField5" runat="server"  LabelWidth="200" />
+					</div>
+				</div>
+
+				<div class="alert alert-primary mt-3 hstack gap-3" role="alert">
+					<div>
+						<h1><i class="fa-solid fa-circle-info"></i></h1>
+					</div>
+					<div>
+						<p>The information collected above is used to confirm if you are eligible to receive full funding for the course you have applied for. We use your employment details as part of our funding agreement with the Tees Valley Combined Authority (TVCA), and the North East Mayoral Strategic Authority.</p>
 					</div>
 				</div>
 				

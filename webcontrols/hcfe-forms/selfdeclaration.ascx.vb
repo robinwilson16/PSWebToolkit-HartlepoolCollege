@@ -238,6 +238,19 @@ Partial Class hcfe_forms_selfdeclaration
             benefitTypeLW.Text = "I am employed and/or self-employed and my annual gross salary is less than &pound;20,319, or &pound;33,210 if you are a Tees Valley Resident"
 
             benefitLabelLW.Text = "I am employed and/or self-employed and my annual gross salary is less than &pound;20,319, or &pound;33,210 if you are a Tees Valley Resident"
+
+        ElseIf AcademicYearID <= "24/25" Then
+            Dim benefitTypeLW = radListBenefitType.Items.FindByValue("5")
+            benefitTypeLW.Text = "I am employed and/or self-employed and my annual gross salary is less than &pound;25,000, or &pound;33,210 if you are a Tees Valley Resident"
+
+            benefitLabelLW.Text = "I am employed and/or self-employed and my annual gross salary is less than &pound;25,000, or &pound;33,210 if you are a Tees Valley Resident"
+
+        ElseIf AcademicYearID <= "25/26" Then
+            Dim benefitTypeLW = radListBenefitType.Items.FindByValue("5")
+            benefitTypeLW.Text = "I am employed and/or self-employed and my annual gross salary is annual gross salary is less than &pound;33,210 (for Tees Valley resident), &pound;25,750 (for non-devolved areas) or &pound;30,000 (North East Combined Authority resident)"
+
+            benefitLabelLW.Text = "I am employed and/or self-employed and my annual gross salary is less than &pound;33,210 (for Tees Valley resident), &pound;25,750 (for non-devolved areas) or &pound;30,000 (North East Combined Authority resident)"
+
         End If
 
         MyBase.RenderControl(writer)

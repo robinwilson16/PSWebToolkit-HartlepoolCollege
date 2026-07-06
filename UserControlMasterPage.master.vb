@@ -85,8 +85,13 @@ Partial Class UserControlMasterPage
         Dim js1 As New HtmlGenericControl("script")
         js1.Attributes("type") = "text/javascript"
         'js1.Attributes("src") = ResolveUrl("~/js/jquery.js")
-        js1.Attributes("src") = ResolveUrl("~/Scripts/jquery/jquery.min.js")
+        js1.Attributes("src") = ResolveUrl("~/Scripts/jquery/dist/jquery.min.js")
         htmlHeader.Controls.Add(js1)
+
+        Dim js1Migrate As New HtmlGenericControl("script")
+        js1Migrate.Attributes("type") = "text/javascript"
+        js1Migrate.Attributes("src") = ResolveUrl("~/Scripts/jquery-migrate/dist/jquery-migrate.min.js")
+        htmlHeader.Controls.Add(js1Migrate)
 
         Dim js2 As New HtmlGenericControl("script")
         js2.Attributes("type") = "text/javascript"
