@@ -36,6 +36,7 @@
 				</ul>
 
 				<div>
+					<asp:Label ID="lblTest" runat="server"></asp:Label>
 					<span>
 						During the process of completing this form, you may be asked to upload the following items (this is not an exhaustive list, the page requesting the item will explain more):
 					</span>
@@ -109,7 +110,8 @@
 						<cc1:StudentEnrolmentField StudentEnrolmentFieldType="Tel" CustomCaption="Home Telephone No." ID="StudentEnrolmentField5" IsRequired="false" runat="server" Title="Phone number must be 11 digits"  LabelWidth="200" Pattern="^((\(?0\d{4}\)?\s?\d{3}\s?\d{3})|(\(?0\d{3}\)?\s?\d{3}\s?\d{4})|(\(?0\d{2}\)?\s?\d{4}\s?\d{4}))(\s?\#(\d{4}|\d{3}))?$"/>
 					</div>
 					<div class="we-form-item">
-						<cc1:StudentEnrolmentField StudentEnrolmentFieldType="MobileTel" CustomCaption="Mobile No. *" ID="StudentEnrolmentField2" runat="server" title="Must be a valid mobile number" LabelWidth="200" Pattern="^(07[\d]{8,12}|447[\d]{7,11})$"/>
+						<cc1:StudentEnrolmentField StudentEnrolmentFieldType="MobileTel" CustomCaption="Mobile No. *" ID="fldMobileTel" runat="server" title="Must be a valid mobile number" LabelWidth="200" Pattern="^(07[\d]{9,12}|447[\d]{7,11})$" MinLength="11" />
+						<asp:CustomValidator ID="fldMobileTelValidator" runat="server"></asp:CustomValidator>
 					</div>
 					<div class="we-form-item">
 						<cc1:StudentEmailField StudentEnrolmentFieldType="Email" CustomCaption="Email Address *" ID="StudentEnrolmentField3" runat="server" IsRequired="true" LabelWidth="200" HTML5InputType="email" Placeholder="e.g. name@domain.com" Pattern="^[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$" />

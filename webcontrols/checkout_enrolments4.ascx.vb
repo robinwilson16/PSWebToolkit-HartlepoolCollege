@@ -65,10 +65,6 @@ Partial Class webcontrols_checkout_enrolments4
             StatementOfGCSEResults.Visible = False
         End If
 
-        If Me.Page.Validators.Count > 0 Then
-            ScrollToBottom()
-        End If
-
     End Sub
 
     Public Overrides Sub RenderControl(writer As HtmlTextWriter)
@@ -132,6 +128,11 @@ Partial Class webcontrols_checkout_enrolments4
     End Sub
 
     Protected Sub btnContinue_Click(sender As Object, e As EventArgs) Handles btnContinue.Click
+
+        Me.Page.Validate()
+        If Page.Validators.Cast(Of BaseValidator)().Count(Function(v) Not v.IsValid) > 0 Then
+            ScrollToBottom()
+        End If
 
         If Me.Page.IsValid() Then
 

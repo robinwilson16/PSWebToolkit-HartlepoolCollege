@@ -1,6 +1,7 @@
 Option Explicit On
 Option Strict On
 
+Imports System.Linq
 Imports CompassCC.CCCSystem.CCCCommon
 Imports CompassCC.ProSolution.PSWebEnrolmentKit
 
@@ -31,11 +32,6 @@ Partial Class checkout_applications3
         If Not IsPostBack Then
             drpLearningDiffOrDis.SelectedValue = WorkingData.ApplicationRequestRow.LearningDiffOrDisID
         End If
-
-        If Me.Page.Validators.Count > 0 Then
-            ScrollToBottom()
-        End If
-
     End Sub
 
     Protected Sub ScrollToBottom()
@@ -76,6 +72,10 @@ Partial Class checkout_applications3
     Private Sub btnContinue_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnContinue.Click
 
         Me.Page.Validate()
+
+        If Page.Validators.Cast(Of BaseValidator)().Count(Function(v) Not v.IsValid) > 0 Then
+            ScrollToBottom()
+        End If
 
         If Me.Page.IsValid Then
 

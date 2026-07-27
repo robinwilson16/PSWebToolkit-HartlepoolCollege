@@ -1,3 +1,4 @@
+Imports System.Linq
 Imports CompassCC.ProSolution.PSWebEnrolmentKit
 
 Partial Class checkout_dataprotection
@@ -38,10 +39,6 @@ Partial Class checkout_dataprotection
             fldDoNotRoutinelyContactParents.Checked = True
         ElseIf WorkingData.EnrolmentRequestRow.StudentDetailUserDefined35 = "False" Then
             fldDoNotRoutinelyContactParents.Checked = False
-        End If
-
-        If Me.Page.Validators.Count > 0 Then
-            ScrollToBottom()
         End If
 
         Dim p As New PaymentSubmitter
@@ -117,6 +114,10 @@ Partial Class checkout_dataprotection
 
         'Me.Page.Validate()
 
+        Me.Page.Validate()
+        If Page.Validators.Cast(Of BaseValidator)().Count(Function(v) Not v.IsValid) > 0 Then
+            ScrollToBottom()
+        End If
 
         If Me.Page.IsValid Then
             If rblCriminalConviction.SelectedValue = "1" Then

@@ -2,6 +2,7 @@ Option Explicit On
 Option Strict On
 
 Imports System.Globalization
+Imports System.Linq
 Imports System.Windows.Forms
 Imports CompassCC.CCCSystem.CCCCommon
 Imports CompassCC.ProSolution.PSWebEnrolmentKit
@@ -54,11 +55,6 @@ Partial Class checkout_applications
         Age100MaxDOB = ReferenceDate.AddYears(-100)
 
         CheckAge()
-
-        If Me.Page.Validators.Count > 0 Then
-
-            ScrollToBottom()
-        End If
     End Sub
 
     Protected Sub ScrollToBottom()
@@ -100,6 +96,19 @@ Partial Class checkout_applications
             fldDateOfBirth.CssClass = "ErrorInput"
         End If
 
+        'Mobile Tel
+        Dim regexMobileTel As New Regex("^(07[\d]{9,12}|447[\d]{7,11})$") ' Mobile numbers should start with 07 and be 11 digits long
+        If Not IsNothing(fldMobileTel.Value) Then
+            If Not String.IsNullOrEmpty(fldMobileTel.Value.ToString) Then
+                If Not regexMobileTel.IsMatch(fldMobileTel.Value.ToString) Then
+                    fldMobileTelValidator.ErrorMessage = "Your mobile telephone number is invalid. It should start with 07 and be 11 digits long."
+                    fldMobileTelValidator.IsValid = False
+                    fldMobileTelValidator.CssClass = "error alert alert-danger"
+                    fldMobileTel.CssClass = "ErrorInput"
+                End If
+            End If
+        End If
+
         'If Not String.IsNullOrEmpty(datepicker.Value.ToString) Then
         '    If GetAgeOn31AugFromBasketOffering(Convert.ToDateTime(datepicker.Value)) < 16 Then
         '        Dim v As New CustomValidator With {
@@ -117,6 +126,15 @@ Partial Class checkout_applications
         IsUnder16 = dob > Age16MinDOB
         IsUnder19 = dob > Age19MinDOB
         IsOver100 = dob < Age100MaxDOB
+    End Sub
+
+    Private Sub btnContinue_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnContinue.Click
+
+        Page.Validate()
+        If Page.Validators.Cast(Of BaseValidator)().Count(Function(v) Not v.IsValid) > 0 Then
+            ScrollToBottom()
+        End If
+
     End Sub
 
 End Class

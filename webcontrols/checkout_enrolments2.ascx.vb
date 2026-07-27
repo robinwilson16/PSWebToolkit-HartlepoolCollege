@@ -1,6 +1,7 @@
 ﻿Option Explicit On
 Option Strict On
 
+Imports System.Linq
 Imports CompassCC.CCCSystem.CCCCommon
 Imports CompassCC.ProSolution.PSWebEnrolmentKit
 Imports HartlepoolCollege.HCFEPSWebEnrolmentLibrary
@@ -49,10 +50,6 @@ Partial Class webcontrols_checkout_enrolments2
                 lblAlreadyUplodadedSettledStatusEvidence.Visible = True
                 CCCflupSettledStatus.Visible = False
             End If
-        End If
-
-        If Me.Page.Validators.Count > 0 Then
-            ScrollToBottom()
         End If
     End Sub
 
@@ -225,7 +222,10 @@ Partial Class webcontrols_checkout_enrolments2
 
     Private Sub btnContinue_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnContinue.Click
 
-        'Me.Page.Validate()
+        Me.Page.Validate()
+        If Page.Validators.Cast(Of BaseValidator)().Count(Function(v) Not v.IsValid) > 0 Then
+            ScrollToBottom()
+        End If
 
         If Me.Page.IsValid Then
 

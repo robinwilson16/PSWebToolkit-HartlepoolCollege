@@ -39,10 +39,6 @@ Partial Class webcontrols_checkout_enrolments4
 
         End If
 
-        If Me.Page.Validators.Count > 0 Then
-            ScrollToBottom()
-        End If
-
         'Load Disability Categories
         If Not Page.IsPostBack Then
             ' Only bind data on first load
@@ -172,6 +168,11 @@ Partial Class webcontrols_checkout_enrolments4
     Protected Sub btnContinue_Click(sender As Object, e As EventArgs) Handles btnContinue.Click
 
         'If Me.Page.IsValid() Then
+
+        Me.Page.Validate()
+        If Page.Validators.Cast(Of BaseValidator)().Count(Function(v) Not v.IsValid) > 0 Then
+            ScrollToBottom()
+        End If
 
         If radIsRegisteredDisabled.SelectedValue = "Y" Then
             WorkingData.EnrolmentRequestRow.IsRegisteredDisabled = True

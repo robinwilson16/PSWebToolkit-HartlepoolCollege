@@ -1,6 +1,7 @@
 Option Explicit On
 Option Strict On
 
+Imports System.Linq
 Imports CompassCC.CCCSystem.CCCCommon
 Imports CompassCC.ProSolution.PSWebEnrolmentKit
 Imports HartlepoolCollege.HCFEPSWebEnrolmentLibrary
@@ -40,15 +41,9 @@ Partial Class checkout_applications2
             End If
 
             PopulateEthnicOriginDropDown()
-                If Not String.IsNullOrEmpty(WorkingData.ApplicationRequestRow.EthnicGroupID) Then
-                    drpEthnicGroup.SelectedIndex = drpEthnicGroup.Items.IndexOf(drpEthnicGroup.Items.FindByValue(WorkingData.ApplicationRequestRow.EthnicGroupID))
-                End If
+            If Not String.IsNullOrEmpty(WorkingData.ApplicationRequestRow.EthnicGroupID) Then
+                drpEthnicGroup.SelectedIndex = drpEthnicGroup.Items.IndexOf(drpEthnicGroup.Items.FindByValue(WorkingData.ApplicationRequestRow.EthnicGroupID))
             End If
-
-
-            If Me.Page.Validators.Count > 0 Then
-
-            ScrollToBottom()
         End If
     End Sub
 
@@ -114,6 +109,10 @@ Partial Class checkout_applications2
     Private Sub btnContinue_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnContinue.Click
 
         Me.Page.Validate()
+
+        If Page.Validators.Cast(Of BaseValidator)().Count(Function(v) Not v.IsValid) > 0 Then
+            ScrollToBottom()
+        End If
 
         If Me.Page.IsValid Then
 

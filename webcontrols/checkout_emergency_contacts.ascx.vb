@@ -1,6 +1,7 @@
 ﻿Option Explicit On
 Option Strict On
 
+Imports System.Linq
 Imports CompassCC.CCCSystem.CCCCommon
 Imports CompassCC.ProSolution.PSWebEnrolmentKit
 Imports HartlepoolCollege.HCFEPSWebEnrolmentLibrary
@@ -16,11 +17,6 @@ Partial Class webcontrols_checkout_enrolments3
         If Not IsPostBack Then
 
         End If
-
-        If Me.Page.Validators.Count > 0 Then
-            ScrollToBottom()
-        End If
-
     End Sub
 
     Public Overrides Sub ValidateControl()
@@ -30,6 +26,10 @@ Partial Class webcontrols_checkout_enrolments3
 
     Protected Sub btnContinue_Click(sender As Object, e As EventArgs) Handles btnContinue.Click
 
+        Me.Page.Validate()
+        If Page.Validators.Cast(Of BaseValidator)().Count(Function(v) Not v.IsValid) > 0 Then
+            ScrollToBottom()
+        End If
 
         If Me.Page.IsValid() Then
 

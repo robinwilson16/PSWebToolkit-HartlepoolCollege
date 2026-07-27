@@ -445,6 +445,18 @@
     <Webtitle>Apply</Webtitle>
   </offering>
   <offering>
+    <id>6228</id>
+    <offeringid>146090</offeringid>
+    <title>PEARSON BTEC L3 NATIONAL EXTENDED DIPLOMA IN INFO TECH (2YEAR COURSE FOR NEW STARTS) (ALL/L3E/FCJ)</title>
+    <startdate>2026-09-14T00:00:00+01:00</startdate>
+    <enddate>2028-07-31T00:00:00+01:00</enddate>
+    <fees>0.00</fees>
+    <attendance>Full Time</attendance>
+    <accyear>2026/2027</accyear>
+    <Webaddress>http://www.hartlepoolfe.ac.uk/apply</Webaddress>
+    <Webtitle>Apply</Webtitle>
+  </offering>
+  <offering>
     <id>6229</id>
     <offeringid>142827</offeringid>
     <title>PEARSON BTEC L3 NATIONAL FOUNDATION DIPLOMA IN ESPORTS</title>
@@ -1201,11 +1213,11 @@
     <Webtitle>Apply</Webtitle>
   </offering>
   <offering>
-    <id>6290</id>
-    <offeringid>143044</offeringid>
-    <title>ACTIVEIQ L3 DIPLOMA IN SPORTS MASSAGE THERAPY (LO)</title>
-    <startdate>2027-02-03T00:00:00+00:00</startdate>
-    <enddate>2027-05-19T00:00:00+01:00</enddate>
+    <id>6289</id>
+    <offeringid>148893</offeringid>
+    <title>NCFE L3 DIPLOMA IN PERSONAL TRAINING (ALL/FCJ)</title>
+    <startdate>2026-09-24T00:00:00+01:00</startdate>
+    <enddate>2027-01-28T00:00:00+00:00</enddate>
     <fees>0.00</fees>
     <attendance>Part Time</attendance>
     <accyear>2026/2027</accyear>
@@ -1214,10 +1226,10 @@
   </offering>
   <offering>
     <id>6290</id>
-    <offeringid>143694</offeringid>
+    <offeringid>145285</offeringid>
     <title>ACTIVEIQ L3 DIPLOMA IN SPORTS MASSAGE THERAPY </title>
-    <startdate>2026-09-23T00:00:00+01:00</startdate>
-    <enddate>2027-01-20T00:00:00+00:00</enddate>
+    <startdate>2027-01-20T00:00:00+00:00</startdate>
+    <enddate>2027-06-30T00:00:00+01:00</enddate>
     <fees>0.00</fees>
     <attendance>Part Time</attendance>
     <accyear>2026/2027</accyear>
